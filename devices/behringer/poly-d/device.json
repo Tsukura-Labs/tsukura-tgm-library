@@ -1,0 +1,178 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/products/0722-aaj (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Poly D",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Poly D, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "0c673082b4814cfe8f6f62d0fa60d9f4",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der Poly D ist ein analoger 4-stimmiger Synthesizer von Behringer mit 37 Tasten, vier Oszillatoren, Ladder-Filter, Chorus und einem 32-Schritt-Sequenzer. Er lässt sich zwischen monophonem, Unisono- und polyphonem Betrieb umschalten. Der Sequenzer speichert bis zu 64 Patterns in 8 Bänken zu je 8 Patterns. Ein Speicher für Synthesizer-Klänge wird auf der Herstellerseite nicht genannt, deshalb sind hier keine Bänke und Werksklänge eingetragen. Quelle: Behringer-Produktseite (behringer.com/products/0722-aaj).",
+          "features": [
+            "4 Stimmen, umschaltbar Mono, Unisono und Poly",
+            "Vier Oszillatoren mit wählbaren Wellenformen",
+            "Ladder-Filter (Tiefpass oder Hochpass) mit Emphasis",
+            "Rauschquelle (weiß oder pink) und Line-Eingang",
+            "Stereo-Chorus (zwei Einstellungen) und Distortion",
+            "Arpeggiator und Glide",
+            "32-Schritt-Sequenzer mit 64 Patterns",
+            "37 halbgewichtete Tasten mit Anschlagdynamik",
+            "MIDI (DIN) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Poly D is a 4-voice analog synthesizer from Behringer with 37 keys, four oscillators, a ladder filter, chorus and a 32-step sequencer. It can be switched between monophonic, unison and polyphonic operation. The sequencer stores up to 64 patterns in 8 banks of 8 patterns. The manufacturer page does not state a memory for synthesizer sounds, so no banks or factory sounds are listed here. Source: Behringer product page (behringer.com/products/0722-aaj).",
+          "features": [
+            "4 voices, switchable mono, unison and poly",
+            "Four oscillators with selectable waveforms",
+            "Ladder filter (low-pass or high-pass) with emphasis",
+            "Noise source (white or pink) and line input",
+            "Stereo chorus (two settings) and distortion",
+            "Arpeggiator and glide",
+            "32-step sequencer with 64 patterns",
+            "37 semi-weighted keys with velocity",
+            "MIDI (DIN) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle",
+            "en": "MIDI IN, 5-pin DIN, 16 channels"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT, 5-polige DIN-Buchse",
+            "en": "MIDI OUT, 5-pin DIN"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU, 5-polige DIN-Buchse",
+            "en": "MIDI THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB Typ B, klassenkonformes USB-2.0-MIDI",
+            "en": "USB type B, class-compliant USB 2.0 MIDI"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 2,
+          "note": {
+            "de": "Hauptausgänge, 6,3-mm-Klinke (TRS), servo-symmetriert",
+            "en": "Main outputs, 1/4-inch TRS, servo-balanced"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang, 6,3-mm-Stereoklinke (TRS)",
+            "en": "Headphone output, 1/4-inch TRS stereo"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Eingang, 6,3-mm-Klinke (TS), unsymmetrisch",
+            "en": "External input, 1/4-inch TS, unbalanced"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 4,
+          "note": {
+            "de": "Steuereingänge für Lautstärke, Filter (1 V/Okt.), Oszillator (±5 V) und Modulationsquelle",
+            "en": "Control inputs for loudness, filter (1 V/oct), oscillator (±5 V) and modulation source"
+          }
+        },
+        {
+          "type": "cv-out",
+          "count": 3,
+          "note": {
+            "de": "Ausgänge für Aftertouch, Tonhöhe und Anschlagstärke",
+            "en": "Outputs for after pressure, pitch and velocity"
+          }
+        },
+        {
+          "type": "gate-in",
+          "count": 1,
+          "note": {
+            "de": "Externer V-Trigger-Eingang",
+            "en": "External V-trigger input"
+          }
+        },
+        {
+          "type": "gate-out",
+          "count": 1,
+          "note": {
+            "de": "V-Trigger-Ausgang",
+            "en": "V-trigger output"
+          }
+        },
+        {
+          "type": "sync-in",
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          }
+        },
+        {
+          "type": "sync-out",
+          "count": 1,
+          "note": {
+            "de": "Sync-Ausgang",
+            "en": "Sync output"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/poly-d",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,136 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-aaf (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "WASP DELUXE",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer WASP DELUXE, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "803314999fb44b4bb892a69613824403",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der WASP DELUXE ist ein monophoner Hybrid-Synthesizer von Behringer im Eurorack-Format (70 HP) mit zwei Oszillatoren, Rauschgenerator, externem Audioeingang und Multimode-Filter. Das Filter bietet Tiefpass, Bandpass, Notch und Hochpass; ein Steuer-Oszillator mit sechs Wellenformen moduliert Oszillatoren und Filter. Dazu kommen Note Repeat mit Attack und Decay sowie ein Hold-Schalter. Über Poly Chain lassen sich bis zu 16 Geräte zu einem polyphonen System verbinden. Ein Programmspeicher wird nicht genannt. Quelle: Behringer-Produktseite (behringer.com/en/products/0718-aaf).",
+          "features": [
+            "Zwei Oszillatoren mit Sägezahn und Rechteck sowie ENH-Enhancer",
+            "Rauschgenerator und externer Audioeingang",
+            "Filtermodi Tiefpass, Bandpass, Notch, Hochpass",
+            "Steuer-Oszillator mit sechs Wellenformen (auch Zufall)",
+            "Note Repeat mit Attack und Decay, Hold-Schalter",
+            "Poly Chain bis 16 Stimmen",
+            "Eurorack-Format (70 HP)",
+            "MIDI (DIN) und klassenkonformes USB-MIDI, 16 Kanäle"
+          ]
+        },
+        "en": {
+          "description": "The WASP DELUXE is a monophonic hybrid synthesizer from Behringer in Eurorack format (70 HP) with two oscillators, a noise generator, an external audio input and a multimode filter. The filter offers low-pass, band-pass, notch and high-pass; a control oscillator with six waveforms modulates the oscillators and the filter. Note repeat with attack and decay and a hold switch are included. Up to 16 units can be linked via Poly Chain into a polyphonic system. No program memory is stated. Source: Behringer product page (behringer.com/en/products/0718-aaf).",
+          "features": [
+            "Two oscillators with sawtooth and square plus ENH enhancer",
+            "Noise generator and external audio input",
+            "Filter modes low-pass, band-pass, notch, high-pass",
+            "Control oscillator with six waveforms (including random)",
+            "Note repeat with attack and decay, hold switch",
+            "Poly Chain up to 16 voices",
+            "Eurorack format (70 HP)",
+            "MIDI (DIN) and class-compliant USB MIDI, 16 channels"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle",
+            "en": "MIDI IN, 5-pin DIN, 16 channels"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU, 5-polige DIN-Buchse",
+            "en": "MIDI THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, klassenkonformes USB-MIDI",
+            "en": "USB 2.0 type B, class-compliant USB MIDI"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 2,
+          "note": {
+            "de": "Haupt-Ausgänge High und Low, 6,3-mm-Klinke (TS), unsymmetrisch (Low liegt 27 dB unter High)",
+            "en": "Main outputs high and low, 1/4-inch TS, unbalanced (low is 27 dB below high)"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "Haupt-Audioausgang, 3,5-mm-Klinke (TRS), unsymmetrisch",
+            "en": "Main audio output, 1/8-inch TRS, unbalanced"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang, 3,5-mm-Klinke (TRS)",
+            "en": "Headphone output, 1/8-inch TRS"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Audioeingang (Buchsenart vom Hersteller nicht angegeben)",
+            "en": "External audio input (jack type not stated by the manufacturer)"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Netzteil-Anschluss 12 V DC, 1000 mA",
+            "en": "Power adapter input, 12 V DC, 1000 mA"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/wasp-deluxe",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

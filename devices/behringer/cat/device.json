@@ -1,0 +1,158 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "CAT",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer CAT, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "32a663879fea4665bf68b7d6abfb1cff",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der CAT ist ein duophoner Analogsynthesizer von Behringer nach dem Vorbild des Octave Cat. Er besitzt zwei Oszillatoren mit mischbaren Wellenformen (VCO 1: Suboktave, Sägezahn, Dreieck, Puls; VCO 2: Suboktave, Rechteck, Sägezahn), ein 4-Pol-Tiefpassfilter mit 24 dB pro Oktave, eine VCA-Hüllkurve (ADSR oder AR) und einen LFO. Im POLY-Modus spielt VCO 1 die höchste und VCO 2 die tiefste gehaltene Note; per Poly-Kette sind 16 Stimmen möglich. Das Gerät läuft als Desktop-Modul oder im Eurorack-Format (70 HP). Auf der Herstellerseite wird kein Programmspeicher genannt. Quelle: Behringer-Herstellerseite (0718-AAH).",
+          "features": [
+            "Duophon mit 2 Oszillatoren und mischbaren Wellenformen",
+            "4-Pol-Tiefpassfilter, 24 dB/Okt, Selbstoszillation",
+            "VCA-Hüllkurve ADSR oder AR, LFO",
+            "Poly-Kette bis 16 Stimmen",
+            "CV- und Gate-Ein-/Ausgänge",
+            "Desktop oder Eurorack (70 HP)",
+            "MIDI DIN (In/Thru) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The CAT is a duophonic analog synthesizer from Behringer modeled on the Octave Cat. It has two oscillators with mixable waveforms (VCO 1: sub octave, sawtooth, triangle, pulse; VCO 2: sub octave, square, sawtooth), a 4-pole 24 dB/octave low-pass filter, a VCA envelope (ADSR or AR) and an LFO. In POLY mode VCO 1 plays the highest and VCO 2 the lowest held note; a poly chain allows 16 voices. It works as a desktop unit or in Eurorack format (70 HP). The manufacturer page names no program memory. Source: Behringer manufacturer page (0718-AAH).",
+          "features": [
+            "Duophonic with 2 oscillators and mixable waveforms",
+            "4-pole low-pass filter, 24 dB/oct, self-oscillation",
+            "VCA envelope ADSR or AR, LFO",
+            "Poly chain up to 16 voices",
+            "CV and gate inputs and outputs",
+            "Desktop or Eurorack (70 HP)",
+            "MIDI DIN (In/Thru) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle",
+            "en": "MIDI IN, 5-pin DIN, 16 channels"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU, 5-polige DIN-Buchse",
+            "en": "MIDI THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB Typ B, klassenkonformes USB-MIDI",
+            "en": "USB Type B, class-compliant USB MIDI"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Audioeingang, 3,5-mm-Klinke TS",
+            "en": "External audio input, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 3,
+          "note": {
+            "de": "Hauptausgang hoch und tief (6,3-mm-Klinke TS) und Hauptausgang 3,5-mm-Klinke TS",
+            "en": "Main output high and low (1/4-inch TS) and main output 3.5 mm TS"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörer, 3,5-mm-Klinke TRS",
+            "en": "Headphones, 3.5 mm TRS"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 3,
+          "note": {
+            "de": "VCF-Cutoff-, VCF-Resonanz- und VCA-CV-Eingang (3,5 mm)",
+            "en": "VCF cutoff, VCF resonance and VCA CV inputs (3.5 mm)"
+          }
+        },
+        {
+          "type": "gate-in",
+          "count": 1,
+          "note": {
+            "de": "Gate-Eingang, 3,5-mm-Klinke TS",
+            "en": "Gate input, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "gate-out",
+          "count": 1,
+          "note": {
+            "de": "Gate-Ausgang, 3,5-mm-Klinke TS",
+            "en": "Gate output, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "cv-out",
+          "count": 1,
+          "note": {
+            "de": "ADSR-Ausgang, 3,5-mm-Klinke TS",
+            "en": "ADSR output, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Externes Netzteil 12 V DC, 1000 mA",
+            "en": "External power adapter 12 V DC, 1000 mA"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/cat",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

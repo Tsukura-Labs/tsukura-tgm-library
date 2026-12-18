@@ -1,0 +1,112 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Odyssey",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Odyssey, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "c87b8da425e34857a7bcaba8109127fe",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der Odyssey ist ein duophoner Analogsynthesizer von Behringer mit 37 halbgewichteten Tasten (Anschlagdynamik), der den ARP Odyssey nachbildet. Er hat zwei analoge Oszillatoren (VCO 2 mit Sync zu VCO 1), drei wählbare Filtermodi (2-Pol MKI/4023, 4-Pol MKII/4035, 4-Pol MKIII/4075), Hochpassfilter, Drive, AR- und ADSR-Hüllkurven, Rauschgenerator mit Sample & Hold und Ringmodulation. Dazu kommen ein Arpeggiator, ein 32-Schritt-Sequenzer mit 64 Pattern-Plätzen in 8 Bänken zu 8 sowie Klark-Teknik-Effekte mit 32 Programmen. Die Pattern-Plätze speichern Sequenzen, keine Klangprogramme. Quelle: Behringer-Herstellerseite (0722-AAB).",
+          "features": [
+            "Duophon, 2 analoge Oszillatoren mit Sync",
+            "3 wählbare Filtermodi (MKI, MKII, MKIII), Hochpassfilter, Drive",
+            "AR- und ADSR-Hüllkurven, Rauschen, Sample & Hold, Ringmodulation",
+            "Arpeggiator",
+            "32-Schritt-Sequenzer, 64 Pattern-Plätze in 8 Bänken zu 8",
+            "Klark-Teknik-Effekte mit 32 Programmen",
+            "37 halbgewichtete Tasten mit Anschlagdynamik",
+            "MIDI DIN (In/Out), USB-MIDI, CV/Gate/Trigger"
+          ]
+        },
+        "en": {
+          "description": "The Odyssey is a duophonic analog synthesizer from Behringer with 37 semi-weighted keys (velocity) that recreates the ARP Odyssey. It has two analog oscillators (VCO 2 can sync to VCO 1), three selectable filter modes (2-pole MKI/4023, 4-pole MKII/4035, 4-pole MKIII/4075), a high-pass filter, drive, AR and ADSR envelopes, a noise generator with sample and hold, and ring modulation. It also has an arpeggiator, a 32-step sequencer with 64 pattern locations in 8 banks of 8, and Klark Teknik effects with 32 programs. The pattern locations store sequences, not sound programs. Source: Behringer manufacturer page (0722-AAB).",
+          "features": [
+            "Duophonic, 2 analog oscillators with sync",
+            "3 selectable filter modes (MKI, MKII, MKIII), high-pass filter, drive",
+            "AR and ADSR envelopes, noise, sample and hold, ring modulation",
+            "Arpeggiator",
+            "32-step sequencer, 64 pattern locations in 8 banks of 8",
+            "Klark Teknik effects with 32 programs",
+            "37 semi-weighted keys with velocity",
+            "MIDI DIN (In/Out), USB MIDI, CV/gate/trigger"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse",
+            "en": "MIDI IN, 5-pin DIN"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT, 5-polige DIN-Buchse",
+            "en": "MIDI OUT, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB, klassenkonformes MIDI-Gerät",
+            "en": "USB, class-compliant MIDI device"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 1,
+          "note": {
+            "de": "CV-Buchsen für Modularsysteme (genaue Zahl auf der Herstellerseite nicht genannt)",
+            "en": "CV jacks for modular equipment (exact count not stated on the manufacturer page)"
+          }
+        },
+        {
+          "type": "gate-in",
+          "count": 1,
+          "note": {
+            "de": "Gate- und Trigger-Buchsen (genaue Zahl auf der Herstellerseite nicht genannt)",
+            "en": "Gate and trigger jacks (exact count not stated on the manufacturer page)"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/odyssey",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

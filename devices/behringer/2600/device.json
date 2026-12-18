@@ -1,0 +1,144 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-aai (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "2600",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer 2600, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "0c1c808d5db2492e901c50bcf1702747",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der 2600 ist ein semi-modularer Analogsynthesizer von Behringer mit drei Oszillatoren, werkseitig vorverdrahteter Signalführung und digitalem Federhall (95 HP). Er hat einen 4-Pol-Tiefpassfilter mit Auswahl der Schaltung 4012/4072, Ringmodulator, Rauschgenerator, Sample & Hold, Hüllkurvenfolger, ADSR- und AR-Hüllkurve, zwei LFOs und einen VCA. Der Hersteller beschreibt ihn als mehrstimmig (multiphon); die Tastatur-Stimmen lassen sich zwischen Mono und Duo umschalten. Ein Programmspeicher wird nicht genannt. Quelle: Behringer-Produktseite (behringer.com/en/products/0718-aai).",
+          "features": [
+            "Drei VCOs (0,03 Hz bis 40 kHz) mit LFO-Modus, FM- und PWM-Eingängen",
+            "4-Pol-Tiefpassfilter mit Schaltungswahl 4012/4072",
+            "Ringmodulator, Rauschgenerator, Sample & Hold, Hüllkurvenfolger, Lag-Prozessor",
+            "ADSR- und AR-Hüllkurve, zwei LFOs, VCA",
+            "Digitaler Federhall",
+            "Vorverdrahtet, Patchfeld mit 3,5-mm-Buchsen",
+            "Stimmenmodus Mono oder Duo",
+            "MIDI (DIN, 16 Kanäle) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The 2600 is a semi-modular analog synthesizer from Behringer with three oscillators, factory pre-wired signal routing and a digital spring reverb (95 HP). It has a 4-pole low-pass filter with a selectable 4012/4072 circuit, ring modulator, noise generator, sample and hold, envelope follower, ADSR and AR envelopes, two LFOs and a VCA. The manufacturer lists it as multiphonic; the keyboard voice mode can be switched between mono and duo. No program memory is stated. Source: Behringer product page (behringer.com/en/products/0718-aai).",
+          "features": [
+            "Three VCOs (0.03 Hz to 40 kHz) with LFO mode, FM and PWM inputs",
+            "4-pole low-pass filter with 4012/4072 circuit selection",
+            "Ring modulator, noise generator, sample and hold, envelope follower, lag processor",
+            "ADSR and AR envelopes, two LFOs, VCA",
+            "Digital spring reverb",
+            "Pre-wired, patch bay with 3.5 mm jacks",
+            "Voice mode mono or duo",
+            "MIDI (DIN, 16 channels) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle (Kanal per 4 DIP-Schalter an der Rückseite)",
+            "en": "MIDI IN, 5-pin DIN, 16 channels (channel set with 4 DIP switches on the rear panel)"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU, 5-polige DIN-Buchse",
+            "en": "MIDI THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB Typ B, klassenkonformes USB-2.0-MIDI",
+            "en": "USB type B, class-compliant USB 2.0 MIDI"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 2,
+          "note": {
+            "de": "Ausgänge, 6,3-mm-Klinke (TS)",
+            "en": "Outputs, 1/4-inch TS"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang, 3,5-mm-Stereoklinke (TRS) mit Pegelregler",
+            "en": "Headphone output, 1/8-inch TRS stereo with level control"
+          }
+        },
+        {
+          "type": "clock-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Takt für Sample & Hold, 3,5-mm-Klinke (TS), Schwelle über 3 V",
+            "en": "External clock for sample and hold, 1/8-inch TS, threshold above 3 V"
+          }
+        },
+        {
+          "type": "clock-out",
+          "count": 1,
+          "note": {
+            "de": "Interner Takt von Sample & Hold, 3,5-mm-Klinke (TS)",
+            "en": "Internal sample and hold clock, 1/8-inch TS"
+          }
+        },
+        {
+          "type": "footswitch",
+          "count": 2,
+          "note": {
+            "de": "Fußschalter für Interval Latch und Portamento, 6,3-mm-Klinke (TRS)",
+            "en": "Footswitch inputs for interval latch and portamento, 1/4-inch TRS"
+          }
+        },
+        {
+          "type": "other",
+          "count": 1,
+          "note": {
+            "de": "Patchfeld mit 3,5-mm-Buchsen für Audio, CV, Gate und Trigger; genaue Anzahl siehe Handbuch",
+            "en": "Patch bay with 3.5 mm jacks for audio, CV, gate and trigger; see the manual for the exact count"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/2600",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

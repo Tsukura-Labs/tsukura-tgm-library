@@ -1,0 +1,122 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Physis Piano",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Viscount Physis Piano (series), Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "4a2018affab3402bb3708c2ae1e38737",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Physis Piano ist die Digitalpiano-Serie der Viscount-Sparte Physis (San Marino/Italien); die Klänge von Klavier, E-Piano und Mallet entstehen durch Physical Modeling statt aus Samples. Zur Serie zählen H1, H2, V100 und G1000 sowie die Controller-Tastatur K4 EX; welches Modell gemeint ist, ließ sich nicht klären, deshalb beschreibt dieser Eintrag die Serie, im Einzelnen den H1. Der H1 hat 88 Holztasten (Fatar TP/40 wood), sechs Klangkategorien (Piano, E-Piano, Mallet, Keyboard, Ensemble, Bass/Guitar) mit je 32 Presets und 32 überschreibbaren Speicherplätzen sowie USB zum Rechner und MIDI. Der vom Gerät gemeldete USB-MIDI-Portname ist nicht belegt; es gibt keine belegte Liste von Klangnamen mit Bank- und Programmwechselfolge, daher enthält dieser Eintrag keine Klänge und keine Bänke. Quellen: Bonedo-Test des Physis Piano H1 und pianobuyer.com.",
+          "features": [
+            "Physical Modeling für Klavier, E-Piano und Mallet, unbegrenzte Polyphonie",
+            "H1: 88 Holztasten, sechs Klangkategorien mit je 32 Presets und 32 Speicherplätzen",
+            "Dual- und Split-Modus, Zwei-Spur-Rekorder",
+            "USB zum Rechner, USB-Stick-Anschluss, MIDI",
+            "Fünf Pedaleingänge am H1"
+          ]
+        },
+        "en": {
+          "description": "Physis Piano is the digital piano series of Viscount's Physis division (San Marino/Italy); piano, electric piano and mallet sounds are produced by physical modeling instead of samples. The series includes the H1, H2, V100 and G1000 as well as the K4 EX controller keyboard; it could not be established which model is meant, so this entry describes the series, in detail the H1. The H1 has 88 wooden keys (Fatar TP/40 wood), six sound categories (Piano, E-Piano, Mallet, Keyboard, Ensemble, Bass/Guitar) with 32 presets and 32 user-overwritable slots each, plus USB to host and MIDI. The USB MIDI port name the unit reports is not documented; there is no verifiable list of sound names with bank and program change sequence, so this entry contains no sounds and no banks. Sources: Bonedo review of the Physis Piano H1 and pianobuyer.com.",
+          "features": [
+            "Physical modeling for piano, electric piano and mallet, unlimited polyphony",
+            "H1: 88 wooden keys, six sound categories with 32 presets and 32 user slots each",
+            "Dual and split modes, two-track recorder",
+            "USB to host, USB stick port, MIDI",
+            "Five pedal inputs on the H1"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB zum Rechner (H1)",
+            "en": "USB to host (H1)"
+          }
+        },
+        {
+          "type": "storage",
+          "count": 1,
+          "note": {
+            "de": "USB-Stick-Anschluss vorne links (H1)",
+            "en": "USB stick port, front left (H1)"
+          }
+        },
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Anschluss (H1; Aufbau laut Test \"MIDI-Trio\")",
+            "en": "MIDI connection (H1; described in the review as \"MIDI trio\")"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Anschluss (H1)",
+            "en": "MIDI connection (H1)"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang vorne links (H1)",
+            "en": "Headphone output, front left (H1)"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 2,
+          "note": {
+            "de": "Ein symmetrisches Paar (XLR) und ein unsymmetrisches Paar (6,3-mm-Klinke) (H1)",
+            "en": "One balanced pair (XLR) and one unbalanced pair (1/4-inch jack) (H1)"
+          }
+        },
+        {
+          "type": "sustain-pedal",
+          "count": 1,
+          "note": {
+            "de": "Pedaleingänge: Sustain, Sostenuto, Soft, zwei Control-Pedale (H1)",
+            "en": "Pedal inputs: sustain, sostenuto, soft, two control pedals (H1)"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "viscount/physis-piano",
+  "images": {},
+  "manufacturer": {
+    "name": "Viscount",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

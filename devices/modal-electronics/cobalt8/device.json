@@ -1,0 +1,179 @@
+{
+  "authors": [],
+  "banks": [
+    {
+      "lsb": -1,
+      "msb": 0,
+      "name": "Bank 0 (patch 000-099)",
+      "uuid": "5537f536e51844979c24edc070c91774"
+    },
+    {
+      "lsb": -1,
+      "msb": 1,
+      "name": "Bank 1 (patch 000-099)",
+      "uuid": "1b549876eafc4a61ae150a4a5041d247"
+    },
+    {
+      "lsb": -1,
+      "msb": 2,
+      "name": "Bank 2 (patch 000-099)",
+      "uuid": "afaf4e15b03742cb8c7877eda7da7232"
+    },
+    {
+      "lsb": -1,
+      "msb": 3,
+      "name": "Bank 3 (patch 000-099)",
+      "uuid": "7bd2bb74219346078233c2754a1e650b"
+    },
+    {
+      "lsb": -1,
+      "msb": 4,
+      "name": "Bank 4 (patch 000-099)",
+      "uuid": "25fdae75728b43e8908d3309979b157c"
+    }
+  ],
+  "description": "The COBALT8 is an eight-voice extended virtual-analogue synthesizer from Modal Electronics with two oscillator groups, 40 algorithms, 31 filter types, three effect engines, a step sequencer and arpeggiator, and MPE support. It has 500 patch memories and ships with 300 factory programs. According to the manual a bank change (controller 0, value 0-4) followed by a program change (0-99) loads the patch; these five banks are listed. The manual contains no name list of the factory programs, so there are no sounds. Source: Modal COBALT8 User Manual (OS Version 2.1), sections Specification and MIDI.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI IN (5-polige DIN-Buchse)",
+            "en": "MIDI IN (5-pin DIN)"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT (5-polige DIN-Buchse)",
+            "en": "MIDI OUT (5-pin DIN)"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB Typ B, klassenkonform (MIDI und MODALapp)",
+            "en": "USB type B, class-compliant (MIDI and MODALapp)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Line-Ausgänge, 6,3-mm-Klinke (Dual-Mono)",
+            "en": "Line outputs, 1/4-inch TS (dual-mono)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang 6,3 mm TRS",
+            "en": "Headphone output, 1/4-inch TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Stereo-Audioeingang, 3,5-mm-TRS",
+            "en": "Stereo audio input, 3.5 mm TRS"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Analoger Clock-Sync-Eingang (3,5 mm)",
+            "en": "Analogue clock sync input (3.5 mm)"
+          },
+          "type": "sync-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Analoger Clock-Sync-Ausgang (3,5 mm)",
+            "en": "Analogue clock sync output (3.5 mm)"
+          },
+          "type": "sync-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Expression-Pedal-Eingang (6,3 mm TRS)",
+            "en": "Expression pedal input (1/4-inch TRS)"
+          },
+          "type": "expression-pedal"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sustain-Pedal-Eingang (6,3 mm TS)",
+            "en": "Sustain pedal input (1/4-inch TS)"
+          },
+          "type": "sustain-pedal"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der COBALT8 ist ein achtstimmiger erweiterter Virtual-Analog-Synthesizer von Modal Electronics mit zwei Oszillatorgruppen, 40 Algorithmen, 31 Filtertypen, drei Effekt-Engines, Step-Sequenzer und Arpeggiator sowie MPE-Unterstützung. Der Speicher hat 500 Patches und wird mit 300 Werks-Programmen ausgeliefert. Laut Handbuch wählt ein Bankwechsel (Controller 0, Wert 0-4) gefolgt von einem Programmwechsel (0-99) den Patch; eingetragen sind diese fünf Bänke. Eine Namensliste der Werks-Programme steht nicht im Handbuch, deshalb gibt es keine Klänge. Quelle: Modal COBALT8 User Manual (OS Version 2.1), Abschnitte Specification und MIDI.",
+          "features": [
+            "Acht Stimmen, zwei Oszillatorgruppen mit 40 Algorithmen",
+            "31 Filtertypen",
+            "Drei Effekt-Engines mit 26 Effekt-Algorithmen",
+            "500 Patch-Speicher in fünf Bänken zu je 100, 300 Werks-Programme",
+            "Step-Sequenzer (64 Schritte) und Arpeggiator",
+            "MPE-Unterstützung, USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The COBALT8 is an eight-voice extended virtual-analogue synthesizer from Modal Electronics with two oscillator groups, 40 algorithms, 31 filter types, three effect engines, a step sequencer and arpeggiator, and MPE support. It has 500 patch memories and ships with 300 factory programs. According to the manual a bank change (controller 0, value 0-4) followed by a program change (0-99) loads the patch; these five banks are listed. The manual contains no name list of the factory programs, so there are no sounds. Source: Modal COBALT8 User Manual (OS Version 2.1), sections Specification and MIDI.",
+          "features": [
+            "Eight voices, two oscillator groups with 40 algorithms",
+            "31 filter types",
+            "Three effect engines with 26 effect algorithms",
+            "500 patch memories in five banks of 100, 300 factory programs",
+            "Step sequencer (64 steps) and arpeggiator",
+            "MPE support, USB MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "COBALT8",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Modal Electronics COBALT8, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "da128cd4b6e7430bbd2a25f14f6dec9f"
+  },
+  "id": "modal-electronics/cobalt8",
+  "images": {},
+  "manufacturer": {
+    "name": "Modal Electronics",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

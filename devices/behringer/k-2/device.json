@@ -1,0 +1,98 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-AAG (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "K-2",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer K-2, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "ce2092f57be042cf9895269c1d1b8a4b",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der K-2 ist ein monophoner, semi-modularer Analogsynthesizer von Behringer, der sich an Korg-Synthesizer von 1978 bis 1983 anlehnt. Er hat zwei Oszillatoren mit je vier wählbaren Wellenformen, Hochpass-/Tiefpassfilter, zwei Hüllkurven und einen LFO (0,1 bis 22 Hz). Durch die Standard-Verschaltung lässt er sich ohne Patchkabel spielen; ein Patchfeld erlaubt zusätzliche Verbindungen. Mehrere K-2 lassen sich über Poly Chain zu bis zu 16 Stimmen verbinden. Der Hersteller nennt keinen Programmspeicher. Quelle: Behringer-Produktseite (behringer.com/en/products/0718-AAG).",
+          "features": [
+            "Zwei Oszillatoren mit je vier wählbaren Wellenformen",
+            "Hochpass-/Tiefpassfilter mit Peak (Resonanz)",
+            "Zwei analoge Hüllkurven für Filter und VCA",
+            "LFO mit 0,1 bis 22 Hz",
+            "Semi-modular mit Standard-Verschaltung ohne Patchkabel",
+            "Externer Audioeingang",
+            "Poly Chain bis 16 Stimmen",
+            "Eurorack-kompatibles Hauptmodul",
+            "USB/MIDI mit Kanal- und Stimmenprioritäts-Auswahl"
+          ]
+        },
+        "en": {
+          "description": "The K-2 is a monophonic, semi-modular analog synthesizer from Behringer inspired by Korg synthesizers from 1978 to 1983. It has two oscillators with four selectable waveforms each, a high-pass/low-pass filter, two envelopes and an LFO (0.1 to 22 Hz). Its default routing lets it be played without patch cables; a patchbay allows additional connections. Several K-2 units can be linked via Poly Chain for up to 16 voices. The manufacturer states no program memory. Source: Behringer product page (behringer.com/en/products/0718-AAG).",
+          "features": [
+            "Two oscillators with four selectable waveforms each",
+            "High-pass/low-pass filter with peak (resonance)",
+            "Two analog envelopes for filter and VCA",
+            "LFO from 0.1 to 22 Hz",
+            "Semi-modular with default routing, no patch cables needed",
+            "External audio input",
+            "Poly Chain up to 16 voices",
+            "Eurorack-compatible main module",
+            "USB/MIDI with channel and voice priority selection"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB/MIDI (Anschlussart vom Hersteller nicht angegeben)",
+            "en": "USB/MIDI (connector type not stated by the manufacturer)"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Audioeingang",
+            "en": "External audio input"
+          }
+        },
+        {
+          "type": "other",
+          "count": 1,
+          "note": {
+            "de": "Patchfeld (Multi-I/O) zum Anschluss externer Geräte; Anzahl der Buchsen vom Hersteller nicht angegeben",
+            "en": "Patchbay (multi-I/O) for connecting external devices; number of jacks not stated by the manufacturer"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/k-2",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

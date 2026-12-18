@@ -1,0 +1,144 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "UB-Xa",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer UB-Xa, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "e0436f6cf3f24fe38901401ced824eb8",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der UB-Xa ist ein 16-stimmiger, bitimbraler Analogsynthesizer von Behringer mit 61 Tasten (Anschlagdynamik und polyphoner Aftertouch). Jede Stimme hat zwei analoge Oszillatoren und einen Tiefpassfilter, der zwischen 2-Pol (12 dB) und 4-Pol (24 dB) umschaltbar ist, dazu zwei ADSR-Hüllkurven und zwei LFOs. Acht Atrophy-Profile bilden gealterte Bauteile nach und werden mit jedem Patch gespeichert. Es gibt 512 Patch-Speicher, die jeweils eine 64-Schritt-Sequenz enthalten, sowie Arpeggiator, Split- und Double-Betrieb und MPE. Quelle: Behringer-Herstellerseite (0722-AAF); eine Liste der Werksklänge wurde nicht übernommen.",
+          "features": [
+            "16 analoge Stimmen, bitimbral, 2 Oszillatoren pro Stimme",
+            "Tiefpassfilter 2-Pol/4-Pol umschaltbar",
+            "2 ADSR-Hüllkurven und 2 LFOs",
+            "8 Atrophy-Profile, pro Patch gespeichert",
+            "512 Patch-Speicher mit je 64-Schritt-Sequenz",
+            "Arpeggiator, Split, Double, Unison, Chord",
+            "61 Tasten mit Anschlagdynamik und polyphonem Aftertouch, MPE",
+            "MIDI DIN (In/Out/Thru) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The UB-Xa is a 16-voice, bi-timbral analog synthesizer from Behringer with 61 keys (velocity and polyphonic aftertouch). Each voice has two analog oscillators and a low-pass filter switchable between 2-pole (12 dB) and 4-pole (24 dB), plus two ADSR envelopes and two LFOs. Eight Atrophy profiles emulate worn analog components and are saved with each patch. It offers 512 patch memories, each holding a 64-step sequence, as well as an arpeggiator, split and double modes and MPE. Source: Behringer manufacturer page (0722-AAF); no factory sound list is included.",
+          "features": [
+            "16 analog voices, bi-timbral, 2 oscillators per voice",
+            "Low-pass filter switchable 2-pole/4-pole",
+            "2 ADSR envelopes and 2 LFOs",
+            "8 Atrophy profiles, saved per patch",
+            "512 patch memories, each with a 64-step sequence",
+            "Arpeggiator, split, double, unison, chord",
+            "61 keys with velocity and polyphonic aftertouch, MPE",
+            "MIDI DIN (In/Out/Thru) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle",
+            "en": "MIDI IN, 5-pin DIN, 16 channels"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT, 5-polige DIN-Buchse",
+            "en": "MIDI OUT, 5-pin DIN"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU, 5-polige DIN-Buchse",
+            "en": "MIDI THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, klassenkonformes USB-MIDI",
+            "en": "USB 2.0 Type B, class-compliant USB MIDI"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 2,
+          "note": {
+            "de": "Hauptausgang links/rechts (Stereo)",
+            "en": "Main output left/right (stereo)"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang",
+            "en": "Headphone output"
+          }
+        },
+        {
+          "type": "expression-pedal",
+          "count": 2,
+          "note": {
+            "de": "Vibrato- und Filter-Pedal, 6,3-mm-Klinke TRS (Pedale nicht enthalten)",
+            "en": "Vibrato and filter pedal inputs, 1/4-inch TRS (pedals not included)"
+          }
+        },
+        {
+          "type": "sustain-pedal",
+          "count": 2,
+          "note": {
+            "de": "Sustain und Hold, je 6,3-mm-Klinke mono",
+            "en": "Sustain and Hold footswitch inputs, 1/4-inch mono"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Netzanschluss IEC, internes Netzteil 100 bis 240 V",
+            "en": "IEC mains connector, internal PSU 100 to 240 V"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/ub-xa",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

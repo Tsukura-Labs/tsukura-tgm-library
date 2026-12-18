@@ -1,0 +1,162 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0722-AAM (MS-1-BK) (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "MS-1",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer MS-1, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "9c9f392fd0bd4bfead4e9180d4c32523",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der MS-1 ist ein monophoner Analogsynthesizer von Behringer mit 32 halbgewichteten Tasten, rein analogem Signalweg und einem VCO im Stil des 3340. Der Oszillator liefert vier mischbare Wellenformen (Sägezahn, Dreieck, Rechteck/PWM und Sub-Oszillator); das resonante Filter wird von sechs FM-Quellen nach dem Vorbild von NovaMod moduliert. Dazu kommen ein 32-Schritt-Sequenzer mit 64 Speicherplätzen (8 Bänke zu 8 Patterns) und ein Arpeggiator. Ein Speicher für Klangprogramme wird nicht genannt. Quelle: Behringer-Produktseite (behringer.com/en/products/0722-AAM, MS-1-BK).",
+          "features": [
+            "32 halbgewichtete Tasten",
+            "VCO im 3340-Stil mit vier mischbaren Wellenformen, Bereiche 16', 8', 4', 2'",
+            "Resonantes Filter (10 Hz bis 20 kHz) mit sechs FM-Quellen",
+            "ADSR-Hüllkurve mit Gate, Gate + Trigger und LFO",
+            "32-Schritt-Sequenzer, 64 Patterns in 8 Bänken zu je 8",
+            "Arpeggiator mit mehreren Mustern",
+            "Glide und Rauschgenerator",
+            "Ansteckbarer Handgriff mit Pitch-Bend-Rad, Umhängegurt",
+            "MIDI über DIN und USB"
+          ]
+        },
+        "en": {
+          "description": "The MS-1 is a monophonic analog synthesizer from Behringer with 32 semi-weighted keys, a pure analog signal path and a 3340-style VCO. The oscillator provides four mixable waveforms (sawtooth, triangle, square/PWM and sub-oscillator); the resonant filter is modulated by six FM sources modeled on NovaMod. A 32-step sequencer with 64 memory locations (8 banks of 8 patterns) and an arpeggiator are included. No memory for sound programs is stated. Source: Behringer product page (behringer.com/en/products/0722-AAM, MS-1-BK).",
+          "features": [
+            "32 semi-weighted keys",
+            "3340-style VCO with four mixable waveforms, ranges 16', 8', 4', 2'",
+            "Resonant filter (10 Hz to 20 kHz) with six FM sources",
+            "ADSR envelope with gate, gate + trigger and LFO",
+            "32-step sequencer, 64 patterns in 8 banks of 8",
+            "Arpeggiator with several patterns",
+            "Glide and noise generator",
+            "Attachable handgrip with pitch bend wheel, guitar strap",
+            "MIDI over DIN and USB"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN (DIN oder USB)",
+            "en": "MIDI IN (DIN or USB)"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT (DIN oder USB)",
+            "en": "MIDI OUT (DIN or USB)"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU (DIN oder USB)",
+            "en": "MIDI THRU (DIN or USB)"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB-MIDI",
+            "en": "USB MIDI"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "Hauptausgang (Buchsenart vom Hersteller nicht angegeben)",
+            "en": "Main output (jack type not stated by the manufacturer)"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang",
+            "en": "Headphone output"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Audioeingang",
+            "en": "External audio input"
+          }
+        },
+        {
+          "type": "cv-out",
+          "count": 1,
+          "note": {
+            "de": "Velocity-Ausgang",
+            "en": "Velocity output"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 1,
+          "note": {
+            "de": "VCF-CV-Eingang",
+            "en": "VCF CV input"
+          }
+        },
+        {
+          "type": "clock-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Takteingang",
+            "en": "External clock input"
+          }
+        },
+        {
+          "type": "other",
+          "count": 3,
+          "note": {
+            "de": "CV, Gate und Hold (Signalrichtung vom Hersteller nicht angegeben)",
+            "en": "CV, Gate and Hold (signal direction not stated by the manufacturer)"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/ms-1",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,152 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Crave",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Crave, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "da50c2409b5d42d48f1fe9290d9bae25",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der Crave ist ein monophoner, semimodularer Analogsynthesizer von Behringer mit einem 3340-Oszillator (Puls oder umgekehrter Sägezahn), Rauschquelle und einem Leiterfilter (Tief- oder Hochpass, 24 dB pro Oktave). Hinzu kommen ein LFO, eine ADS-Hüllkurve, Glide und ein Arpeggiator mit 8 Spielreihenfolgen. Der Step-Sequenzer bietet bis zu 32 Schritte pro Pattern und 64 Patterns in 8 Bänken zu je 8, mit Swing und Ratchets; er speichert Sequenz-Patterns, keine Klangprogramme. Mehrere Geräte lassen sich zu bis zu 16 Stimmen verketten, ein Patchfeld mit 3,5-mm-Buchsen ist vorhanden. Quelle: Behringer-Herstellerseite (0718-AAJ, Spezifikationen).",
+          "features": [
+            "1 Oszillator (3340), Rauschquelle",
+            "Leiterfilter, Tief- oder Hochpass, 24 dB/Okt",
+            "LFO, ADS-Hüllkurve, Glide",
+            "Arpeggiator mit 8 Spielreihenfolgen",
+            "Step-Sequenzer: 32 Schritte, 64 Patterns in 8 Bänken zu 8",
+            "Poly-Kette bis 16 Stimmen",
+            "Patchfeld mit 3,5-mm-Buchsen",
+            "MIDI DIN (In/Out-Thru) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Crave is a monophonic, semi-modular analog synthesizer from Behringer with a 3340 oscillator (pulse or reverse sawtooth), a noise source and a ladder filter (low-pass or high-pass, 24 dB/octave). It also has an LFO, an ADS envelope, glide and an arpeggiator with 8 play orders. The step sequencer offers up to 32 steps per pattern and 64 patterns in 8 banks of 8, with swing and ratchets; it stores sequence patterns, not sound programs. Several units can be chained to up to 16 voices, and a patch bay with 3.5 mm jacks is included. Source: Behringer manufacturer page (0718-AAJ, specifications).",
+          "features": [
+            "1 oscillator (3340), noise source",
+            "Ladder filter, low-pass or high-pass, 24 dB/oct",
+            "LFO, ADS envelope, glide",
+            "Arpeggiator with 8 play orders",
+            "Step sequencer: 32 steps, 64 patterns in 8 banks of 8",
+            "Poly chain up to 16 voices",
+            "Patch bay with 3.5 mm jacks",
+            "MIDI DIN (In/Out-Thru) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle",
+            "en": "MIDI IN, 5-pin DIN, 16 channels"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT/THRU, 5-polige DIN-Buchse",
+            "en": "MIDI OUT/THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, klassenkonformes USB-MIDI",
+            "en": "USB 2.0 Type B, class-compliant USB MIDI"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "VCA-/Line-Ausgang, 3,5-mm-Klinke TS",
+            "en": "VCA/line output, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörer, 3,5-mm-Klinke TRS",
+            "en": "Headphones, 3.5 mm TRS"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Audioeingang (Patchfeld, 3,5 mm)",
+            "en": "External audio input (patch bay, 3.5 mm)"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 1,
+          "note": {
+            "de": "Patchfeld-Eingänge für CV, FM, Filter, VCA, LFO-Rate, Tempo u. a. (3,5 mm TS)",
+            "en": "Patch bay inputs for CV, FM, filter, VCA, LFO rate, tempo and more (3.5 mm TS)"
+          }
+        },
+        {
+          "type": "cv-out",
+          "count": 1,
+          "note": {
+            "de": "Patchfeld-Ausgänge für Oszillator, Hüllkurve, Rauschen, LFO u. a. (3,5 mm TS)",
+            "en": "Patch bay outputs for oscillator, envelope, noise, LFO and more (3.5 mm TS)"
+          }
+        },
+        {
+          "type": "gate-out",
+          "count": 1,
+          "note": {
+            "de": "Gate-Ausgang, 3,5-mm-Klinke TS",
+            "en": "Gate output, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Externes Netzteil 12 V DC, 1000 mA",
+            "en": "External power adapter 12 V DC, 1000 mA"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/crave",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

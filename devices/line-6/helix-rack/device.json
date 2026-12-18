@@ -1,0 +1,97 @@
+{
+  "authors": [],
+  "banks": [
+    { "lsb": 0, "msb": -1, "name": "Setlist 1", "uuid": "1bbf39fa943b46b390f02e167a72b526" },
+    { "lsb": 1, "msb": -1, "name": "Setlist 2", "uuid": "4bd0bce7350c413ba2890751f600f8ee" },
+    { "lsb": 2, "msb": -1, "name": "Setlist 3", "uuid": "a1ba8f07baa843eca943c96b8aa635f8" },
+    { "lsb": 3, "msb": -1, "name": "Setlist 4", "uuid": "c0d5f087e57d4568af386948d0fcf65c" },
+    { "lsb": 4, "msb": -1, "name": "Setlist 5", "uuid": "d95ce29e183948eface4c39ddd2bfdd0" },
+    { "lsb": 5, "msb": -1, "name": "Setlist 6", "uuid": "9c422ae4a4ae4e9c8e262af765effce3" },
+    { "lsb": 6, "msb": -1, "name": "Setlist 7", "uuid": "350d02f869cf4a0d95a6c0662bb1b5fb" },
+    { "lsb": 7, "msb": -1, "name": "Setlist 8", "uuid": "c6297e89465b4fd58a0cab2d93259a20" }
+  ],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Effects",
+    "kind": 0,
+    "name": "Helix Rack",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Line 6 Helix Rack, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "d0c12a47cf444113afa0520669192c27",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Das Helix Rack von Line 6 ist die Rack-Version der Helix-Gitarren- und Effektprozessoren. Presets liegen in Setlists, die per MIDI Bank-Select LSB (CC 32, Werte 0-7) gewählt werden; direkt danach wählt ein Programmwechsel (0-127) das Preset der Setlist. Snapshots werden mit CC 69 (Werte 0-7) abgerufen, Preset vor/zurück mit CC 72. Das Senden von Programmwechseln beim Umschalten am Gerät lässt sich in den Globalen Einstellungen (MIDI/Tempo) abschalten. Die Preset-Namen der Setlists ändern sich mit Firmware und Nutzerinhalt; deshalb enthält dieser Eintrag nur die acht Setlists als Bänke und keine Klangnamen. Quellen: Line-6-Forum und Helix-Help-MIDI-Übersicht.",
+          "features": [
+            "Acht Setlists über Bank-Select LSB (CC 32, 0-7)",
+            "Preset-Wahl per Programmwechsel 0-127 innerhalb der Setlist",
+            "Snapshots per CC 69 (0-7), Preset vor/zurück per CC 72",
+            "MIDI-Programmwechsel-Senden/Empfangen in den Globalen Einstellungen schaltbar"
+          ]
+        },
+        "en": {
+          "description": "The Line 6 Helix Rack is the rackmount version of the Helix guitar and effects processors. Presets are stored in setlists, which are selected by MIDI Bank Select LSB (CC 32, values 0-7); a program change (0-127) sent directly afterwards selects the preset in that setlist. Snapshots are recalled with CC 69 (values 0-7), previous/next preset with CC 72. Sending program changes when switching on the unit can be turned off in Global Settings (MIDI/Tempo). Preset names in the setlists change with firmware and user content, so this entry lists only the eight setlists as banks and no sound names. Sources: Line 6 forum and the Helix Help MIDI overview.",
+          "features": [
+            "Eight setlists via Bank Select LSB (CC 32, 0-7)",
+            "Preset selection by program change 0-127 within the setlist",
+            "Snapshots via CC 69 (0-7), previous/next preset via CC 72",
+            "MIDI program change send/receive switchable in Global Settings"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Eingang",
+            "en": "MIDI input"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Ausgang",
+            "en": "MIDI output"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB zum Rechner",
+            "en": "USB to computer"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "line-6/helix-rack",
+  "images": {},
+  "manufacturer": {
+    "name": "Line 6",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

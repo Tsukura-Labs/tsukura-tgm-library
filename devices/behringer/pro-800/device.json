@@ -1,0 +1,144 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-ABF and PRO-800 manual (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "PRO-800",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer PRO-800, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "19b4a0a1eb9f4b658a47a3b568f101a9",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der PRO-800 ist ein analoger, achtstimmiger Synthesizer von Behringer mit zwei Oszillatoren pro Stimme, Polymod, 4-Pol-Tiefpassfilter, Arpeggiator und einem polyphonen 2-Spur-Sequenzer. Er hat 400 Programmspeicher in vier Bänken (A bis D) zu je 100 Programmen; die Bank wird per MIDI mit Controller 0 gewählt (laut Handbuch-Tabelle). Das Handbuch listet 100 Werks-Programme (00 bis 99), nennt dazu aber keine Bank und keine MIDI-Werte für die Bankwahl; deshalb sind hier weder Bänke noch Klänge eingetragen. Quelle: Behringer-Produktseite und PRO-800-Handbuch.",
+          "features": [
+            "8 analoge Stimmen mit je 2 Oszillatoren und Hard Sync",
+            "Polymod (Oszillator B und Filter-Hüllkurve)",
+            "4-Pol-Tiefpassfilter (24 dB/Okt.), selbstoszillierend",
+            "400 Programmspeicher in 4 Bänken (A bis D)",
+            "Arpeggiator und polyphoner 2-Spur-Sequenzer",
+            "Unisono, Akkordspeicher und polyphones Glide",
+            "MIDI mit NRPN/CC-Steuerung und Bulk-Dump",
+            "MIDI (DIN) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The PRO-800 is an analog 8-voice synthesizer from Behringer with two oscillators per voice, polymod, a 4-pole low-pass filter, an arpeggiator and a polyphonic 2-track sequencer. It has 400 program memories in four banks (A to D) of 100 programs each; the bank is selected over MIDI with controller 0 (per the manual's controller table). The manual lists 100 factory programs (00 to 99) but names neither their bank nor the MIDI values for bank selection, so no banks or sounds are entered here. Source: Behringer product page and PRO-800 manual.",
+          "features": [
+            "8 analog voices with 2 oscillators each and hard sync",
+            "Polymod (oscillator B and filter envelope)",
+            "4-pole low-pass filter (24 dB/oct), self-oscillating",
+            "400 program memories in 4 banks (A to D)",
+            "Arpeggiator and polyphonic 2-track sequencer",
+            "Unison, chord memory and polyphonic glide",
+            "MIDI with NRPN/CC control and bulk dump",
+            "MIDI (DIN) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Eingang, 5-polige DIN-Buchse, 16 Kanäle (Hersteller nennt 2 DIN-Buchsen In/Out/Thru)",
+            "en": "MIDI input, 5-pin DIN, 16 channels (manufacturer lists 2 DIN sockets for In/Out/Thru)"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Ausgang, 5-polige DIN-Buchse (Out/Thru, genaue Belegung vom Hersteller nicht angegeben)",
+            "en": "MIDI output, 5-pin DIN (Out/Thru, exact assignment not stated by the manufacturer)"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB Typ B, klassenkonformes USB-MIDI",
+            "en": "USB type B, class-compliant USB MIDI"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 2,
+          "note": {
+            "de": "Hauptausgang 6,3-mm-Klinke (TS) und Audio-Ausgang 3,5-mm-Klinke (TS), unsymmetrisch",
+            "en": "Main output 1/4-inch TS and audio output 1/8-inch TS, unbalanced"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang, 3,5-mm-Stereoklinke (TRS)",
+            "en": "Headphone output, 1/8-inch TRS"
+          }
+        },
+        {
+          "type": "footswitch",
+          "count": 1,
+          "note": {
+            "de": "Fußschalter, 6,3-mm-Klinke (TS)",
+            "en": "Footswitch, 1/4-inch TS"
+          }
+        },
+        {
+          "type": "sync-in",
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang, 3,5-mm-Klinke (TS)",
+            "en": "Sync input, 1/8-inch TS"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 1,
+          "note": {
+            "de": "Filter-CV-Eingang, 3,5-mm-Klinke (TS), 0 bis +10 V",
+            "en": "Filter CV input, 1/8-inch TS, 0 to +10 V"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Netzteil-Anschluss 12 V DC, 1200 mA",
+            "en": "Power adapter input, 12 V DC, 1200 mA"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/pro-800",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

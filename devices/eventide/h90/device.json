@@ -1,0 +1,124 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Effects",
+    "kind": 0,
+    "name": "H90 Harmonizer",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Eventide H90 Harmonizer, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "06968ac84dc84797a97efe89f55b9ea7",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der H90 Harmonizer von Eventide ist ein Multi-Effektpedal mit zwei Verarbeitungs-Engines, auf denen je ein Algorithmus läuft; beide können in Reihe oder parallel arbeiten. Ein Programm besteht aus zwei Algorithmus-Presets. Per MIDI-Programmwechsel werden Programme der Playlist geladen (PC 1 lädt Programm 1); einzelne Presets und ein Bank-Select sind per MIDI nicht ansprechbar, Bankwechsel gehen nur über frei zuordenbare Controller (Bank hoch/runter). Eine Playlist enthält 99 Programme, eine Bank 3 Programme. Da die Playlist vom Nutzer geordnet wird, enthält dieser Eintrag keine Klangnamen und keine Bänke. Quellen: Eventide-Forum (Bank/MIDI-Beitrag) und Sound-on-Sound-Test.",
+          "features": [
+            "Zwei Algorithmus-Engines, in Reihe oder parallel",
+            "Programmwechsel lädt Programme der Playlist (99 pro Playlist, 3 pro Bank)",
+            "Bank hoch/runter über frei zuordenbare MIDI-Controller",
+            "MIDI-Eingang, MIDI-Ausgang/Thru, USB-C für MIDI und Updates",
+            "Zwei Expression-/Schalter-Buchsen",
+            "Tuner, Tap-Tempo, MIDI-Sync, Looper"
+          ]
+        },
+        "en": {
+          "description": "The Eventide H90 Harmonizer is a multi-effects pedal with two processing engines, each running one algorithm; the two can run in series or in parallel. A Program consists of two algorithm presets. MIDI program change loads Programs of the playlist (PC 1 loads Program 1); individual presets and Bank Select cannot be addressed over MIDI, and bank changes work only through freely assignable controllers (Bank up/down). A playlist holds 99 Programs and a bank holds 3 Programs. Because the playlist is ordered by the user, this entry contains no sound names and no banks. Sources: Eventide forum (bank/MIDI post) and Sound on Sound review.",
+          "features": [
+            "Two algorithm engines, in series or in parallel",
+            "Program change loads playlist Programs (99 per playlist, 3 per bank)",
+            "Bank up/down via freely assignable MIDI controllers",
+            "MIDI input, MIDI out/thru, USB-C for MIDI and updates",
+            "Two expression pedal / switch jacks",
+            "Tuner, tap tempo, MIDI sync, looper"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse",
+            "en": "MIDI IN, 5-pin DIN"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT/THRU, 5-polige DIN-Buchse",
+            "en": "MIDI OUT/THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB-C für Updates und MIDI-Daten",
+            "en": "USB-C for updates and MIDI data"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Mono-/Stereo-Eingänge, umschaltbar Line/Instrument; zwei Paar Klinken auch als Insert oder Dual-Path-Eingänge",
+            "en": "Mono/stereo inputs, switchable line/instrument; two pairs of 1/4-inch jacks also serve as inserts or dual path inputs"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "Mono-/Stereo-Ausgänge auf der Rückseite",
+            "en": "Mono/stereo outputs on the rear panel"
+          }
+        },
+        {
+          "type": "expression-pedal",
+          "count": 2,
+          "note": {
+            "de": "Zwei Buchsen für Expression-Pedale oder Schalter",
+            "en": "Two jacks for expression pedals or switches"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Hohlstecker 9-12 V DC, mindestens 1 A, Plus innen",
+            "en": "Barrel connector 9-12 V DC, at least 1 A, center positive"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "eventide/h90",
+  "images": {},
+  "manufacturer": {
+    "name": "Eventide",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

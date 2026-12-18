@@ -1,0 +1,122 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-abe (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "TORO",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer TORO, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "960d8734d364486cb76f39e2fa024525",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der TORO ist ein monophoner analoger Bass-Synthesizer von Behringer im Eurorack-Format (80 HP). Er hat zwei Oszillatoren, einen VCA, einen 24-dB/Okt.-Ladder-Filter mit Cutoff und Emphasis sowie Glide und einen Tonumfang von fünf Oktaven. Der Hersteller nennt vier Werks-Presets (Toro, Tuba, Bass, Variable), aber keine Programm- oder Bankwerte; deshalb sind hier keine Bänke und Klänge eingetragen. Über Poly Chain lassen sich mehrere Geräte verbinden. Quelle: Behringer-Produktseite (behringer.com/en/products/0718-abe).",
+          "features": [
+            "Zwei VCOs mit Mix-Regler und BEAT-Feinverstimmung (±2 %)",
+            "24-dB/Okt.-Ladder-Filter mit Cutoff und Emphasis",
+            "Filter- und Amplitudenhüllkurve",
+            "Glide mit Amount-Regler und Ein/Aus-Taste",
+            "Fünf Oktaven Tonumfang",
+            "Vier Werks-Presets (Toro, Tuba, Bass, Variable)",
+            "Poly Chain (bis zu 16 Geräte laut Hersteller)",
+            "Eurorack-Format (80 HP)",
+            "MIDI (DIN) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The TORO is a monophonic analog bass synthesizer from Behringer in Eurorack format (80 HP). It has two oscillators, a VCA, a 24 dB/oct ladder filter with cutoff and emphasis, glide and a five-octave range. The manufacturer lists four factory presets (Toro, Tuba, Bass, Variable) but gives no program or bank values, so no banks or sounds are entered here. Several units can be connected via Poly Chain. Source: Behringer product page (behringer.com/en/products/0718-abe).",
+          "features": [
+            "Two VCOs with mix fader and BEAT fine tuning (±2 %)",
+            "24 dB/oct ladder filter with cutoff and emphasis",
+            "Filter and amplitude envelopes",
+            "Glide with amount control and on/off button",
+            "Five-octave range",
+            "Four factory presets (Toro, Tuba, Bass, Variable)",
+            "Poly Chain (up to 16 units per the manufacturer)",
+            "Eurorack format (80 HP)",
+            "MIDI (DIN) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse",
+            "en": "MIDI IN, 5-pin DIN"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU, 5-polige DIN-Buchse",
+            "en": "MIDI THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB, klassenkonform (kein Treiber unter Windows und macOS nötig)",
+            "en": "USB, class compliant (no driver needed on Windows or macOS)"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 2,
+          "note": {
+            "de": "PITCH CV und FILTER CV",
+            "en": "PITCH CV and FILTER CV"
+          }
+        },
+        {
+          "type": "gate-in",
+          "count": 1,
+          "note": {
+            "de": "GATE IN",
+            "en": "GATE IN"
+          }
+        },
+        {
+          "type": "other",
+          "count": 1,
+          "note": {
+            "de": "Poly-Chain-Anschluss (Adapter-Flachbandkabel 10-polig auf 16-polig im Lieferumfang)",
+            "en": "Poly Chain connector (10-pin to 16-pin adapter ribbon cable included)"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/toro",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

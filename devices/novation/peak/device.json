@@ -1,0 +1,165 @@
+{
+  "authors": [],
+  "banks": [
+    {
+      "lsb": -1,
+      "msb": -1,
+      "name": "Bank A (000-127) factory",
+      "uuid": "786e383ff8ff454494fb47510c2a5669"
+    },
+    {
+      "lsb": -1,
+      "msb": -1,
+      "name": "Bank B (000-127) factory",
+      "uuid": "eb5023533744406b9d007d8ea013c379"
+    },
+    {
+      "lsb": -1,
+      "msb": -1,
+      "name": "Bank C (000-127) user",
+      "uuid": "6574a6bc0ab445ddb0c9c0eaf5299383"
+    },
+    {
+      "lsb": -1,
+      "msb": -1,
+      "name": "Bank D (000-127) user",
+      "uuid": "aafb4ecebdd644e79da543af9092418b"
+    }
+  ],
+  "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values, so only the banks are listed, without MSB/LSB values, and there are no sounds. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI IN (5-polige DIN-Buchse)",
+            "en": "MIDI IN (5-pin DIN)"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT (5-polige DIN-Buchse)",
+            "en": "MIDI OUT (5-pin DIN)"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU (5-polige DIN-Buchse)",
+            "en": "MIDI THRU (5-pin DIN)"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB Typ B, nur MIDI, kein Audio",
+            "en": "USB type B, MIDI only, no audio"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "OUTPUTS L/MONO und RIGHT, 6,3-mm-TRS, pseudo-symmetrisch",
+            "en": "OUTPUTS L/MONO and RIGHT, 1/4-inch TRS, pseudo-balanced"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerbuchse 6,3 mm TRS",
+            "en": "Headphones jack, 1/4-inch TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "CV MOD IN, 3,5-mm-Buchse, +/-5 V",
+            "en": "CV MOD IN, 3.5 mm jack, +/-5 V"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "PEDAL 1 und PEDAL 2 (Schalter- oder Expression-Pedal, 6,3 mm TRS)",
+            "en": "PEDAL 1 and PEDAL 2 (switch or expression pedal, 1/4-inch TRS)"
+          },
+          "type": "other"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "12-V-DC-Buchse",
+            "en": "12V DC jack"
+          },
+          "type": "power"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der Peak ist ein achtstimmiger polyphoner Synthesizer von Novation; jede Stimme hat drei Oszillatoren (Sinus, Dreieck, Sägezahn, Rechteck sowie 60 Wavetables), dazu kommen ein analoges Filter mit Übersteuerung, vier LFOs, eine Modulationsmatrix, ein Arpeggiator und die Effekte Verzerrung, Reverb, Chorus und Delay. Im Speicher liegen 512 Patches in vier Bänken A bis D zu je 128; die Bänke A und B enthalten 256 Werks-Patches, C und D sind Anwenderspeicher mit dem Init-Patch. Novation veröffentlicht weder eine Namensliste der Werks-Patches noch die Bank-Select-Werte, deshalb sind nur die Bänke ohne MSB/LSB-Werte eingetragen und es gibt keine Klänge. Quelle: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) und Peak 1.2 Manual.",
+          "features": [
+            "Acht Stimmen mit je drei Oszillatoren",
+            "60 Wavetables",
+            "Analoges Filter mit Übersteuerung",
+            "Vier LFOs, Modulationsmatrix und Arpeggiator",
+            "512 Patches in vier Bänken A-D (A und B Werks-Patches)",
+            "CV-MOD-Eingang, zwei Pedal-Buchsen, MIDI und USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values, so only the banks are listed, without MSB/LSB values, and there are no sounds. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual.",
+          "features": [
+            "Eight voices with three oscillators each",
+            "60 wavetables",
+            "Analogue filter with overdrive",
+            "Four LFOs, modulation matrix and arpeggiator",
+            "512 patches in four banks A-D (A and B factory patches)",
+            "CV MOD input, two pedal jacks, MIDI and USB MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Peak",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Novation Peak, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "3f76505b65ad4e90a07946e512d0a230"
+  },
+  "id": "novation/peak",
+  "images": {},
+  "manufacturer": {
+    "name": "Novation",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

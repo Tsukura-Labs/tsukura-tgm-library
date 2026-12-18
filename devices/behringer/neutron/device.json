@@ -1,0 +1,142 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Neutron",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Neutron, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "76d2de2256fc4a96bcdb5a645f94c127",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der Neutron ist ein paraphoner, semimodularer Analogsynthesizer von Behringer im Eurorack-Format (80 HP). Er besitzt zwei V3340-Oszillatoren mit je fünf Wellenformen, die im paraphonen Modus unterschiedliche Noten spielen können, und einen 12-dB-Multimode-Filter (Tiefpass, Bandpass, Hochpass). Dazu kommen zwei Hüllkurven, ein LFO, Sample & Hold, Slew, ein analoges BBD-Delay und ein Overdrive. Ein Patchfeld mit 32 Eingängen und 24 Ausgängen (3,5 mm) erlaubt die Verschaltung mit Modularsystemen; das Gerät ist auch ohne Patchkabel spielbar. Ein Programmspeicher wird auf der Herstellerseite nicht genannt. Quelle: Behringer-Herstellerseite (0718-AAB).",
+          "features": [
+            "2 Oszillatoren (V3340), paraphoner Modus",
+            "12-dB-Multimode-Filter (TP/BP/HP)",
+            "2 analoge Hüllkurven, LFO, Sample & Hold, Slew",
+            "Analoges BBD-Delay und Overdrive",
+            "Patchfeld mit 32 Ein- und 24 Ausgängen (3,5 mm)",
+            "Eurorack-Format, 80 HP",
+            "MIDI DIN (In/Out) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Neutron is a paraphonic, semi-modular analog synthesizer from Behringer in Eurorack format (80 HP). It has two V3340 oscillators with five waveforms each, which can play different notes in paraphonic mode, and a 12 dB multimode filter (low-pass, band-pass, high-pass). It also has two envelopes, an LFO, sample and hold, slew, an analog BBD delay and an overdrive. A patch bay with 32 inputs and 24 outputs (3.5 mm) connects it to modular systems; it can be played without patch cables. The manufacturer page names no program memory. Source: Behringer manufacturer page (0718-AAB).",
+          "features": [
+            "2 oscillators (V3340), paraphonic mode",
+            "12 dB multimode filter (LP/BP/HP)",
+            "2 analog envelopes, LFO, sample and hold, slew",
+            "Analog BBD delay and overdrive",
+            "Patch bay with 32 inputs and 24 outputs (3.5 mm)",
+            "Eurorack format, 80 HP",
+            "MIDI DIN (In/Out) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle",
+            "en": "MIDI IN, 5-pin DIN, 16 channels"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT, 5-polige DIN-Buchse (Soft-Thru)",
+            "en": "MIDI OUT, 5-pin DIN (soft thru)"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, klassenkonformes USB-MIDI",
+            "en": "USB 2.0 Type B, class-compliant USB MIDI"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Eingang, 6,3-mm-Klinke TS",
+            "en": "External input, 1/4-inch TS"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "Hauptausgang, 6,3-mm-Klinke TRS, symmetrisch",
+            "en": "Main output, 1/4-inch TRS, balanced"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörer, 6,3-mm-Klinke TRS",
+            "en": "Headphones, 1/4-inch TRS"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 32,
+          "note": {
+            "de": "Patchfeld-Eingänge, 3,5-mm-Klinke TS (Tonhöhe, Filter, VCA, Gates, LFO u. a.)",
+            "en": "Patch bay inputs, 3.5 mm TS (pitch, filter, VCA, gates, LFO and more)"
+          }
+        },
+        {
+          "type": "cv-out",
+          "count": 24,
+          "note": {
+            "de": "Patchfeld-Ausgänge, 3,5-mm-Klinke TS (Signale, Hüllkurven, LFO, MIDI-Gate u. a.)",
+            "en": "Patch bay outputs, 3.5 mm TS (signals, envelopes, LFO, MIDI gate and more)"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Externes Netzteil 12 V DC, 1000 mA",
+            "en": "External power adapter 12 V DC, 1000 mA"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/neutron",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

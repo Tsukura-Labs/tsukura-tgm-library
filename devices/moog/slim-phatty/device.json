@@ -1,0 +1,108 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "kind": 0,
+    "name": "Slim Phatty",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Slim Phatty, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "0508efe155ea4feb8bcd6dd256507567",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der Slim Phatty ist ein monophoner Analogsynthesizer von Moog im Desktop-Format mit spannungsgesteuerten Oszillatoren (VCOs) in beheizter Chip-Bauweise, die etwa 15 Minuten Aufwärmzeit brauchen. Er hat 100 Programmplätze (00-99), die alle vom Nutzer beschrieben werden können; eine Liste mit Werksklang-Namen und Bankstruktur wird in der Bedienungsanleitung nicht beschrieben, deshalb enthält dieser Eintrag keine Klänge. Programmwechsel können im MIDI-Menü getrennt für Senden (SND) und Empfangen (RCV) ein- und ausgeschaltet werden (Standard: beide ein). Das Gerät sendet beim Drehen der Regler MIDI-Controller; Modulationsrad und Filter-Cutoff nutzen 14-Bit-Controller. Über USB meldet sich das Gerät am Rechner als \"USB Audio Device\". Quelle: Moog Slim Phatty User's Manual.",
+          "features": [
+            "Monophoner Analogsynthesizer mit VCOs",
+            "100 Programmplätze 00-99, alle überschreibbar",
+            "Programmwechsel getrennt für Senden und Empfangen schaltbar",
+            "MIDI-Controller beim Bewegen der Regler (Modulationsrad und Cutoff 14 Bit)",
+            "MIDI-Eingang, MIDI-Ausgang und USB",
+            "Standard-MIDI-Kanal 1"
+          ]
+        },
+        "en": {
+          "description": "The Slim Phatty is a monophonic desktop analog synthesizer from Moog using voltage controlled oscillators (VCOs) with a heated chip design that need about 15 minutes to warm up. It has 100 program locations (00-99), all of them user programmable; the manual describes no factory sound name list or bank structure, so this entry contains no sounds. Program change sending (SND) and receiving (RCV) can be switched on or off separately in the MIDI menu (default: both on). Moving the controls sends MIDI controllers; the modulation wheel and filter cutoff use 14-bit controllers. Over USB the unit appears on the computer as a \"USB Audio Device\". Source: Moog Slim Phatty User's Manual.",
+          "features": [
+            "Monophonic analog synthesizer with VCOs",
+            "100 program locations 00-99, all overwritable",
+            "Program change send and receive switchable separately",
+            "MIDI controllers from the front-panel controls (mod wheel and cutoff 14-bit)",
+            "MIDI input, MIDI output and USB",
+            "Factory MIDI channel 1"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, Werkseinstellung Kanal 1",
+            "en": "MIDI IN, factory setting channel 1"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT, sendet Controller der Bedienelemente",
+            "en": "MIDI OUT, sends controllers from the controls"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB zum Rechner, meldet sich als \"USB Audio Device\"",
+            "en": "USB to computer, appears as \"USB Audio Device\""
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "Audioausgang für Verstärker oder Kopfhörer (Buchsentyp im Handbuch nicht genannt)",
+            "en": "Audio output for amplifier or headphones (jack type not named in the manual)"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Netzbuchse, 90-250 V AC, 50/60 Hz",
+            "en": "AC power receptacle, 90-250 V AC, 50/60 Hz"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "moog/slim-phatty",
+  "images": {},
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,144 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Solina String Ensemble",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Solina String Ensemble, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "8bd5ffce5dba42d99ae530212a4bb529",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Das Solina String Ensemble ist ein analoger Streicher-Synthesizer von Behringer im Eurorack-Format, der den Solina String Ensemble der 1970er Jahre nachbildet. Es bietet 49-stimmige Polyphonie und sechs Klangtasten (Kontrabass, Cello, Viola, Violine, Trompete, Horn), dazu Regler für Crescendo, Sustain-Länge und Stimmung. Als Effekte sind ein BBD-Chorus-Ensemble und ein Phaser eingebaut; beide haben Ein- und Ausgänge für externe Signale. Gespielt wird über MIDI (Kanalwahl 1 bis 16), ein Programmspeicher ist nicht beschrieben. Quelle: Behringer-Herstellerseite (0718-AAM).",
+          "features": [
+            "49-stimmige Polyphonie",
+            "6 Klangtasten: Kontrabass, Cello, Viola, Violine, Trompete, Horn",
+            "Crescendo, Sustain-Länge, Stimmung, Bass-Lautstärke",
+            "BBD-Chorus-Ensemble und Phaser",
+            "Ein- und Ausgänge für Modulation und Phaser (3,5 mm)",
+            "Trigger-, Gate- und VCA-CV-Anschlüsse",
+            "Eurorack-Format",
+            "MIDI DIN (In/Thru) und klassenkonformes USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Solina String Ensemble is an analog string synthesizer from Behringer in Eurorack format that recreates the 1970s Solina String Ensemble. It offers 49-voice polyphony and six tone buttons (contrabass, cello, viola, violin, trumpet, horn), with controls for crescendo, sustain length and tuning. A BBD chorus ensemble and a phaser are built in, both with inputs and outputs for external signals. It is played over MIDI (channel selection 1 to 16); no program memory is described. Source: Behringer manufacturer page (0718-AAM).",
+          "features": [
+            "49-voice polyphony",
+            "6 tone buttons: contrabass, cello, viola, violin, trumpet, horn",
+            "Crescendo, sustain length, tune, bass volume",
+            "BBD chorus ensemble and phaser",
+            "Inputs and outputs for modulation and phaser (3.5 mm)",
+            "Trigger, gate and VCA CV connections",
+            "Eurorack format",
+            "MIDI DIN (In/Thru) and class-compliant USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN, 5-polige DIN-Buchse, 16 Kanäle",
+            "en": "MIDI IN, 5-pin DIN, 16 channels"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU, 5-polige DIN-Buchse",
+            "en": "MIDI THRU, 5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, MIDI-Eingang und Firmware-Update",
+            "en": "USB 2.0 Type B, MIDI input and firmware update"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "OUTPUT, 6,35-mm-Klinke TS",
+            "en": "OUTPUT, 6.35 mm TS"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "AUDIO OUT/PHONES, 3,5-mm-Klinke TRS Stereo",
+            "en": "AUDIO OUT/PHONES, 3.5 mm TRS stereo"
+          }
+        },
+        {
+          "type": "cv-in",
+          "count": 1,
+          "note": {
+            "de": "VCA CV IN, 3,5-mm-Klinke TS",
+            "en": "VCA CV IN, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "gate-out",
+          "count": 2,
+          "note": {
+            "de": "TRIG OUT und GATE OUT, 3,5-mm-Klinke TS, 0 bis 5 V",
+            "en": "TRIG OUT and GATE OUT, 3.5 mm TS, 0 to 5 V"
+          }
+        },
+        {
+          "type": "other",
+          "count": 4,
+          "note": {
+            "de": "MOD IN/OUT und PHASER IN/OUT, 3,5-mm-Klinke TS",
+            "en": "MOD IN/OUT and PHASER IN/OUT, 3.5 mm TS"
+          }
+        },
+        {
+          "type": "power",
+          "count": 1,
+          "note": {
+            "de": "Externes Netzteil 12 V DC, 1000 mA",
+            "en": "External power adapter 12 V DC, 1000 mA"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/solina-string-ensemble",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

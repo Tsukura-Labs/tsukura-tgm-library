@@ -1,0 +1,102 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "kind": 0,
+    "name": "Matriarch",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Matriarch, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "18150d4a0e3d4cd78a546128d5d33694",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der Matriarch ist ein halbmodularer, rein analoger Synthesizer von Moog mit vier Oszillatoren, die einstimmig, zweistimmig oder als vierstimmig paraphone Zuordnung betrieben werden können. Er hat 90 Patchpunkte, ein stereo Ladder-Filter-Paar, ein analoges Stereo-Delay mit bis zu 700 ms (MIDI-synchronisierbar), einen Arpeggiator und einen Sequenzer mit bis zu 12 Mustern und 256 Schritten mit bis zu vier Noten je Schritt. Die Tastatur ist eine 49-Tasten-Fatar-Klaviatur. Eine belegte Liste von Werksklang-Namen mit Bank- und Programmwechselfolge wurde nicht gefunden; deshalb enthält dieser Eintrag keine Klänge und keine Bänke. Quellen: Moog-Produktbeschreibung und Händlerangaben.",
+          "features": [
+            "Vier analoge Oszillatoren, mono, 2-stimmig oder 4-stimmig paraphon",
+            "90 Patchpunkte, spielbar ohne Patchen",
+            "Stereo-Ladder-Filter",
+            "Analoges Stereo-Delay bis 700 ms, MIDI-synchronisierbar",
+            "Arpeggiator und Sequenzer (12 Muster, 256 Schritte, bis zu 4 Noten je Schritt)",
+            "49-Tasten-Klaviatur",
+            "MIDI (DIN) und USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Matriarch is a semi-modular, fully analog synthesizer from Moog with four oscillators that can run as mono, two-note or four-note paraphonic. It has 90 patch points, stereo ladder filters, a stereo analog delay with up to 700 ms (MIDI syncable), an arpeggiator and a sequencer with up to 12 patterns and 256 steps with up to four notes per step. The keyboard is a 49-note Fatar unit. No verifiable list of factory sound names with bank and program change sequence was found, so this entry contains no sounds and no banks. Sources: Moog product description and retailer specifications.",
+          "features": [
+            "Four analog oscillators, mono, two-note or four-note paraphonic",
+            "90 patch points, playable without patching",
+            "Stereo ladder filters",
+            "Stereo analog delay up to 700 ms, MIDI syncable",
+            "Arpeggiator and sequencer (12 patterns, 256 steps, up to 4 notes per step)",
+            "49-note keyboard",
+            "MIDI (DIN) and USB MIDI"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Eingang (DIN)",
+            "en": "MIDI input (DIN)"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI-Ausgang (DIN)",
+            "en": "MIDI output (DIN)"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB-MIDI",
+            "en": "USB MIDI"
+          }
+        },
+        {
+          "type": "other",
+          "count": 90,
+          "note": {
+            "de": "Patchpunkte (3,5-mm-Buchsen)",
+            "en": "Patch points (3.5 mm jacks)"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "moog/matriarch",
+  "images": {},
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

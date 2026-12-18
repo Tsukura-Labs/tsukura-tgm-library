@@ -1,0 +1,150 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "The TR-8S is a Roland rhythm performer with eleven instruments (BD, SD, LT, MT, HT, RS, HC, CH, OH, CC, RC), 128 patterns (16 x 8 banks) and 128 kits. The instrument sounds are ACB models, FM sounds or samples; reverb, delay and master effects are built in. Patterns, kits and sounds are selected on the unit: according to the MIDI implementation chart the TR-8S neither sends nor receives program change, so no banks or sounds that could be recalled by MIDI are listed here. Source: Roland TR-8S Reference Manual (Version 3.00), TR-8S MIDI Implementation Chart (Version 1.10) and TR-8S Preset INST Tone List.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI IN",
+            "en": "MIDI IN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT",
+            "en": "MIDI OUT"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-Anschluss: USB-MIDI und USB-Audio",
+            "en": "USB port: USB MIDI and USB audio"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "SD-Karten-Steckplatz",
+            "en": "SD card slot"
+          },
+          "type": "storage"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "MIX OUT (L/MONO, R)",
+            "en": "MIX OUT (L/MONO, R)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 6,
+          "note": {
+            "de": "ASSIGNABLE OUT 1-6 (alternativ TRIGGER OUT)",
+            "en": "ASSIGNABLE OUT 1-6 (alternatively TRIGGER OUT)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "PHONES-Buchse",
+            "en": "PHONES jack"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "EXT IN (L/MONO, R)",
+            "en": "EXT IN (L/MONO, R)"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "TRIGGER OUT, Triggerimpuls aus der Trigger-Out-Spur",
+            "en": "TRIGGER OUT, trigger pulse from the trigger out track"
+          },
+          "type": "gate-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "DC-IN-Buchse für das mitgelieferte Netzteil",
+            "en": "DC IN jack for the included AC adaptor"
+          },
+          "type": "power"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Die TR-8S ist ein Rhythm Performer von Roland mit elf Instrumenten (BD, SD, LT, MT, HT, RS, HC, CH, OH, CC, RC), 128 Patterns (16 x 8 Bänke) und 128 Kits. Die Instrument-Klänge sind ACB-Modelle, FM-Klänge oder Samples; Reverb, Delay und Master-FX sind eingebaut. Pattern, Kit und Klänge werden am Gerät gewählt: Laut MIDI-Implementationsliste sendet und empfängt die TR-8S keinen Programmwechsel, daher sind hier keine Bänke und Klänge zum Abrufen per MIDI eingetragen. Quelle: Roland TR-8S Reference Manual (Version 3.00), TR-8S MIDI Implementation Chart (Version 1.10) und TR-8S Preset INST Tone List.",
+          "features": [
+            "Elf Instrumente: BD, SD, LT, MT, HT, RS, HC, CH, OH, CC, RC",
+            "128 Patterns (16 x 8 Bänke) und 128 Kits",
+            "Klänge als ACB-Modelle, FM-Klänge und Samples",
+            "Reverb, Delay und Master-FX",
+            "SD-Karten-Steckplatz",
+            "Sechs ASSIGNABLE-OUT-/TRIGGER-OUT-Buchsen",
+            "Kein Programmwechsel per MIDI"
+          ]
+        },
+        "en": {
+          "description": "The TR-8S is a Roland rhythm performer with eleven instruments (BD, SD, LT, MT, HT, RS, HC, CH, OH, CC, RC), 128 patterns (16 x 8 banks) and 128 kits. The instrument sounds are ACB models, FM sounds or samples; reverb, delay and master effects are built in. Patterns, kits and sounds are selected on the unit: according to the MIDI implementation chart the TR-8S neither sends nor receives program change, so no banks or sounds that could be recalled by MIDI are listed here. Source: Roland TR-8S Reference Manual (Version 3.00), TR-8S MIDI Implementation Chart (Version 1.10) and TR-8S Preset INST Tone List.",
+          "features": [
+            "Eleven instruments: BD, SD, LT, MT, HT, RS, HC, CH, OH, CC, RC",
+            "128 patterns (16 x 8 banks) and 128 kits",
+            "Sounds as ACB models, FM sounds and samples",
+            "Reverb, delay and master effects",
+            "SD card slot",
+            "Six ASSIGNABLE OUT/TRIGGER OUT jacks",
+            "No program change over MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "TR-8S",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Roland TR-8S, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "1f1884e2e34244aea6f5391b1ac99992"
+  },
+  "id": "roland/tr-8s",
+  "images": {},
+  "manufacturer": {
+    "name": "Roland",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

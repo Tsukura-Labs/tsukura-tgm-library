@@ -1,0 +1,303 @@
+{
+  "authors": [],
+  "banks": [
+    {
+      "lsb": 0,
+      "msb": 0,
+      "name": "Single mode Bank A",
+      "uuid": "2b19e863837f4e6ba48c6df488e44bbc"
+    },
+    {
+      "lsb": 1,
+      "msb": 0,
+      "name": "Single mode Bank B",
+      "uuid": "c8c1a561e0b544c88cb7aa7a8c3d1bff"
+    },
+    {
+      "lsb": 2,
+      "msb": 0,
+      "name": "Single mode Bank C",
+      "uuid": "b372cdf417dd436fa12fbea6e11f3c7f"
+    },
+    {
+      "lsb": 3,
+      "msb": 0,
+      "name": "Single mode Bank D",
+      "uuid": "fb80d2cb8e3c4453a2b73c36245f0808"
+    },
+    {
+      "lsb": 4,
+      "msb": 0,
+      "name": "Single mode Bank E",
+      "uuid": "9a2a124a6f4d4eb687405892c08350b1"
+    },
+    {
+      "lsb": 5,
+      "msb": 0,
+      "name": "Single mode Bank F",
+      "uuid": "803957c97e49458087a57a9aa2994da4"
+    },
+    {
+      "lsb": 6,
+      "msb": 0,
+      "name": "Single mode Bank G",
+      "uuid": "bda73deb96a549278f1323c250ebd9aa"
+    },
+    {
+      "lsb": 7,
+      "msb": 0,
+      "name": "Single mode Bank H",
+      "uuid": "31564e13870c4451aada7d3de7bac80f"
+    },
+    {
+      "lsb": 8,
+      "msb": 0,
+      "name": "Single mode Upper Bank M1U",
+      "uuid": "bf2e34c524c34e3aaab37055091e7d9c"
+    },
+    {
+      "lsb": 9,
+      "msb": 0,
+      "name": "Single mode Upper Bank M2U",
+      "uuid": "ca53a043df8b473f80ef162c2989d67d"
+    },
+    {
+      "lsb": 10,
+      "msb": 0,
+      "name": "Single mode Upper Bank M3U",
+      "uuid": "9b496a74c4ca493c8a4517bbd3a54bb2"
+    },
+    {
+      "lsb": 11,
+      "msb": 0,
+      "name": "Single mode Upper Bank M4U",
+      "uuid": "9e8763664d2b4810881fb76b56cd9917"
+    },
+    {
+      "lsb": 12,
+      "msb": 0,
+      "name": "Single mode Upper Bank M5U",
+      "uuid": "934535fbf6bf46c182df2cb9928c0b87"
+    },
+    {
+      "lsb": 13,
+      "msb": 0,
+      "name": "Single mode Lower Bank M1L",
+      "uuid": "f9528535ce2d44b889a6311969b68f34"
+    },
+    {
+      "lsb": 14,
+      "msb": 0,
+      "name": "Single mode Lower Bank M2L",
+      "uuid": "1603076d5286425bb43389a88370492d"
+    },
+    {
+      "lsb": 15,
+      "msb": 0,
+      "name": "Single mode Lower Bank M3L",
+      "uuid": "4442e9b38d4b470485a1abc0f6b04753"
+    },
+    {
+      "lsb": 16,
+      "msb": 0,
+      "name": "Single mode Lower Bank M4L",
+      "uuid": "596b0cec9427414485132dc3c0f1b860"
+    },
+    {
+      "lsb": 17,
+      "msb": 0,
+      "name": "Single mode Lower Bank M5L",
+      "uuid": "cefc32ce55414746adde07c968cda279"
+    },
+    {
+      "lsb": 18,
+      "msb": 0,
+      "name": "Multi mode Bank M1",
+      "uuid": "bcb49bf1df5644c68c10ee74dfe62aa2"
+    },
+    {
+      "lsb": 19,
+      "msb": 0,
+      "name": "Multi mode Bank M2",
+      "uuid": "f19249cf5e4342e3b9a6f53466660842"
+    },
+    {
+      "lsb": 20,
+      "msb": 0,
+      "name": "Multi mode Bank M3",
+      "uuid": "feff7a75d3784b7ab22e0a3b2b27009b"
+    },
+    {
+      "lsb": 21,
+      "msb": 0,
+      "name": "Multi mode Bank M4",
+      "uuid": "87e66cdcef9a44c2996bebfd92cf7afd"
+    },
+    {
+      "lsb": 22,
+      "msb": 0,
+      "name": "Multi mode Bank M5",
+      "uuid": "cad062d7a4794758bcd4b505ed19e0bb"
+    }
+  ],
+  "description": "The Leviasynth is a 16-voice synthesizer from Ashun Sound Machines (ASM) with up to eight oscillators per voice, over 300 waveforms, phase, frequency and pulse-width modulation, over 140 algorithms, a digital and an analog filter, arpeggiator, step sequencer, effects and CV/gate connections. Single mode offers 8 banks of 128 patches, Multi mode 5 banks of 128 multis made of two patches. Only the banks that can be selected over MIDI are listed (Bank Select MSB 0, LSB 0-22, followed by a program change 0-127); no reliable list of the factory patch names is published, so there are no sounds. Source: Leviasynth Desktop and Keyboard Owner's Manual, section MIDI Bank select & Program changes.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI IN",
+            "en": "MIDI IN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT",
+            "en": "MIDI OUT"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU",
+            "en": "MIDI THRU"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB Typ B, klassenkonform (kein Audio)",
+            "en": "USB type B, class-compliant (no audio)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Zwei symmetrische 6,3-mm-Ausgänge (L/R)",
+            "en": "Two balanced 1/4-inch outputs (L/R)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang",
+            "en": "Headphone output"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "CV-Eingänge MOD 1 und MOD 2 (Beschriftung am Gerät)",
+            "en": "CV inputs MOD 1 and MOD 2 (panel labels)"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 3,
+          "note": {
+            "de": "CV-Ausgänge PITCH, MOD 1 und MOD 2 (Beschriftung am Gerät)",
+            "en": "CV outputs PITCH, MOD 1 and MOD 2 (panel labels)"
+          },
+          "type": "cv-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "GATE-Ausgang",
+            "en": "GATE output"
+          },
+          "type": "gate-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "CLOCK-Ausgang",
+            "en": "CLOCK output"
+          },
+          "type": "clock-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sustain-Pedal-Eingang (Polarität wird erkannt)",
+            "en": "Sustain pedal input (polarity-sensing)"
+          },
+          "type": "sustain-pedal"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Zuweisbarer Expression-Pedal-Eingang",
+            "en": "Assignable expression pedal input"
+          },
+          "type": "expression-pedal"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der Leviasynth ist ein 16-stimmiger Synthesizer von Ashun Sound Machines (ASM) mit bis zu acht Oszillatoren je Stimme, über 300 Wellenformen, Phasen-, Frequenz- und Pulsbreiten-Modulation, über 140 Algorithmen, einem digitalen und einem analogen Filter, Arpeggiator, Step-Sequenzer, Effekten und CV/Gate-Anschlüssen. Im Single-Modus stehen 8 Bänke zu je 128 Patches bereit, im Multi-Modus 5 Bänke zu je 128 Multis aus zwei Patches. Hier sind nur die per MIDI anwählbaren Bänke eingetragen (Bank Select MSB 0, LSB 0-22, danach Programmwechsel 0-127); eine verlässliche Liste der Werks-Patch-Namen ist nicht veröffentlicht, deshalb gibt es keine Klänge. Quelle: Leviasynth Desktop und Keyboard Owner's Manual, Abschnitt MIDI Bank select & Program changes.",
+          "features": [
+            "16 Stimmen mit bis zu acht Oszillatoren je Stimme",
+            "Über 300 Wellenformen und über 140 Algorithmen",
+            "Digitales Filter (18 Typen) und analoges 4-Pol-Filter",
+            "Single-Modus (8 Bänke zu 128 Patches) und Multi-Modus (5 Bänke zu 128 Multis)",
+            "Arpeggiator und Step-Sequenzer",
+            "CV/Gate-Ein- und Ausgänge, USB, MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Leviasynth is a 16-voice synthesizer from Ashun Sound Machines (ASM) with up to eight oscillators per voice, over 300 waveforms, phase, frequency and pulse-width modulation, over 140 algorithms, a digital and an analog filter, arpeggiator, step sequencer, effects and CV/gate connections. Single mode offers 8 banks of 128 patches, Multi mode 5 banks of 128 multis made of two patches. Only the banks that can be selected over MIDI are listed (Bank Select MSB 0, LSB 0-22, followed by a program change 0-127); no reliable list of the factory patch names is published, so there are no sounds. Source: Leviasynth Desktop and Keyboard Owner's Manual, section MIDI Bank select & Program changes.",
+          "features": [
+            "16 voices with up to eight oscillators per voice",
+            "Over 300 waveforms and over 140 algorithms",
+            "Digital filter (18 types) and analog 4-pole filter",
+            "Single mode (8 banks of 128 patches) and Multi mode (5 banks of 128 multis)",
+            "Arpeggiator and step sequencer",
+            "CV/gate inputs and outputs, USB, MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Leviasynth",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "ASM Leviasynth, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "c2fb95e98ec445f09ea918b9ee1d0e9b"
+  },
+  "id": "asm/leviasynth",
+  "images": {},
+  "manufacturer": {
+    "name": "ASM",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

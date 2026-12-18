@@ -1,0 +1,144 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0722-AAG (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "VC340 Vocoder",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer VC340 Vocoder, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "addaef2aca0f42d28b206fe39de56fcd",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der VC340 ist ein analoger Vocoder mit Tastatur von Behringer für sprechende Synthesizer-Klänge, Streicherflächen und mehrstimmige Chöre im Stil der 80er. Er hat 37 halbgewichtete, anschlagdynamische Tasten, 32 Regler, Fader und Schalter sowie einen analogen BBD-Chorus. Über einen XLR-Eingang an der Rückseite kann ein dynamisches Mikrofon die Klänge modulieren. Ein Programmspeicher wird auf der Herstellerseite nicht genannt, deshalb sind keine Bänke und Klänge eingetragen. Quelle: Behringer-Produktseite (behringer.com/en/products/0722-AAG).",
+          "features": [
+            "Analoger Vocoder, Human-Voice- und Streicher-Klänge",
+            "37 halbgewichtete Tasten mit Anschlagdynamik",
+            "32 Regler, Fader und Schalter",
+            "Analoger BBD-Chorus mit mehreren Stufen",
+            "Mikrofoneingang (XLR) für dynamische Mikrofone",
+            "Eingänge für Vocoder-Hold- und Pitch-Pedal",
+            "Mono- oder Stereo-Ausgang",
+            "MIDI über DIN oder USB"
+          ]
+        },
+        "en": {
+          "description": "The VC340 is an analog vocoder keyboard from Behringer for talking synthesizer sounds, string pads and multi-voice choirs in the style of the 80s. It has 37 semi-weighted, velocity-sensitive keys, 32 knobs, sliders and switches and an analog BBD chorus. A rear-panel XLR input lets a dynamic microphone modulate the sounds. The manufacturer page states no program memory, so no banks or sounds are entered. Source: Behringer product page (behringer.com/en/products/0722-AAG).",
+          "features": [
+            "Analog vocoder, human voice and string sounds",
+            "37 semi-weighted keys with velocity",
+            "32 knobs, sliders and switches",
+            "Analog BBD chorus with multiple stages",
+            "Microphone input (XLR) for dynamic microphones",
+            "Inputs for vocoder hold and pitch pedals",
+            "Mono or stereo output",
+            "MIDI over DIN or USB"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "MIC, XLR-Eingang an der Rückseite für dynamische Mikrofone niedriger Impedanz",
+            "en": "MIC, rear-panel XLR input for low-impedance dynamic microphones"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Eingang für externen Synthesizer (Anschlussart vom Hersteller nicht angegeben)",
+            "en": "External synth input (connector type not stated by the manufacturer)"
+          }
+        },
+        {
+          "type": "audio-out",
+          "count": 1,
+          "note": {
+            "de": "Mono- oder Stereo-Ausgang (Anzahl und Buchsenart vom Hersteller nicht angegeben)",
+            "en": "Mono or stereo output (number and jack type not stated by the manufacturer)"
+          }
+        },
+        {
+          "type": "headphones",
+          "count": 1,
+          "note": {
+            "de": "Kopfhörerausgang",
+            "en": "Headphone output"
+          }
+        },
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "MIDI IN (DIN oder USB)",
+            "en": "MIDI IN (DIN or USB)"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "MIDI OUT (DIN oder USB)",
+            "en": "MIDI OUT (DIN or USB)"
+          }
+        },
+        {
+          "type": "midi-thru",
+          "count": 1,
+          "note": {
+            "de": "MIDI THRU (DIN oder USB)",
+            "en": "MIDI THRU (DIN or USB)"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB-MIDI",
+            "en": "USB MIDI"
+          }
+        },
+        {
+          "type": "other",
+          "count": 2,
+          "note": {
+            "de": "Pedaleingänge für Vocoder Hold und Pitch",
+            "en": "Pedal inputs for vocoder hold and pitch"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/vc340",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,90 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-aby (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "KOBOL EXPANDER",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer KOBOL EXPANDER, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "3d772896aba5413caa65e10eea092237",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "text": {
+        "de": {
+          "description": "Der KOBOL EXPANDER ist ein duophoner, semi-modularer Analogsynthesizer von Behringer im Eurorack-Format, der die Schaltung des Kobol Expander aus den 1970er Jahren nachbildet. Er hat zwei Oszillatoren mit sieben überblendbaren Wellenformen, Pulsbreitenmodulation und Oszillator-Sync, ein 4-Pol-Filter, einen analogen LFO mit zwei Wellenformen sowie Rauschgenerator und Spannungsprozessor. Er lässt sich ohne Patchkabel spielen; über Poly Chain sind bis zu 16 Stimmen möglich. Ein Programmspeicher wird nicht genannt. Quelle: Behringer-Produktseite (behringer.com/en/products/0718-aby).",
+          "features": [
+            "Zwei VCOs mit sieben Wellenformen, PWM und Sync",
+            "4-Pol-Filter (VCF)",
+            "Analoger LFO mit zwei Wellenformen",
+            "Rauschgenerator und Spannungsprozessor",
+            "32 Patchpunkte an der Frontplatte",
+            "Externer Audioeingang",
+            "Poly Chain bis 16 Stimmen",
+            "MIDI mit Kanal- und Stimmenprioritäts-Auswahl",
+            "Eurorack-Format"
+          ]
+        },
+        "en": {
+          "description": "The KOBOL EXPANDER is a duophonic, semi-modular analog synthesizer from Behringer in Eurorack format that reproduces the circuitry of the 1970s Kobol Expander. It has two oscillators with seven morphing waveforms, pulse width modulation and oscillator sync, a 4-pole filter, an analog LFO with two waveforms, a noise generator and a voltage processor. It can be played without patching; up to 16 voices are possible via Poly Chain. No program memory is stated. Source: Behringer product page (behringer.com/en/products/0718-aby).",
+          "features": [
+            "Two VCOs with seven waveforms, PWM and sync",
+            "4-pole filter (VCF)",
+            "Analog LFO with two waveforms",
+            "Noise generator and voltage processor",
+            "32 patch points on the front panel",
+            "External audio input",
+            "Poly Chain up to 16 voices",
+            "MIDI with channel and voice priority selection",
+            "Eurorack format"
+          ]
+        }
+      },
+      "ports": [
+        {
+          "type": "other",
+          "count": 32,
+          "note": {
+            "de": "Patchpunkte an der Frontplatte (Buchsenart vom Hersteller nicht angegeben)",
+            "en": "Front-panel patch points (jack type not stated by the manufacturer)"
+          }
+        },
+        {
+          "type": "audio-in",
+          "count": 1,
+          "note": {
+            "de": "Externer Audioeingang (Anzahl und Buchsenart vom Hersteller nicht angegeben)",
+            "en": "External audio input (number and jack type not stated by the manufacturer)"
+          }
+        }
+      ],
+      "source": "tgm-prefill"
+    }
+  },
+  "id": "behringer/kobol-expander",
+  "images": {},
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}
