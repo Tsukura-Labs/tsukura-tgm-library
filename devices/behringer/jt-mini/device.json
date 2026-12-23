@@ -1,0 +1,263 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-AAX und offizielle Anleitung https://cdn-media.empowertribe.com/59194e138cf34c498b07fe2449cf5e88/QSG_BE_0722-AAX_JT-MINI_A7_WW_WEB.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, class compliant (MIDI und Strom)",
+            "en": "USB-C, class compliant (MIDI and power)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          },
+          "type": "other"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Ausgang",
+            "en": "Sync output"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der JT Mini ist ein kleiner, tragbarer Analogsynthesizer mit drei VCOs, angelehnt an die Jupiter-Klassiker der 1980er-Jahre. Die Oszillatoren lassen sich unisono oder paraphonisch spielen und laufen durch ein Tiefpassfilter mit 12 oder 24 dB je Oktave. Gespielt wird auf einer Touch-Tastatur mit 27 Tasten. Arpeggiator, 16-Schritt-Sequenzer und Motion-Aufzeichnung sind eingebaut.",
+          "features": [
+            "3 analoge VCOs mit Detune",
+            "Tiefpassfilter 12/24 dB",
+            "1 ADSR-Hüllkurve, 1 LFO",
+            "27 berührungsempfindliche Tasten",
+            "16-Schritt-Sequenzer mit 10 Mustern und Motion-Aufzeichnung",
+            "DIN-MIDI-Eingang, USB-MIDI, Sync-Ein- und -Ausgang"
+          ]
+        },
+        "en": {
+          "description": "The JT Mini is a small portable analog synthesizer with three VCOs, modelled on the Jupiter classics of the 1980s. The oscillators can be played in unison or paraphonically and feed a 12 or 24 dB per octave low-pass filter. You play it on a 27-key touch keyboard. An arpeggiator, a 16-step sequencer and motion recording are built in.",
+          "features": [
+            "3 analog VCOs with detune",
+            "12/24 dB low-pass filter",
+            "1 ADSR envelope, 1 LFO",
+            "27 touch-sensitive keys",
+            "16-step sequencer with 10 patterns and motion recording",
+            "DIN MIDI in, USB MIDI, sync in and out"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "JT Mini",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer JT Mini, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "8a5ad3b2a30a4420959090f834b82070"
+  },
+  "id": "behringer/jt-mini",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-AAX"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/59194e138cf34c498b07fe2449cf5e88/QSG_BE_0722-AAX_JT-MINI_A7_WW_WEB.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO PWM Modulation",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Delay Time",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Release",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice Mode (Poly / Unison / Arp Up / Down / Up-Down / Random)",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Octave / Scale (32' bis 1')",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO Detune",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Cutoff",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Envelope Modulation",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO Pitch Modulation",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF LFO Modulation",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Attack Time",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Decay Time",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Sustain Level",
+      "number": 51
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

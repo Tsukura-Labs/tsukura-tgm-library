@@ -1,0 +1,284 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-AAY und offizielle Anleitung https://cdn-media.empowertribe.com/7a56e137d1af456ea3eef0d00be45dc5/QSG_BE_0722-AAY_AKS-MINI.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, class compliant (MIDI und Strom)",
+            "en": "USB-C, class compliant (MIDI and power)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der AKS Mini ist eine tragbare Kleinausgabe des klassischen EMS-Koffersynthesizers mit nachgebauter Oszillator- und Filterschaltung. Drei Oszillatoren mit variabler Sägezahn- und Rechteckwelle speisen das analoge Filter. Ein Joystick steuert zwei frei zuweisbare Parameter, ein digitaler Federhall kommt dazu. Gespielt wird auf 27 Touch-Tasten, mit 16-Schritt-Motion-Sequenzer.",
+          "features": [
+            "3 analoge Oszillatoren",
+            "Filter nach AKS-Vorbild",
+            "Trapez-Hüllkurve mit Wiederholung",
+            "Zweiachsen-Joystick",
+            "Digitaler Federhall",
+            "27 Touch-Tasten, 16-Schritt-Sequenzer mit 10 Speicherplätzen",
+            "DIN-MIDI, USB-MIDI, Sync-Eingang"
+          ]
+        },
+        "en": {
+          "description": "The AKS Mini is a portable miniature of the classic EMS briefcase synthesizer with recreated oscillator and filter circuits. Three oscillators with variable saw and square waves feed the analog filter. A joystick controls two assignable parameters, and a digital spring reverb is added. You play it on 27 touch keys, with a 16-step motion sequencer.",
+          "features": [
+            "3 analog oscillators",
+            "AKS-style filter",
+            "Trapezoid envelope with retrigger",
+            "Two-axis joystick",
+            "Digital spring reverb",
+            "27 touch keys, 16-step sequencer with 10 memory slots",
+            "DIN MIDI, USB MIDI, sync input"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "AKS Mini",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer AKS Mini, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "169a067658bc4571910739ffe40a30d5"
+  },
+  "id": "behringer/aks-mini",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-AAY"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/7a56e137d1af456ea3eef0d00be45dc5/QSG_BE_0722-AAY_AKS-MINI.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Trapezoid",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Square Wave Level",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sawtooth Level",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO Shape",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Generator Off",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice Mode (Poly / Unison / Octave / Fifth / Unison Ring / Poly Ring)",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Octave / Scale (32' bis 1')",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO EG Modulation",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Cutoff",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Modulation",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Pitch Modulation",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO VCF Modulation",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Attack Time",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Decay/Release Time",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Sustain Level",
+      "number": 51
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

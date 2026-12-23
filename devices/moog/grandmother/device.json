@@ -1,0 +1,368 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog Grandmother User's Manual (https://cdn.inmusicbrands.com/Moog/Grandmother/Grandmother_Manual_Version_2.pdf) und Produktseite https://www.moogmusic.com/synthesizers/grandmother.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB, MIDI",
+            "en": "USB, MIDI"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke für Kopfhörer oder Line",
+            "en": "1/4-inch jack for headphones or line"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke (TS)",
+            "en": "1/4-inch jack (TS)"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 21,
+          "note": {
+            "de": "Eingänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Inputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 16,
+          "note": {
+            "de": "Ausgänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Outputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Grandmother ist ein halbmodularer, monophoner Analogsynthesizer von Moog mit 32 anschlagdynamischen Tasten. Zwei Oszillatoren, Rauschen und ein externer Eingang laufen durch ein 24-dB-Kaskadenfilter; dazu kommen ein festes Hochpassfilter und ein echter Federhall. Arpeggiator, Step-Sequenzer mit 256 Schritten und 41 Patchpunkte erweitern das Gerät. Klänge werden nicht gespeichert, sondern über Regler und Kabel eingestellt.",
+          "features": [
+            "2 Oszillatoren mit Sync und linearer FM",
+            "24-dB-Kaskadenfilter, Hochpass, Federhall",
+            "Arpeggiator und Sequencer (256 Schritte, 3 Sequenzen)",
+            "41 Patchpunkte (3,5 mm)",
+            "32 Tasten",
+            "DIN-MIDI In/Out/Thru und USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "Grandmother is a semi-modular, monophonic analog synthesizer from Moog with 32 velocity-sensing keys. Two oscillators, noise and an external input run through a 24 dB ladder filter, accompanied by a fixed high-pass filter and a real spring reverb. An arpeggiator, a 256-step sequencer and 41 patch points extend the instrument. Sounds are not stored; they are set with knobs and patch cables.",
+          "features": [
+            "2 oscillators with sync and linear FM",
+            "24 dB ladder filter, high-pass, spring reverb",
+            "Arpeggiator and sequencer (256 steps, 3 sequences)",
+            "41 patch points (3.5 mm)",
+            "32 keys",
+            "DIN MIDI In/Out/Thru and USB MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Grandmother",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Grandmother, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "00e73f184c764a5581485f71bf7b95d5"
+  },
+  "id": "moog/grandmother",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/grandmother"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Grandmother/Grandmother_Manual_Version_2.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel (LSB CC 33)",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Keyboard Octave",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain Pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Bend Up Amount",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Bend Down Amount",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "KB Transpose",
+      "number": 119
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Local Control",
+      "number": 122
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation Rate (LSB CC 35)",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Time (LSB CC 37)",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide On/Off",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Type",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Legato Glide",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Gated Glide",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Arp/Seq",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp/Seq Rate (LSB CC 40)",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "Arp/Seq",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Hold",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "Arp/Seq",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Play",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Arp/Seq",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Clock Division",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Arp/Seq",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mode",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Arp/Seq",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pattern",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Arp/Seq",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Range/Seq Number",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Frequency (LSB CC 44)",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 1 Octave",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Octave",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Sync",
+      "number": 77
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

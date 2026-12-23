@@ -1,0 +1,108 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog Mavis User's Manual (https://cdn.inmusicbrands.com/Moog/Mavis/MAVIS_MANUAL_V2_06.27.2022.pdf) und Produktseite https://www.moogmusic.com/synthesizers/mavis.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5-mm-Buchse für Kopfhörer bzw. VCA-Ausgang",
+            "en": "3.5 mm jack for headphones / VCA output"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 13,
+          "note": {
+            "de": "Eingänge im Patchfeld",
+            "en": "Patch bay inputs"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 11,
+          "note": {
+            "de": "Ausgänge im Patchfeld",
+            "en": "Patch bay outputs"
+          },
+          "type": "cv-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Mavis ist ein kompakter monophoner Analogsynthesizer von Moog, der als Bausatz zum Zusammenschrauben geliefert wird. Ein VCO, ein 24-dB-Kaskadenfilter, ein Dioden-Wavefolder, LFO und ADSR-Hüllkurve bilden die Stimme. Ein Patchfeld mit 24 Buchsen erlaubt eigene Verschaltungen, ausgebaut passt er ins Eurorack. MIDI und Klangspeicher gibt es nicht.",
+          "features": [
+            "Bausatz ohne Löten",
+            "VCO, Kaskadenfilter, Wavefolder",
+            "LFO und ADSR-Hüllkurve",
+            "24 Patchbuchsen",
+            "Als 44-TE-Eurorack-Modul verwendbar"
+          ]
+        },
+        "en": {
+          "description": "Mavis is a compact monophonic analog synthesizer from Moog, supplied as a build-it-yourself kit. A VCO, a 24 dB ladder filter, a diode wavefolder, an LFO and an ADSR envelope form the voice. A 24-point patch bay allows custom routings, and the board also fits into a Eurorack. There is no MIDI and no patch memory.",
+          "features": [
+            "Solderless build-it-yourself kit",
+            "VCO, ladder filter, wavefolder",
+            "LFO and ADSR envelope",
+            "24 patch points",
+            "Usable as a 44 HP Eurorack module"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Mavis",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Mavis, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "4f3162ce747a420d9d0ac1390a8b4aca"
+  },
+  "id": "moog/mavis",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/mavis"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Mavis/MAVIS_MANUAL_V2_06.27.2022.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

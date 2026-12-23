@@ -1,0 +1,245 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-AAW und offizielle Anleitung https://cdn-media.empowertribe.com/2383dfeba762497d820d2940fb8ce0c8/QSG_BE_0722-AAW_D-MINI.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, class compliant (MIDI und Strom)",
+            "en": "USB-C, class compliant (MIDI and power)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          },
+          "type": "other"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Ausgang",
+            "en": "Sync output"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der D Mini ist ein tragbarer Analogsynthesizer mit drei VCOs im Stil des klassischen Model D. Ein Tiefpassfilter mit 24 dB je Oktave, weißes und rosa Rauschen und ein LFO gehören zum Signalweg. Die Stimmen lassen sich in mehreren Modi spielen, etwa Poly, Unison, Oktave oder Quinte. Sequenzer, Arpeggiator und 27 Touch-Tasten machen ihn ohne Zubehör spielbar.",
+          "features": [
+            "3 analoge VCOs",
+            "Tiefpassfilter 24 dB",
+            "Rauschgenerator weiß/rosa",
+            "27 berührungsempfindliche Tasten",
+            "16-Schritt-Sequenzer mit 10 Mustern und Motion-Aufzeichnung",
+            "DIN-MIDI, USB-MIDI, Sync"
+          ]
+        },
+        "en": {
+          "description": "The D Mini is a portable analog synthesizer with three VCOs in the style of the classic Model D. A 24 dB per octave low-pass filter, white and pink noise and an LFO are part of the signal path. The voices can be played in several modes such as poly, unison, octave or fifth. A sequencer, arpeggiator and 27 touch keys make it playable without extra gear.",
+          "features": [
+            "3 analog VCOs",
+            "24 dB low-pass filter",
+            "White/pink noise",
+            "27 touch-sensitive keys",
+            "16-step sequencer with 10 patterns and motion recording",
+            "DIN MIDI, USB MIDI, sync"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "D Mini",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer D Mini, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "25b82ea8909d478db4a778568024371f"
+  },
+  "id": "behringer/d-mini",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-AAW"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/2383dfeba762497d820d2940fb8ce0c8/QSG_BE_0722-AAW_D-MINI.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice Mode (Poly / Unison / Octave / Fifth / Unison Ring / Poly Ring)",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Octave / Scale (32' bis 1')",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Cutoff",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Modulation",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Pitch Modulation",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO VCF Modulation",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Attack Time",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Decay Time",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Sustain Level",
+      "number": 51
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,217 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog Subharmonicon User's Manual, Abschnitt MIDI Operations (https://cdn.inmusicbrands.com/Moog/Subharmonicon/Subharmonicon_Manual%20AMZ.pdf) und Produktseite https://www.moogmusic.com/synthesizers/subharmonicon.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5-mm-MIDI-Eingang (Typ A) im Patchfeld",
+            "en": "3.5 mm MIDI input (Type A) in the patch bay"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke, wahlweise Kopfhörer (TRS) oder Instrumentenpegel (TS)",
+            "en": "1/4-inch jack, either headphones (TRS) or instrument level (TS)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 17,
+          "note": {
+            "de": "Eingänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Inputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 15,
+          "note": {
+            "de": "Ausgänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Outputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Subharmonicon ist ein halbmodularer Analogsynthesizer mit zwei Oszillatoren und je zwei daraus abgeleiteten Suboszillatoren. Zwei Sequenzer mit je vier Schritten und vier Rhythmusgeneratoren erzeugen polyrhythmische Muster. Kaskadenfilter, zwei AD-Hüllkurven und ein Patchfeld mit 32 Buchsen vervollständigen das Gerät. Klänge werden nicht gespeichert.",
+          "features": [
+            "2 VCOs mit je 2 Suboszillatoren",
+            "2 Sequenzer (4 Schritte) und 4 Rhythmusgeneratoren",
+            "24-dB-Kaskadenfilter, selbstoszillierend",
+            "32 Patchbuchsen, 60 TE Eurorack",
+            "MIDI-Eingang (3,5 mm) mit CC-Steuerung"
+          ]
+        },
+        "en": {
+          "description": "Subharmonicon is a semi-modular analog synthesizer with two oscillators, each with two derived subharmonic oscillators. Two four-step sequencers and four rhythm generators create polyrhythmic patterns. A ladder filter, two AD envelopes and a 32-jack patch bay complete the instrument. Sounds are not stored.",
+          "features": [
+            "2 VCOs with 2 subharmonic oscillators each",
+            "2 sequencers (4 steps) and 4 rhythm generators",
+            "Self-oscillating 24 dB ladder filter",
+            "32 patch jacks, 60 HP Eurorack",
+            "MIDI input (3.5 mm) with CC control"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Subharmonicon",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Subharmonicon, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "d1e53f2eb6684ef2b8268b009faef75c"
+  },
+  "id": "moog/subharmonicon",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/subharmonicon"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Subharmonicon/Subharmonicon_Manual%20AMZ.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Frequency (LSB CC 36)",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Sub 1 Frequency",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Sub 2 Frequency",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Frequency (LSB CC 44)",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Sub 1 Frequency",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Sub 2 Frequency",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Attack (LSB CC 55)",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Decay (LSB CC 56)",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Attack (LSB CC 60)",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Decay (LSB CC 61)",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rhythm Generator Logic",
+      "number": 113
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

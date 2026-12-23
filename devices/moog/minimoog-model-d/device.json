@@ -1,0 +1,175 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Minimoog Model D User's Manual (https://cdn.inmusicbrands.com/Moog/Model%20D/Minimoog_Model_D_Manual.pdf) und Produktseite https://www.moogmusic.com/synthesizers/minimoog-model-d.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Zwei 6,3-mm-Ausgänge (hoher und niedriger Pegel)",
+            "en": "Two 1/4-inch outputs (high and low level)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Stereoklinke",
+            "en": "1/4-inch stereo jack"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Externer Signaleingang",
+            "en": "External signal input"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 4,
+          "note": {
+            "de": "Lautstärke, Filter, Oszillatoren, Modulationsquelle (6,3 mm)",
+            "en": "Loudness, filter, oscillators, modulation source (1/4 inch)"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "V-Trigger-Eingang",
+            "en": "V-trigger input"
+          },
+          "type": "gate-in"
+        },
+        {
+          "count": 3,
+          "note": {
+            "de": "Pitch, Velocity, Aftertouch (6,3 mm)",
+            "en": "Pitch, velocity, after pressure (1/4 inch)"
+          },
+          "type": "cv-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Gate, +5 V",
+            "en": "Gate, +5 V"
+          },
+          "type": "gate-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der Minimoog Model D ist die Neuauflage von Moogs klassischem monophonem Analogsynthesizer. Drei Oszillatoren, Rauschen und ein externer Eingang laufen in das Moog-Kaskadenfilter, gefolgt von zwei Hüllkurven. Die heutige Fassung bietet zusätzlich MIDI, Anschlagdynamik, Aftertouch und CV-Anschlüsse. Klänge werden nicht gespeichert.",
+          "features": [
+            "3 Oszillatoren plus Rauschen und externer Eingang",
+            "Moog-Kaskadenfilter",
+            "Anschlagdynamik und Aftertouch als Steuerspannung",
+            "DIN-MIDI In/Out/Thru",
+            "Umfangreiche CV-Ein- und Ausgänge"
+          ]
+        },
+        "en": {
+          "description": "The Minimoog Model D is the reissue of Moog's classic monophonic analog synthesizer. Three oscillators, noise and an external input feed the Moog ladder filter, followed by two contour generators. The current version adds MIDI, velocity, aftertouch and CV connections. Sounds are not stored.",
+          "features": [
+            "3 oscillators plus noise and external input",
+            "Moog ladder filter",
+            "Velocity and aftertouch as control voltages",
+            "DIN MIDI In/Out/Thru",
+            "Extensive CV inputs and outputs"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Minimoog Model D",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Minimoog Model D, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "4bc2bf9379d54ca39f13261548f3769c"
+  },
+  "id": "moog/minimoog-model-d",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/minimoog-model-d"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Model%20D/Minimoog_Model_D_Manual.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel (LSB CC 33)",
+      "number": 1
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

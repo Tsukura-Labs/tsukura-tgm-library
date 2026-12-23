@@ -1,0 +1,80 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "kaossilator 2S",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg kaossilator 2S, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "d4a67eaf78f4f813684a11e88ef6a845",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "kaossilator 2S: Phrasen-Synthesizer mit Touchpad und Lautsprecher von Korg. Das Gerät hat keine per MIDI abrufbaren Klangspeicher; der Eintrag enthält daher keine Bänke. Quelle: Korg kaossilator 2S Owner's Manual.",
+     "features": []
+    },
+    "en": {
+     "description": "kaossilator 2S: phrase synthesizer with touch pad and speaker from Korg. The unit has no sound memory that can be recalled over MIDI, so this entry has no banks. Source: Korg kaossilator 2S Owner's Manual.",
+     "features": []
+    }
+   },
+   "ports": [
+    {
+     "type": "headphones",
+     "count": 1,
+     "note": {
+      "de": "Kopfhörerausgang",
+      "en": "Headphone output"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/kaossilator-2s",
+ "images": {},
+ "links": [
+  {
+   "kind": "product",
+   "title": {
+    "de": "Produktseite",
+    "en": "Product page"
+   },
+   "url": "https://www.korg.com/us/products/dj/kaossilator2s/"
+  },
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Handbücher und MIDI-Unterlagen",
+    "en": "Manuals and MIDI documents"
+   },
+   "url": "https://www.korg.com/us/support/download/product/0/440/"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

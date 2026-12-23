@@ -1,0 +1,132 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-ABG und offizielle Anleitung https://cdn-media.empowertribe.com/0e1a17c6de3348849cecb22c80cddd70/QSG_BE_0718-ABG_K-2-MK-II_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, class compliant",
+            "en": "USB 2.0 type B, class compliant"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "6,35 mm Ausgang und 3,5 mm Signal Out",
+            "en": "6.35 mm output and 3.5 mm signal out"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Patchfeld 3,5 mm (CV/Gate/Audio)",
+            "en": "3.5 mm patch bay (CV/gate/audio)"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der K-2 MK II ist die überarbeitete Fassung des semi-modularen Analogsynthesizers K-2 nach dem Vorbild des Korg MS-20. Zwei VCOs mit Sync, FM und Ringmodulation treffen auf ein Hochpass- und ein Tiefpassfilter mit je 24 dB. Ein externer Signalprozessor macht aus Audiosignalen Steuersignale. Das Gerät ist monophon, per Poly Chain erweiterbar und passt in ein Eurorack mit 80 TE.",
+          "features": [
+            "2 analoge VCOs",
+            "Hoch- und Tiefpass 24 dB, zwei Filtertypen",
+            "Externer Signalprozessor",
+            "Patchfeld, Rauschen, Sample & Hold",
+            "DIN- und USB-MIDI, Poly Chain bis 16 Stimmen"
+          ]
+        },
+        "en": {
+          "description": "The K-2 MK II is the revised version of the semi-modular K-2 analog synthesizer modelled on the Korg MS-20. Two VCOs with sync, FM and ring modulation meet a high-pass and a low-pass filter at 24 dB each. An external signal processor turns audio into control signals. It is monophonic, expandable via Poly Chain and fits an 80 HP Eurorack case.",
+          "features": [
+            "2 analog VCOs",
+            "24 dB high-pass and low-pass, two filter types",
+            "External signal processor",
+            "Patch bay, noise, sample and hold",
+            "DIN and USB MIDI, Poly Chain up to 16 voices"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "K-2 MK II",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer K-2 MK II, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "1a7f845f67004702b1132d7e441df16d"
+  },
+  "id": "behringer/k-2-mk-ii",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-ABG"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/0e1a17c6de3348849cecb22c80cddd70/QSG_BE_0718-ABG_K-2-MK-II_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

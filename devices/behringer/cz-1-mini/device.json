@@ -1,0 +1,966 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-ACK und offizielle Anleitung https://cdn-media.empowertribe.com/c188d499282940259ac0587832796ccb/Manual_BE_0718-ACK_CZ-1-MINI_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, class compliant (MIDI und Strom)",
+            "en": "USB-C, class compliant (MIDI and power)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der CZ-1 Mini ist ein tragbarer Hybridsynthesizer mit Phasenverzerrungs-Synthese im Stil des Casio CZ-1. Zwei digitale Oszillatorlinien mit achtstufigen Hüllkurven laufen durch ein analoges Tiefpassfilter. Er spielt bis zu drei Stimmen und hat Chorus, Arpeggiator und Sequenzer. Bedient wird er über ein Display und eine kleine Tastatur.",
+          "features": [
+            "Phasenverzerrungs-Synthese, 8 Wellenformen",
+            "3 Stimmen, analoges Tiefpassfilter",
+            "8-stufige Hüllkurven für Tonhöhe, DCW und DCA",
+            "Chorus, Vibrato, 2 LFOs",
+            "Sequenzer und Arpeggiator",
+            "DIN-MIDI, USB-MIDI, Sync-Eingang"
+          ]
+        },
+        "en": {
+          "description": "The CZ-1 Mini is a portable hybrid synthesizer with phase distortion synthesis in the style of the Casio CZ-1. Two digital oscillator lines with eight-stage envelopes pass through an analog low-pass filter. It plays up to three voices and offers chorus, arpeggiator and sequencer. It is operated with a display and a small keyboard.",
+          "features": [
+            "Phase distortion synthesis, 8 waveforms",
+            "3 voices, analog low-pass filter",
+            "8-stage envelopes for pitch, DCW and DCA",
+            "Chorus, vibrato, 2 LFOs",
+            "Sequencer and arpeggiator",
+            "DIN MIDI, USB MIDI, sync input"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "CZ-1 Mini",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer CZ-1 Mini, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "66a08385b7324983893b4d3bfeed0018"
+  },
+  "id": "behringer/cz-1-mini",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-ACK"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/c188d499282940259ac0587832796ccb/Manual_BE_0718-ACK_CZ-1-MINI_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Line",
+      "kind": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Line Select (Bank Select)",
+      "number": 0
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Wave",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Rate",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Sync",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Sync Rate",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Depth",
+      "number": 6
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Delay",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Line",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Line Select",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "Detune",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune Polarity",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Detune",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune Octave",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Detune",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune Note",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Detune",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune Fine",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 WF1",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 WF2",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCW",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 WF1 Line Offset",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 WF2 Line Offset",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCW Line Offset",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCW Keyfollow",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCW Keyfollow Range",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCA Keyfollow",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCA Keyfollow Range",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCW Keyfollow Line Offset",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCW Keyfollow Range Line Offset",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCA Keyfollow Line Offset",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO 1 DCA Keyfollow Range Line Offset",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Sustain Point",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA End Point",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 0",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 1",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 2",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 3",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 4",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 5",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 6",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Level 7",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 0",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 1",
+      "number": 38
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 2",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 3",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 4",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 5",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 6",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "DCA Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCA Rate 7",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Sustain Point",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch End Point",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 0",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 1",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 2",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 3",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 4",
+      "number": 51
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 5",
+      "number": 52
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 6",
+      "number": 53
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Level 7",
+      "number": 54
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 0",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 1",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 2",
+      "number": 57
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 3",
+      "number": 58
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 4",
+      "number": 59
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 5",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 6",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Pitch Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Rate 7",
+      "number": 62
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Sustain Point",
+      "number": 63
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW End Point",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 0",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 1",
+      "number": 66
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 2",
+      "number": 67
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 3",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 4",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 5",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 6",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Level 7",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 0",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 1",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 2",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 3",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 4",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 5",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 6",
+      "number": 79
+    },
+    {
+      "channel": -1,
+      "group": "DCW Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCW Rate 7",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Wave",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Amount",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Rate",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Attack",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Decay",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Sustain",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Release",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Env Amount",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Cutoff",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Resonance",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Chorus",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chorus Rate",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Chorus",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chorus Depth",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation Source",
+      "number": 93
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

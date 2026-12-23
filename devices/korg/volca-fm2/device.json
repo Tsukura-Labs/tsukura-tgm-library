@@ -1,0 +1,112 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "volca fm2",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg volca fm2, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "c8e3d8f3d0cf0f72a2b31c27ee98abc2",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "Der volca fm2 ist ein kompakter FM-Synthesizer mit Sequenzer von Korg. Er speichert 64 Programme, nimmt aber keinen Programmwechsel an. Das Gerät lässt sich nicht per Programmwechsel abrufen; der Eintrag enthält daher keine Bänke. Quelle: Korg volca fm2 MIDI Implementation Chart.",
+     "features": []
+    },
+    "en": {
+     "description": "The volca fm2 is a compact FM synthesizer with sequencer from Korg. It stores 64 programs but does not receive program change. The unit cannot recall sounds by program change, so this entry has no banks. Source: Korg volca fm2 MIDI Implementation Chart.",
+     "features": []
+    }
+   },
+   "ports": [
+    {
+     "type": "midi-in",
+     "count": 1,
+     "note": {
+      "de": "MIDI IN",
+      "en": "MIDI IN"
+     }
+    },
+    {
+     "type": "midi-out",
+     "count": 1,
+     "note": {
+      "de": "MIDI OUT",
+      "en": "MIDI OUT"
+     }
+    },
+    {
+     "type": "headphones",
+     "count": 1,
+     "note": {
+      "de": "Kopfhörerausgang",
+      "en": "Headphone output"
+     }
+    },
+    {
+     "type": "sync-in",
+     "count": 1,
+     "note": {
+      "de": "SYNC IN",
+      "en": "SYNC IN"
+     }
+    },
+    {
+     "type": "sync-out",
+     "count": 1,
+     "note": {
+      "de": "SYNC OUT",
+      "en": "SYNC OUT"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/volca-fm2",
+ "images": {},
+ "links": [
+  {
+   "kind": "product",
+   "title": {
+    "de": "Produktseite",
+    "en": "Product page"
+   },
+   "url": "https://www.korg.com/us/products/dj/volca_fm2/"
+  },
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Handbücher und MIDI-Unterlagen",
+    "en": "Manuals and MIDI documents"
+   },
+   "url": "https://www.korg.com/us/support/download/product/0/892/"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

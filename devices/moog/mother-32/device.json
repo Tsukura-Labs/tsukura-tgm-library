@@ -1,0 +1,181 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog Mother-32 User's Manual (https://cdn.inmusicbrands.com/Moog/Mother32/Mother_32_Users_Manual.pdf) und Produktseite https://www.moogmusic.com/synthesizers/mother-32.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke (TS) für Instrumentenpegel oder Kopfhörer",
+            "en": "1/4-inch jack (TS) for instrument level or headphones"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 18,
+          "note": {
+            "de": "Eingänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Inputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 14,
+          "note": {
+            "de": "Ausgänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Outputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Mother-32 ist ein halbmodularer, monophoner Analogsynthesizer im 60-TE-Eurorack-Format mit Gehäuse. Ein Oszillator, Rauschen oder externes Audio laufen durch ein Moog-Filter, das zwischen Tief- und Hochpass umschaltbar ist. Ein Step-Sequenzer mit 32 Schritten, 13 Taster und ein Patchfeld mit 32 Buchsen machen ihn auch allein spielbar. Gespeichert werden Sequenzmuster, keine Klänge.",
+          "features": [
+            "VCO, Rauschen, externer Audioeingang",
+            "24-dB-Filter als Tief- oder Hochpass",
+            "32-Schritt-Sequenzer, 64 Muster (8 × 8)",
+            "32 Patchbuchsen, 60 TE Eurorack",
+            "MIDI-Eingang (DIN)"
+          ]
+        },
+        "en": {
+          "description": "Mother-32 is a semi-modular monophonic analog synthesizer in a 60 HP Eurorack format with its own case. One oscillator, noise or external audio feed a Moog filter switchable between low-pass and high-pass. A 32-step sequencer, 13 buttons and a 32-jack patch bay make it playable on its own. It stores sequencer patterns, not sounds.",
+          "features": [
+            "VCO, noise, external audio input",
+            "24 dB filter, low-pass or high-pass",
+            "32-step sequencer, 64 patterns (8 × 8)",
+            "32 patch jacks, 60 HP Eurorack",
+            "MIDI input (DIN)"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Mother-32",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Mother-32, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "ddeb7b73249b4647a739c2059f4b5e89"
+  },
+  "id": "moog/mother-32",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/mother-32"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Mother32/Mother_32_Users_Manual.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Time",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento On/Off",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Assign Output",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "CC 1 to Assign CV",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Assign Output",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "CC 2 to Assign CV",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "Assign Output",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "CC 4 to Assign CV",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Assign Output",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "CC 7 to Assign CV",
+      "number": 7
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

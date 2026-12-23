@@ -1,0 +1,96 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "MS-20 mini / MS-20 FS",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg MS-20 mini / MS-20 FS, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "52fc5ba53381334f0f53ea95e4b468d3",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "MS-20 mini / MS-20 FS: halbmodularer Analogsynthesizer von Korg (MS-20 mini und MS-20 FS). Das Gerät hat keine per MIDI abrufbaren Klangspeicher; der Eintrag enthält daher keine Bänke. Quelle: Korg MS-20 mini / MS-20 FS Owner's Manual.",
+     "features": []
+    },
+    "en": {
+     "description": "MS-20 mini / MS-20 FS: semi-modular analog synthesizer from Korg (MS-20 mini and MS-20 FS). The unit has no sound memory that can be recalled over MIDI, so this entry has no banks. Source: Korg MS-20 mini / MS-20 FS Owner's Manual.",
+     "features": []
+    }
+   },
+   "ports": [
+    {
+     "type": "midi-in",
+     "count": 1,
+     "note": {
+      "de": "MIDI IN",
+      "en": "MIDI IN"
+     }
+    },
+    {
+     "type": "usb",
+     "count": 1,
+     "note": {
+      "de": "USB (MIDI)",
+      "en": "USB (MIDI)"
+     }
+    },
+    {
+     "type": "headphones",
+     "count": 1,
+     "note": {
+      "de": "Kopfhörerausgang",
+      "en": "Headphone output"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/ms-20",
+ "images": {},
+ "links": [
+  {
+   "kind": "product",
+   "title": {
+    "de": "Produktseite",
+    "en": "Product page"
+   },
+   "url": "https://www.korg.com/us/products/synthesizers/ms_20mini/"
+  },
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Handbücher und MIDI-Unterlagen",
+    "en": "Manuals and MIDI documents"
+   },
+   "url": "https://www.korg.com/us/support/download/product/0/134/"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

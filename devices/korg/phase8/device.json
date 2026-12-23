@@ -1,0 +1,316 @@
+{
+ "authors": [],
+ "banks": [
+  {
+   "lsb": -1,
+   "msb": -1,
+   "name": "Programs 1-8 (program change)",
+   "uuid": "eebc8f24bb68926d76405c761bf2cf81"
+  }
+ ],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "phase8",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg phase8, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "0e5260529ff4eb59bbfe94294995eb92",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "Der phase8 ist ein achtstimmiger akustischer Synthesizer von Korg mit Stahl-Resonatoren und acht Programmplätzen (Programmwechsel 0-7). Die Einträge tragen neutrale Platznamen und rufen den jeweiligen Speicherplatz auf. Quelle: Korg phase8 Owner's Manual.",
+     "features": [
+      "8 Speicherplätze per MIDI abrufbar"
+     ]
+    },
+    "en": {
+     "description": "The phase8 is an eight-voice acoustic synthesizer from Korg with steel resonators and eight program slots (program change 0-7). The entries carry generic slot names and recall the respective memory slot. Source: Korg phase8 Owner's Manual.",
+     "features": [
+      "8 memory slots recallable over MIDI"
+     ]
+    }
+   },
+   "ports": [
+    {
+     "type": "midi-in",
+     "count": 1,
+     "note": {
+      "de": "MIDI IN",
+      "en": "MIDI IN"
+     }
+    },
+    {
+     "type": "midi-out",
+     "count": 1,
+     "note": {
+      "de": "MIDI OUT",
+      "en": "MIDI OUT"
+     }
+    },
+    {
+     "type": "usb",
+     "count": 1,
+     "note": {
+      "de": "USB (MIDI)",
+      "en": "USB (MIDI)"
+     }
+    },
+    {
+     "type": "headphones",
+     "count": 1,
+     "note": {
+      "de": "Kopfhörerausgang",
+      "en": "Headphone output"
+     }
+    },
+    {
+     "type": "sync-in",
+     "count": 1,
+     "note": {
+      "de": "SYNC IN",
+      "en": "SYNC IN"
+     }
+    },
+    {
+     "type": "sync-out",
+     "count": 1,
+     "note": {
+      "de": "SYNC OUT",
+      "en": "SYNC OUT"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/phase8",
+ "images": {},
+ "links": [
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Bedienungsanleitung",
+    "en": "Owner's manual"
+   },
+   "url": "https://cdn.korg.com/us/support/download/files/e6f7bb35245061f630f2b8868e78784b.pdf"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 1",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":0,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "44ec92e98d381a440acc94261155d7d9",
+   "version": ""
+  },
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 2",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":1,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "e48846a432a019c89331e3c129a8c822",
+   "version": ""
+  },
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 3",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":2,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "db6f0090783884d392e85995519987c8",
+   "version": ""
+  },
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 4",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":3,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "9a87ba2b7a4a763e690bf504c1b7975b",
+   "version": ""
+  },
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 5",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":4,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "74a5244ad791c2dabc43864617c04764",
+   "version": ""
+  },
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 6",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":5,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "3887ee192d15852cb598c33fc9b7567b",
+   "version": ""
+  },
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 7",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":6,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "adfbb8c9d4fea2687dba9ce217b35db9",
+   "version": ""
+  },
+  {
+   "authorUuid": "",
+   "bankUuid": "eebc8f24bb68926d76405c761bf2cf81",
+   "category": "",
+   "expression": "",
+   "firmwareVersion": "",
+   "folderPath": [],
+   "mode": "",
+   "mood": "",
+   "name": "Program 8",
+   "origin": "user",
+   "paramDumpJson": "",
+   "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":7,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+   "soundpackUuid": "",
+   "style": "",
+   "subCategory": "",
+   "subStyle": "",
+   "sysexDumpHex": "",
+   "tint": "",
+   "tonlage": "",
+   "triggersJson": "",
+   "uuid": "fb83628ae351e763c2ab0db96fb495dd",
+   "version": ""
+  }
+ ],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

@@ -1,0 +1,71 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "monotron DUO",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg monotron DUO, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "72759298a8e4ba2830c45c306b3306fd",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "monotron DUO: kleiner Taschen-Analogsynthesizer von Korg mit zwei Oszillatoren. Das Gerät hat keine per MIDI abrufbaren Klangspeicher; der Eintrag enthält daher keine Bänke. Quelle: Korg monotron DUO Owner's Manual.",
+     "features": []
+    },
+    "en": {
+     "description": "monotron DUO: pocket-size analog synthesizer from Korg with two oscillators. The unit has no sound memory that can be recalled over MIDI, so this entry has no banks. Source: Korg monotron DUO Owner's Manual.",
+     "features": []
+    }
+   },
+   "ports": [],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/monotron-duo",
+ "images": {},
+ "links": [
+  {
+   "kind": "product",
+   "title": {
+    "de": "Produktseite",
+    "en": "Product page"
+   },
+   "url": "https://www.korg.com/us/products/dj/monotron_duo/"
+  },
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Handbücher und MIDI-Unterlagen",
+    "en": "Manuals and MIDI documents"
+   },
+   "url": "https://www.korg.com/us/support/download/product/0/109/"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

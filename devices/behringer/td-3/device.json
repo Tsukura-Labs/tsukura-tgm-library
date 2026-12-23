@@ -1,0 +1,160 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Behringer-Produktseite (https://www.behringer.com/en/products/0718-ABP) und offizielle Anleitung (https://cdn-media.empowertribe.com/f52714aa68fbe0ee769328f1ef2b2ecf/AE2_CREA-PROD_QSG_BE_0718-ABP_TD-3-BK_WW_2026-04-11.pdf).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Out/Thru",
+            "en": "Out/Thru"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI über USB (class compliant)",
+            "en": "MIDI over USB (class compliant)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Line-Ausgang",
+            "en": "1/4\" line output"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Filter In, 3,5 mm",
+            "en": "Filter In, 3.5 mm"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync In",
+            "en": "Sync In"
+          },
+          "type": "other"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "cv-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "gate-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der TD-3 ist ein monophoner analoger Bass-Synthesizer mit eingebautem 16-Schritt-Sequenzer. Ein VCO liefert Sägezahn oder Rechteck, dahinter folgen ein resonantes 4-Pol-Tiefpassfilter, Akzent, Slide und eine zuschaltbare Verzerrung. Er wird als Desktopgerät gespielt und über MIDI, USB oder CV/Gate in ein Setup eingebunden. Mehrere Farbvarianten sind erhältlich.",
+          "features": [
+            "VCO mit Sägezahn und Rechteck",
+            "24-dB-Tiefpassfilter mit Resonanz",
+            "Akzent und Slide",
+            "Verzerrer mit Drive-, Tone- und Level-Regler",
+            "16-Schritt-Sequenzer mit 7 Tracks",
+            "Arpeggiator",
+            "Poly Chain für bis zu 16 Stimmen"
+          ]
+        },
+        "en": {
+          "description": "The TD-3 is a monophonic analog bass synthesizer with a built-in 16-step sequencer. One VCO delivers saw or square, followed by a resonant 4-pole low-pass filter, accent, slide and a switchable distortion stage. It is a desktop unit that connects via MIDI, USB or CV/gate. Several colour versions are available.",
+          "features": [
+            "VCO with saw and square",
+            "24 dB low-pass filter with resonance",
+            "Accent and slide",
+            "Distortion with drive, tone and level",
+            "16-step sequencer with 7 tracks",
+            "Arpeggiator",
+            "Poly Chain for up to 16 voices"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "TD-3",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer TD-3, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "ab1a497d84e54fa9987174aa66c669ce"
+  },
+  "id": "behringer/td-3",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-ABP"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Kurzanleitung",
+        "en": "Quick start guide"
+      },
+      "url": "https://cdn-media.empowertribe.com/f52714aa68fbe0ee769328f1ef2b2ecf/AE2_CREA-PROD_QSG_BE_0718-ABP_TD-3-BK_WW_2026-04-11.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

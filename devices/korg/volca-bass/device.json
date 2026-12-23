@@ -1,0 +1,104 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "volca bass",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg volca bass, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "b91d54ff410bc1bc9aaaa88fb5a68a88",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "volca bass: kompakter analoger Bass-Synthesizer mit Sequenzer von Korg. Das Gerät hat keine per MIDI abrufbaren Klangspeicher; der Eintrag enthält daher keine Bänke. Quelle: Korg volca bass Owner's Manual.",
+     "features": []
+    },
+    "en": {
+     "description": "volca bass: compact analog bass synthesizer with sequencer from Korg. The unit has no sound memory that can be recalled over MIDI, so this entry has no banks. Source: Korg volca bass Owner's Manual.",
+     "features": []
+    }
+   },
+   "ports": [
+    {
+     "type": "midi-in",
+     "count": 1,
+     "note": {
+      "de": "MIDI IN",
+      "en": "MIDI IN"
+     }
+    },
+    {
+     "type": "headphones",
+     "count": 1,
+     "note": {
+      "de": "Kopfhörerausgang",
+      "en": "Headphone output"
+     }
+    },
+    {
+     "type": "sync-in",
+     "count": 1,
+     "note": {
+      "de": "SYNC IN",
+      "en": "SYNC IN"
+     }
+    },
+    {
+     "type": "sync-out",
+     "count": 1,
+     "note": {
+      "de": "SYNC OUT",
+      "en": "SYNC OUT"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/volca-bass",
+ "images": {},
+ "links": [
+  {
+   "kind": "product",
+   "title": {
+    "de": "Produktseite",
+    "en": "Product page"
+   },
+   "url": "https://www.korg.com/us/products/dj/volca_bass/"
+  },
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Handbücher und MIDI-Unterlagen",
+    "en": "Manuals and MIDI documents"
+   },
+   "url": "https://www.korg.com/us/support/download/product/0/140/"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

@@ -1,0 +1,281 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-ACD und offizielle Anleitung https://cdn-media.empowertribe.com/108510958295485e8671ea86848f76f4/QSG_BE_0718-ACD_SPICE_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI Out/Thru, 5-polig",
+            "en": "MIDI out/thru, 5-pin"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Micro-USB, class compliant",
+            "en": "Micro USB, class compliant"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 32,
+          "note": {
+            "de": "Patchfeld 3,5 mm: 16 Ein-, 16 Ausgänge",
+            "en": "3.5 mm patch bay: 16 in, 16 out"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Spice ist ein semi-modularer Analogsynthesizer für polyrhythmische Muster mit subharmonischen Klängen. Zwei VCOs erhalten je zwei Sub-Oszillatoren, deren Teilungsverhältnis die Sequenzer steuern können. Zwei 4-Schritt-Sequenzer mit Rhythmusgenerator und Quantisierer treiben das Gerät an. Ein resonantes 24-dB-Leiterfilter formt den Klang.",
+          "features": [
+            "2 VCOs und 4 Sub-Oszillatoren",
+            "24-dB-Leiterfilter",
+            "Zwei 4-Schritt-Sequenzer mit Rhythmusgenerator",
+            "Quantisierung in reiner und gleichstufiger Stimmung",
+            "16 Eingänge und 16 Ausgänge im Patchfeld",
+            "DIN- und USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "Spice is a semi-modular analog synthesizer for polyrhythmic patterns with subharmonic sounds. Two VCOs get two sub oscillators each, whose division ratios the sequencers can control. Two 4-step sequencers with rhythm generator and quantizer drive the unit. A resonant 24 dB ladder filter shapes the sound.",
+          "features": [
+            "2 VCOs and 4 sub oscillators",
+            "24 dB ladder filter",
+            "Two 4-step sequencers with rhythm generator",
+            "Quantizing in just and equal temperament",
+            "16 inputs and 16 outputs in the patch bay",
+            "DIN and USB MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Spice",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Spice, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "7c2a373f88d94126a33faa24d8ba4da8"
+  },
+  "id": "behringer/spice",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-ACD"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/108510958295485e8671ea86848f76f4/QSG_BE_0718-ACD_SPICE_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Frequency MSB",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Frequency MSB",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Attack MSB",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Decay MSB",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Attack MSB",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Decay MSB",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Frequency LSB",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Frequency LSB",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Attack LSB",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Decay LSB",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Attack LSB",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Decay LSB",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Sub Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Sub 1 Frequency",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Sub Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Sub 2 Frequency",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Sub Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Sub 1 Frequency",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Sub Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Sub 2 Frequency",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rhythm Generator Logic Switch",
+      "number": 113
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,134 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-ACI und offizielle Anleitung https://cdn-media.empowertribe.com/35d4371777e541d4947a481dfb0941fa/QSG_BE_0718-ACI_GRIND_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI Out/Thru, 5-polig",
+            "en": "MIDI out/thru, 5-pin"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, class compliant",
+            "en": "USB 2.0 type B, class compliant"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Patchfeld 3,5 mm (CV/Gate/Audio)",
+            "en": "3.5 mm patch bay (CV/gate/audio)"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Grind ist ein semi-modularer Hybridsynthesizer mit digitalem Multi-Engine-Oszillator und analogem Leiterfilter. 24 Klangmodelle reichen von Akkorden und Sprache über Saiten bis zu Drum-Klängen. Das Filter schaltet zwischen Tiefpass und Hochpass, dazu kommt ein Low Pass Gate. Ein 32-Schritt-Sequenzer speichert Muster, keine Klänge.",
+          "features": [
+            "Digitaler Oszillator mit 24 Modellen",
+            "Analoges 24-dB-Filter, Low Pass Gate",
+            "ADS-Hüllkurve, LFO bis in den Audiobereich",
+            "32-Schritt-Sequenzer, 8 Bänke mit je 8 Mustern",
+            "Patchfeld",
+            "DIN- und USB-MIDI, Poly Chain bis 16 Stimmen"
+          ]
+        },
+        "en": {
+          "description": "Grind is a semi-modular hybrid synthesizer with a digital multi-engine oscillator and an analog ladder filter. 24 models range from chords and speech through strings to drum sounds. The filter switches between low-pass and high-pass, and there is a low pass gate. A 32-step sequencer stores patterns, not sounds.",
+          "features": [
+            "Digital oscillator with 24 models",
+            "Analog 24 dB filter, low pass gate",
+            "ADS envelope, LFO up to audio range",
+            "32-step sequencer, 8 banks of 8 patterns",
+            "Patch bay",
+            "DIN and USB MIDI, Poly Chain up to 16 voices"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Grind",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Grind, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "e66afaf3fc5c4dd984fbe40ba3ead8e8"
+  },
+  "id": "behringer/grind",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-ACI"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/35d4371777e541d4947a481dfb0941fa/QSG_BE_0718-ACI_GRIND_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

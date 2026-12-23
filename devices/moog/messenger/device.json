@@ -1,0 +1,688 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog Messenger User's Manual (https://cdn.inmusicbrands.com/Moog/Messenger/Messenger_Manual_20250618.pdf) und Produktseite https://www.moogmusic.com/synthesizers/messenger.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, MIDI",
+            "en": "USB-C, MIDI"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke (TS)",
+            "en": "1/4-inch jack (TS)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke (TRS)",
+            "en": "1/4-inch jack (TRS)"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Externer Eingang in den Mixer",
+            "en": "External input into the mixer"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "gate-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "cv-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "gate-out"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Analog-Clock Ein- und Ausgang (3,5 mm)",
+            "en": "Analog clock in and out (3.5 mm)"
+          },
+          "type": "other"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Sustain- und Expression-Pedal (6,3 mm)",
+            "en": "Sustain and expression pedal (1/4 inch)"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der Messenger ist ein monophoner Analogsynthesizer von Moog mit 32 anschlagdynamischen Tasten und Aftertouch. Zwei Oszillatoren mit stufenlos wählbarer Wellenform und Wavefolding, ein Suboszillator und Rauschen speisen ein Moog-Kaskadenfilter mit mehreren Betriebsarten. Zwei loopbare ADSR-Hüllkurven, zwei LFOs sowie ein Arpeggiator und Sequenzer mit 64 Schritten liefern die Bewegung. Klänge werden in 16 Bänken zu je 16 Plätzen gespeichert.",
+          "features": [
+            "2 Oszillatoren mit Wavefolding, Suboszillator, Rauschen",
+            "Multimode-Kaskadenfilter mit Resonanz-Bassausgleich",
+            "2 loopbare ADSR-Hüllkurven, 2 LFOs",
+            "64-Schritt-Sequenzer und Arpeggiator",
+            "256 Speicherplätze (16 × 16)",
+            "DIN-MIDI, USB-C, CV/Gate und Analog-Clock"
+          ]
+        },
+        "en": {
+          "description": "The Messenger is a monophonic analog synthesizer from Moog with 32 velocity-sensitive keys and aftertouch. Two oscillators with continuously variable waveshape and wavefolding, a sub oscillator and noise feed a multimode Moog ladder filter. Two loopable ADSR envelopes, two LFOs and a 64-step arpeggiator/sequencer provide movement. Sounds are stored in 16 banks of 16 locations.",
+          "features": [
+            "2 oscillators with wavefolding, sub oscillator, noise",
+            "Multimode ladder filter with resonance bass compensation",
+            "2 loopable ADSR envelopes, 2 LFOs",
+            "64-step sequencer and arpeggiator",
+            "256 preset locations (16 × 16)",
+            "DIN MIDI, USB-C, CV/gate and analog clock"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Messenger",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Messenger, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "63ec5a8d12e047b292f2fd07d54274de"
+  },
+  "id": "moog/messenger",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/messenger"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Messenger/Messenger_Manual_20250618.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel (LSB CC 33)",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Master Volume (LSB CC 39)",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression Pedal (LSB CC 43)",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain Pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Hold",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "KB Octave",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 24,
+      "min": 0,
+      "name": "Pitch Bend Up Amount",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 24,
+      "min": 0,
+      "name": "Pitch Bend Down Amount",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Tempo (LSB CC 34)",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Rate (LSB CC 37)",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "MPE 3rd Dimension",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Rate (LSB CC 35)",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Depth (LSB CC 36)",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 Rate (LSB CC 59)",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Waveshape",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Destination",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO KB Reset",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Sync",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 to Pitch",
+      "number": 116
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 to Cutoff",
+      "number": 117
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 to Amp",
+      "number": 118
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 1 Waveshape (LSB CC 41)",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC Tune (LSB CC 42)",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 2 Freq (LSB CC 44)",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC Mod Amount (LSB CC 45)",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 2 Waveshape (LSB CC 46)",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 2 Cutoff Amount (LSB CC 52)",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sub OSC Waveshape",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC Mod Destination",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 1 Octave",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 2 Octave",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sync 2-1",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Noise Level (LSB CC 40)",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 1 Level (LSB CC 47)",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC 2 Level (LSB CC 48)",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sub OSC Level (LSB CC 49)",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback/Ext In Level (LSB CC 50)",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Cutoff (LSB CC 51)",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Resonance (LSB CC 53)",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter KB Tracking",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Res Bass",
+      "number": 79
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Mode",
+      "number": 109
+    },
+    {
+      "channel": -1,
+      "group": "Filter EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter EG Amount (LSB CC 54)",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "Filter EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter EG Attack (LSB CC 55)",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Filter EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter EG Decay (LSB CC 56)",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Filter EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter EG Sustain (LSB CC 57)",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Filter EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter EG Release (LSB CC 58)",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Filter EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter EG Velocity",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "Filter EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter EG Loop",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Amp EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Amp EG Attack (LSB CC 60)",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Amp EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Amp EG Decay (LSB CC 61)",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Amp EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Amp EG Sustain (LSB CC 62)",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Amp EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Amp EG Release (LSB CC 63)",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "Amp EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Amp EG Velocity",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "Amp EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Amp EG Loop",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Amp EG",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Multitrig",
+      "number": 114
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

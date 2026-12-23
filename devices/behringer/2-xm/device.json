@@ -1,0 +1,126 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-ABA und offizielle Anleitung https://cdn-media.empowertribe.com/64608a8482a740978a1fdefa280044c9/QSG_BE_0718-ABA_2-XM_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, class compliant",
+            "en": "USB 2.0 type B, class compliant"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 3,
+          "note": {
+            "de": "3,5 mm Stereo oben, 2 x 6,35 mm hinten",
+            "en": "3.5 mm stereo top, 2 x 6.35 mm rear"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 32,
+          "note": {
+            "de": "Patchbuchsen 3,5 mm (CV/Gate/Audio)",
+            "en": "3.5 mm patch jacks (CV/gate/audio)"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der 2-XM ist ein zweistimmiger Analogsynthesizer im Eurorack-Format nach dem Prinzip der Oberheim-SEM-Doppelmodule. Jede der beiden Stimmen hat zwei VCOs, ein Multimode-Filter, zwei Hüllkurven und einen LFO. Die Stimmen lassen sich unisono, geteilt oder als Duo spielen, mit eigenem Pegel und Panorama. Mehrere Geräte können per Poly Chain verbunden werden.",
+          "features": [
+            "2 Stimmen mit je 2 VCOs",
+            "Filter von Tiefpass über Kerbfilter bis Hochpass, plus Bandpass",
+            "4 ADS-Hüllkurven, 2 LFOs",
+            "Unison, Split und Duo",
+            "32 Patchbuchsen",
+            "DIN- und USB-MIDI, Poly Chain"
+          ]
+        },
+        "en": {
+          "description": "The 2-XM is a two-voice analog synthesizer in Eurorack format based on the Oberheim SEM dual-module concept. Each voice has two VCOs, a multimode filter, two envelopes and an LFO. The voices can be played in unison, split or duo mode with their own level and pan. Several units can be linked via Poly Chain.",
+          "features": [
+            "2 voices with 2 VCOs each",
+            "Filter from low-pass through notch to high-pass, plus band-pass",
+            "4 ADS envelopes, 2 LFOs",
+            "Unison, split and duo",
+            "32 patch jacks",
+            "DIN and USB MIDI, Poly Chain"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "2-XM",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer 2-XM, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "43e2e808b34c421f858a74637b37644b"
+  },
+  "id": "behringer/2-xm",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-ABA"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/64608a8482a740978a1fdefa280044c9/QSG_BE_0718-ABA_2-XM_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,142 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-AAW und offizielle Anleitung https://cdn-media.empowertribe.com/09ff0f270dab4f33acf8a4caa20cc2d1/QSG_BE_0718-AAW_MODEL%2015_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI Out/Thru, 5-polig",
+            "en": "MIDI out/thru, 5-pin"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, class compliant",
+            "en": "USB 2.0 type B, class compliant"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,35 mm",
+            "en": "6.35 mm"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,35 mm, eigener Regler",
+            "en": "6.35 mm with own volume"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Patchbuchsen 3,5 mm (CV/Gate/Audio)",
+            "en": "3.5 mm patch jacks (CV/gate/audio)"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Das Model 15 ist ein monophoner, semi-modularer Analogsynthesizer im Eurorack-Format. Zwei Oszillatoren mit Sub-Oszillator und Rauschen laufen durch ein Filter mit Resonanz und Key Tracking. Ein Sequenzer mit drei Sequenzen, ein Arpeggiator und ein Hall sind eingebaut. Die Buchsen erlauben eigene Verschaltungen, ohne dass zum Spielen gepatcht werden muss.",
+          "features": [
+            "2 Oszillatoren plus Sub, Rauschen weiß/rosa",
+            "Filter 20 Hz bis 20 kHz, 6-dB-Hochpass patchbar",
+            "1 ADSR, 1 LFO",
+            "3 Sequenzen mit bis zu 256 Noten, Arpeggiator",
+            "Eingebauter Hall",
+            "DIN-MIDI In/Out/Thru und USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The Model 15 is a monophonic semi-modular analog synthesizer in Eurorack format. Two oscillators with sub oscillator and noise run through a resonant filter with key tracking. A sequencer with three sequences, an arpeggiator and a reverb are built in. The jacks allow custom patching, but none is needed to play.",
+          "features": [
+            "2 oscillators plus sub, white/pink noise",
+            "20 Hz to 20 kHz filter, patchable 6 dB high-pass",
+            "1 ADSR, 1 LFO",
+            "3 sequences of up to 256 notes, arpeggiator",
+            "Built-in reverb",
+            "DIN MIDI in/out/thru and USB MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Model 15",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Model 15, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "1ec1800586de483281dadd0ff28089b2"
+  },
+  "id": "behringer/model-15",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-AAW"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/09ff0f270dab4f33acf8a4caa20cc2d1/QSG_BE_0718-AAW_MODEL%2015_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

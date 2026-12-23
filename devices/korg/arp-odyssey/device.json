@@ -1,0 +1,96 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "ARP ODYSSEY",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg ARP ODYSSEY, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "55707966922f64d7bbb7d47a65d4bbbc",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "ARP ODYSSEY: Nachbau des duophonen Analogsynthesizers ARP ODYSSEY von Korg (FS, FSQ, Module). Das Gerät hat keine per MIDI abrufbaren Klangspeicher; der Eintrag enthält daher keine Bänke. Quelle: Korg ARP ODYSSEY Owner's Manual.",
+     "features": []
+    },
+    "en": {
+     "description": "ARP ODYSSEY: recreation of the duophonic ARP ODYSSEY analog synthesizer by Korg (FS, FSQ, module). The unit has no sound memory that can be recalled over MIDI, so this entry has no banks. Source: Korg ARP ODYSSEY Owner's Manual.",
+     "features": []
+    }
+   },
+   "ports": [
+    {
+     "type": "midi-in",
+     "count": 1,
+     "note": {
+      "de": "MIDI IN",
+      "en": "MIDI IN"
+     }
+    },
+    {
+     "type": "usb",
+     "count": 1,
+     "note": {
+      "de": "USB (MIDI)",
+      "en": "USB (MIDI)"
+     }
+    },
+    {
+     "type": "headphones",
+     "count": 1,
+     "note": {
+      "de": "Kopfhörerausgang",
+      "en": "Headphone output"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/arp-odyssey",
+ "images": {},
+ "links": [
+  {
+   "kind": "product",
+   "title": {
+    "de": "Produktseite",
+    "en": "Product page"
+   },
+   "url": "https://www.korg.com/us/products/synthesizers/arpodyssey/"
+  },
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Handbücher und MIDI-Unterlagen",
+    "en": "Manuals and MIDI documents"
+   },
+   "url": "https://www.korg.com/us/support/download/product/0/435/"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

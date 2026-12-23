@@ -1,0 +1,88 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "reface CS",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Yamaha reface CS, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "8add719136dbe3f2610541d9ffcbb720",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "Der reface CS ist ein kompakter Analog-Modeling-Synthesizer von Yamaha mit 37 Minitasten. Er hat keine Klangspeicher; der Eintrag enthält daher keine Bänke. Quelle: Yamaha reface Data List.",
+     "features": []
+    },
+    "en": {
+     "description": "The reface CS is a compact analog modeling synthesizer from Yamaha with 37 mini keys. It has no sound memory, so this entry has no banks. Source: Yamaha reface Data List.",
+     "features": []
+    }
+   },
+   "ports": [
+    {
+     "type": "midi-in",
+     "count": 1,
+     "note": {
+      "de": "MIDI IN",
+      "en": "MIDI IN"
+     }
+    },
+    {
+     "type": "midi-out",
+     "count": 1,
+     "note": {
+      "de": "MIDI OUT",
+      "en": "MIDI OUT"
+     }
+    },
+    {
+     "type": "usb",
+     "count": 1,
+     "note": {
+      "de": "USB (MIDI)",
+      "en": "USB (MIDI)"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "yamaha/reface-cs",
+ "images": {},
+ "links": [
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Data List (PDF)",
+    "en": "Data List (PDF)"
+   },
+   "url": "https://data.yamaha.com/files/download/other_assets/7/794817/reface_en_dl_b0.pdf"
+  }
+ ],
+ "manufacturer": {
+  "name": "Yamaha",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

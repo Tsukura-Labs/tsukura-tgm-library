@@ -1,0 +1,96 @@
+{
+ "authors": [],
+ "banks": [],
+ "description": "",
+ "device": {
+  "alias": "",
+  "audioMono": 0,
+  "bankOptions": 0,
+  "channelModesJson": "",
+  "color": "",
+  "deviceType": "Synthesizer",
+  "kind": 0,
+  "name": "volca modular",
+  "nameRuleJson": "",
+  "networkOptionsJson": "",
+  "networkProtocol": "",
+  "note": "",
+  "pluginId": "",
+  "sourceInfo": "Korg volca modular, Tsukura Labs",
+  "sysexDeviceId": 16,
+  "sysexExpected": 0,
+  "sysexHeader": "",
+  "sysexQuietMs": 300,
+  "sysexRequest": "",
+  "sysexTimeoutMs": 3000,
+  "uuid": "a0d7ade991eb1bf5cd6255671c119f4a",
+  "info": {
+   "schema": "tgm.deviceinfo/1",
+   "text": {
+    "de": {
+     "description": "volca modular: kompakter halbmodularer Synthesizer mit Sequenzer von Korg. Das Gerät hat keine per MIDI abrufbaren Klangspeicher; der Eintrag enthält daher keine Bänke. Quelle: Korg volca modular Owner's Manual.",
+     "features": []
+    },
+    "en": {
+     "description": "volca modular: compact semi-modular synthesizer with sequencer from Korg. The unit has no sound memory that can be recalled over MIDI, so this entry has no banks. Source: Korg volca modular Owner's Manual.",
+     "features": []
+    }
+   },
+   "ports": [
+    {
+     "type": "headphones",
+     "count": 1,
+     "note": {
+      "de": "Kopfhörerausgang",
+      "en": "Headphone output"
+     }
+    },
+    {
+     "type": "sync-in",
+     "count": 1,
+     "note": {
+      "de": "SYNC IN",
+      "en": "SYNC IN"
+     }
+    },
+    {
+     "type": "sync-out",
+     "count": 1,
+     "note": {
+      "de": "SYNC OUT",
+      "en": "SYNC OUT"
+     }
+    }
+   ],
+   "source": "tgm-prefill"
+  }
+ },
+ "id": "korg/volca-modular",
+ "images": {},
+ "links": [
+  {
+   "kind": "product",
+   "title": {
+    "de": "Produktseite",
+    "en": "Product page"
+   },
+   "url": "https://www.korg.com/us/products/dj/volca_modular/"
+  },
+  {
+   "kind": "manual",
+   "title": {
+    "de": "Handbücher und MIDI-Unterlagen",
+    "en": "Manuals and MIDI documents"
+   },
+   "url": "https://www.korg.com/us/support/download/product/0/808/"
+  }
+ ],
+ "manufacturer": {
+  "name": "Korg",
+  "website": ""
+ },
+ "presets": [],
+ "schema": "tgm.device/1",
+ "soundpacks": [],
+ "version": 1
+}

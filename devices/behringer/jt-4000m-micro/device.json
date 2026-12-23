@@ -1,0 +1,391 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-ACI und offizielle Anleitung https://cdn-media.empowertribe.com/5a687491c4e64f22aa20673e842e5829/QSG_BE_0722-ACI_JT-4000M%20MICRO_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5-mm-Buchse, DIN-Adapter liegt bei",
+            "en": "3.5 mm jack, DIN adapter included"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, class compliant (MIDI und Strom)",
+            "en": "USB-C, class compliant (MIDI and power)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der JT-4000M Micro ist ein Hybridsynthesizer im Taschenformat, dessen digitale Oszillatoren an die virtuell-analogen Synthesizer der 1990er-Jahre angelehnt sind, inklusive Supersaw. Er spielt vierstimmig paraphonisch durch ein analoges 12-dB-Filter. Zwei ADSR-Hüllkurven, zwei LFOs, FM und Ringmodulation erweitern den Klang. Gegenüber dem älteren JT-4000 Micro hat er einen MIDI-Eingang.",
+          "features": [
+            "4 Stimmen paraphonisch, 2 Oszillatoren mit Supersaw und FM",
+            "Analoges Filter 12 dB",
+            "2 ADSR, 2 LFOs, Ringmodulation",
+            "32 überschreibbare Presets, SysEx-Sicherung",
+            "16 Touch-Tasten, Display mit Oszilloskop",
+            "MIDI-Eingang (3,5 mm) und USB-MIDI"
+          ]
+        },
+        "en": {
+          "description": "The JT-4000M Micro is a pocket-sized hybrid synthesizer whose digital oscillators are modelled on the virtual analog synths of the 1990s, including supersaw. It plays four paraphonic voices through an analog 12 dB filter. Two ADSR envelopes, two LFOs, FM and ring modulation extend the sound. Unlike the older JT-4000 Micro it has a MIDI input.",
+          "features": [
+            "4 paraphonic voices, 2 oscillators with supersaw and FM",
+            "12 dB analog filter",
+            "2 ADSR, 2 LFOs, ring modulation",
+            "32 editable presets, SysEx backup",
+            "16 touch keys, display with oscilloscope",
+            "MIDI input (3.5 mm) and USB MIDI"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "JT-4000M Micro",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer JT-4000M Micro, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "33d3cbfcc8bf48b1a8db1b8f1843d964"
+  },
+  "id": "behringer/jt-4000m-micro",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-ACI"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/5a687491c4e64f22aa20673e842e5829/QSG_BE_0722-ACI_JT-4000M%20MICRO_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Time",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC1 Wave",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC2 Wave",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO2 Amount",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Oscillator Balance",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Envelope Amount",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Waveform",
+      "number": 54
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 Waveform",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Destination",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO1 Amount",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Resonance",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO1 Rate",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO2 Rate",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Cutoff",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Attack",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Decay",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Sustain",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA EG Release",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Attack",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Decay",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Sustain",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF EG Release",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Ring Modulation Amount",
+      "number": 95
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Ring Modulation On/Off",
+      "number": 96
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC1 Fine Tune",
+      "number": 111
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC2 Fine Tune",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC1 PWM / Supersaw Detune / FM Feedback",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC2 PWM",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC1 Coarse Tune",
+      "number": 115
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC2 Coarse Tune",
+      "number": 116
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

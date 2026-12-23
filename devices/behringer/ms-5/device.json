@@ -1,0 +1,184 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Behringer-Produktseite (https://www.behringer.com/en/products/0722-AAR) und offizielle Anleitung (https://cdn-media.empowertribe.com/23c182e6f3be4eaf91478d5d7a11c414/QSG_BE_0722-AAR_MS-5_WW.pdf).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI über USB (class compliant)",
+            "en": "MIDI over USB (class compliant)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Symmetrische 6,3-mm-Ausgänge",
+            "en": "Balanced 1/4\" outputs"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Ext In",
+            "en": "Ext In"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "cv-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "gate-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "gate-out"
+        },
+        {
+          "count": 4,
+          "note": {
+            "de": "Ext Trigger und Pedaleingänge (VCF, VCO, Lautstärke)",
+            "en": "Ext trigger and pedal inputs (VCF, VCO, level)"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der MS-5 ist ein analoger Keyboard-Synthesizer mit 37 halbgewichteten Tasten und zwei VCOs, der in der Tradition großer Performance-Monosynths der 1970er steht. Ein Multimode-Filter, ein zusätzliches Bandpassfilter, Ringmodulator, zwei LFOs und Sample & Hold ermöglichen vielseitige Klangformung. Externe Signale können durch die Klangerzeugung geschickt werden, und CV/Gate verbindet ihn mit anderen Geräten.",
+          "features": [
+            "37 halbgewichtete Tasten",
+            "2 VCOs mit Sync",
+            "Multimode-VCF (LP/BP/HP) und separates Bandpassfilter",
+            "Ringmodulator",
+            "2 LFOs, AR- und ADSR-Hüllkurve, Sample & Hold",
+            "Eingang für externe Signale",
+            "Auto-Tune"
+          ]
+        },
+        "en": {
+          "description": "The MS-5 is an analog keyboard synthesizer with 37 semi-weighted keys and two VCOs, in the tradition of the large 1970s performance monosynths. A multi-mode filter, an extra band-pass filter, ring modulator, two LFOs and sample & hold give wide sound-shaping options. External signals can be processed through the synth, and CV/gate links it to other gear.",
+          "features": [
+            "37 semi-weighted keys",
+            "2 VCOs with sync",
+            "Multi-mode VCF (LP/BP/HP) plus separate band-pass filter",
+            "Ring modulator",
+            "2 LFOs, AR and ADSR envelopes, sample & hold",
+            "External signal input",
+            "Auto tune"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "MS-5",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer MS-5, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "27a1e80174dc44378703bf11c0790866"
+  },
+  "id": "behringer/ms-5",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-AAR"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Kurzanleitung",
+        "en": "Quick start guide"
+      },
+      "url": "https://cdn-media.empowertribe.com/23c182e6f3be4eaf91478d5d7a11c414/QSG_BE_0722-AAR_MS-5_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,176 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Behringer-Produktseite (https://www.behringer.com/en/products/0722-ABK) und offizielle Anleitung (https://cdn-media.empowertribe.com/70d517fc81b84245b0c3fda567f41385/QSG_0722-ABK_MS-1%20MK%20II_WW.pdf).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Out/Thru",
+            "en": "Out/Thru"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI über USB (class compliant)",
+            "en": "MIDI over USB (class compliant)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Externer Eingang",
+            "en": "External input"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "CV und VCF-CV",
+            "en": "CV and VCF CV"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "gate-in"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "CV und Velocity",
+            "en": "CV and velocity"
+          },
+          "type": "cv-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "gate-out"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "External Clock und Fußschalter (Sequencer Hold)",
+            "en": "External clock and footswitch (sequencer hold)"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der MS-1 MK II ist die überarbeitete Fassung des monophonen Analogsynthesizers MS-1 mit 32 Tasten. Gegenüber dem Vorgänger wurden unter anderem VCF und VCA überarbeitet sowie ein zweiter Portamento-Modus und Sync In ergänzt. Ein abnehmbarer Handgriff mit Bender erlaubt das Spielen mit umgehängtem Gerät. Erhältlich in mehreren Farben.",
+          "features": [
+            "32 Tasten",
+            "VCO im 3340-Stil mit Sägezahn, Dreieck, Puls und Sub-Oszillator",
+            "Resonantes VCF mit mehreren FM-Quellen",
+            "32-Schritt-Sequenzer mit 64 Speicherplätzen (8 Bänke zu 8)",
+            "Arpeggiator",
+            "Abnehmbarer Handgriff",
+            "Externer Audioeingang"
+          ]
+        },
+        "en": {
+          "description": "The MS-1 MK II is the revised version of the MS-1 monophonic analog synthesizer with 32 keys. Compared with its predecessor it has, among other things, a reworked VCF and VCA, a second portamento mode and Sync In. A detachable handgrip with bender allows playing it slung on a strap. It comes in several colours.",
+          "features": [
+            "32 keys",
+            "3340-style VCO with saw, triangle, pulse and sub oscillator",
+            "Resonant VCF with several FM sources",
+            "32-step sequencer with 64 locations (8 banks of 8)",
+            "Arpeggiator",
+            "Detachable handgrip",
+            "External audio input"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "MS-1 MK II",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer MS-1 MK II, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "736f545efb97487a8758513b042ef7d4"
+  },
+  "id": "behringer/ms-1-mk-ii",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-ABK"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Kurzanleitung",
+        "en": "Quick start guide"
+      },
+      "url": "https://cdn-media.empowertribe.com/70d517fc81b84245b0c3fda567f41385/QSG_0722-ABK_MS-1%20MK%20II_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

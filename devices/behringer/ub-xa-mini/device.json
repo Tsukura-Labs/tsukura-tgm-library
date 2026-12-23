@@ -1,0 +1,263 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-AAZ und offizielle Anleitung https://cdn-media.empowertribe.com/1d29c467a9154520a41420b9b5fe52dd/QSG_BE_0722-AAZ_UB-Xa%20MINI_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, class compliant (MIDI und Strom)",
+            "en": "USB-C, class compliant (MIDI and power)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          },
+          "type": "other"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Ausgang",
+            "en": "Sync output"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der UB-Xa Mini ist ein tragbarer Analogsynthesizer mit drei VCOs im Stil der Oberheim-Klassiker. Die Oszillatoren lassen sich in Modi wie Poly, Unison, Oktave, Quinte oder Ringmodulation spielen. Das Tiefpassfilter arbeitet wahlweise mit 12 oder 24 dB je Oktave. Ein 16-Schritt-Sequenzer und eine Touch-Tastatur sind eingebaut.",
+          "features": [
+            "3 analoge VCOs",
+            "Tiefpassfilter 12/24 dB",
+            "Sägezahn, Rechteck oder beides",
+            "1 ADSR, 1 LFO",
+            "16-Schritt-Sequenzer mit 10 Mustern",
+            "DIN-MIDI, USB-MIDI, Sync"
+          ]
+        },
+        "en": {
+          "description": "The UB-Xa Mini is a portable analog synthesizer with three VCOs in the style of the Oberheim classics. The oscillators can be played in modes such as poly, unison, octave, fifth or ring modulation. The low-pass filter works at 12 or 24 dB per octave. A 16-step sequencer and a touch keyboard are built in.",
+          "features": [
+            "3 analog VCOs",
+            "12/24 dB low-pass filter",
+            "Saw, square or both",
+            "1 ADSR, 1 LFO",
+            "16-step sequencer with 10 patterns",
+            "DIN MIDI, USB MIDI, sync"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "UB-Xa Mini",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer UB-Xa Mini, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "70ef4c759b80472281f0ef5ba11cb5ef"
+  },
+  "id": "behringer/ub-xa-mini",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-AAZ"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/1d29c467a9154520a41420b9b5fe52dd/QSG_BE_0722-AAZ_UB-Xa%20MINI_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pulse Width Modulation",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Resonance",
+      "number": 38
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Release",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice Mode (Poly / Unison / Octave / Fifth / Unison Ring / Poly Ring)",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Octave / Scale (32' bis 1')",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Frequency",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Envelope",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Speed",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Frequency Modulation",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Modulation",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Attack",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Decay",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Sustain",
+      "number": 51
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,434 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-ABF und offizielle Anleitung https://cdn-media.empowertribe.com/07c681beb5724cb797eff24a67095bc7/QSG_BE_0722-ABF_PRO-VS-MINI_WW.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB-C, class compliant (MIDI und Strom)",
+            "en": "USB-C, class compliant (MIDI and power)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm TRS",
+            "en": "3.5 mm TRS"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          },
+          "type": "other"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Ausgang",
+            "en": "Sync output"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der Pro VS Mini ist ein tragbarer Hybridsynthesizer nach dem Prinzip der Vektorsynthese. Vier digitale Wellenformen werden gemischt und durchlaufen ein analoges Tiefpassfilter. Drei Hüllkurven, zwei LFOs und Effekte wie Chorus, Ensemble und Hall stehen bereit. Ein Sequenzer mit 16 Mustern und ein Arpeggiator sind eingebaut.",
+          "features": [
+            "Vektorsynthese mit 4 Wellenformen",
+            "5 Stimmen, analoges Tiefpassfilter",
+            "3 Hüllkurven, 2 LFOs",
+            "Chorus, Ensemble, Hall",
+            "16-Schritt-Sequenzer mit 16 Mustern, Arpeggiator, Akkordmodus",
+            "Programmspeicher, SysEx-Sicherung"
+          ]
+        },
+        "en": {
+          "description": "The Pro VS Mini is a portable hybrid synthesizer based on vector synthesis. Four digital waveforms are blended and pass through an analog low-pass filter. Three envelopes, two LFOs and effects such as chorus, ensemble and reverb are available. A sequencer with 16 patterns and an arpeggiator are built in.",
+          "features": [
+            "Vector synthesis with 4 waveforms",
+            "5 voices, analog low-pass filter",
+            "3 envelopes, 2 LFOs",
+            "Chorus, ensemble, reverb",
+            "16-step sequencer with 16 patterns, arpeggiator, chord mode",
+            "Program memory, SysEx backup"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Pro VS Mini",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Pro VS Mini, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "160b5da7499f4ddd962aafe18b5cfda3"
+  },
+  "id": "behringer/pro-vs-mini",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-ABF"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/07c681beb5724cb797eff24a67095bc7/QSG_BE_0722-ABF_PRO-VS-MINI_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 31,
+      "min": 0,
+      "name": "Portamento Time",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FX Engine (Chorus 0-42, Ensemble 43-84, Reverb 85-127)",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice A Wave",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice B Wave",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice C Wave",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Oscillator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice D Wave",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "LFO 2 Amount",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Env Amount",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Waveform",
+      "number": 54
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 Waveform",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "LFO 1 Amount",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Filter Resonance",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "LFO 1 Rate",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "LFO 2 Rate",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Filter Cutoff",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Amp Envelope Attack",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Amp Envelope Decay",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Amp Envelope Sustain",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Amp",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Amp Envelope Release",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Filter Envelope Attack",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Filter Envelope Decay",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Filter Envelope Sustain",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Filter Envelope Release",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Chorus Depth",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Chorus Rate",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice A Fine Tuning",
+      "number": 111
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice B Fine Tuning",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice C Fine Tuning",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice D Fine Tuning",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice A Coarse Tuning",
+      "number": 115
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice B Coarse Tuning",
+      "number": 116
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice C Coarse Tuning",
+      "number": 117
+    },
+    {
+      "channel": -1,
+      "group": "Tuning",
+      "kind": 1,
+      "max": 99,
+      "min": 0,
+      "name": "Voice D Coarse Tuning",
+      "number": 118
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

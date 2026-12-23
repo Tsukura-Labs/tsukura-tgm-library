@@ -1,0 +1,887 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-ABD und das offizielle Handbuch mit Firmware-1.5-Nachtrag (https://cdn-media.empowertribe.com/15a59c9269d5a651114700b42929978f/Manual_BE_0722-ABD_WAVE_with_Addendum.pdf).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Hauptausgänge",
+            "en": "Main outputs"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 8,
+          "note": {
+            "de": "Einzelausgänge je Stimme",
+            "en": "Individual voice outputs"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "gate-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync In/Out",
+            "en": "Sync in/out"
+          },
+          "type": "other"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Expression- und Sustain-Pedal",
+            "en": "Expression and sustain pedal"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Die Wave ist ein achtstimmiger Hybrid-Synthesizer mit digitalen Wavetable-Oszillatoren und analogem Filter und VCA, angelehnt an den PPG Wave. Jede Stimme hat einen Haupt- und einen Suboszillator, dazu kommen drei Hüllkurven und ein LFO. Zwei Klanggruppen lassen sich schichten oder splitten. 49 Tasten mit Anschlagdynamik und Aftertouch, Arpeggiator/Sequencer und Einzelausgänge je Stimme gehören dazu.",
+          "features": [
+            "8 Stimmen, Wavetable mit Suboszillator",
+            "Analoges 24-dB-Tiefpassfilter",
+            "2 Bänke mit je 100 Programmen",
+            "Arpeggiator und Sequencer",
+            "8 Einzelausgänge",
+            "49 halbgewichtete Tasten mit Aftertouch"
+          ]
+        },
+        "en": {
+          "description": "The Wave is an eight-voice hybrid synthesizer with digital wavetable oscillators and an analog filter and VCA, modelled on the PPG Wave. Each voice has a main and a sub oscillator, plus three envelopes and an LFO. Two sound groups can be layered or split. It adds 49 keys with velocity and aftertouch, an arpeggiator/sequencer and individual voice outputs.",
+          "features": [
+            "8 voices, wavetable with sub oscillator",
+            "Analog 24 dB low-pass filter",
+            "2 banks of 100 programs",
+            "Arpeggiator and sequencer",
+            "8 individual outputs",
+            "49 semi-weighted keys with aftertouch"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Wave",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Wave, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "75c971d3798a4c189bd823102e1e0dcd"
+  },
+  "id": "behringer/wave",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-ABD"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung",
+        "en": "Manual"
+      },
+      "url": "https://cdn-media.empowertribe.com/15a59c9269d5a651114700b42929978f/Manual_BE_0722-ABD_WAVE_with_Addendum.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation Wheel",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Master Volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Balance",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression Pedal",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain Pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Delay",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Shape",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 3 Attack",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 3 Decay",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 3 Amount",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 1 Attack",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 1 Decay",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 1 Sustain",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 1 Release",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 2 Attack",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 2 Decay",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 2 Sustain",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 2 Release",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Main Osc Wavetable Position",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sub Osc Wavetable Position",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 1 to Wave Position",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Filter / VCA",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 1 to VCF",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Filter / VCA",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Env 2 to Loudness (Preset Volume)",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Filter / VCA",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Emphasis",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Filter / VCA",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Cutoff",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 2,
+      "min": 0,
+      "name": "Group Select",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Wavetable",
+      "number": 0
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 99,
+      "min": 0,
+      "name": "Split Point",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Keyboard Mode",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 7,
+      "min": 0,
+      "name": "Preset Data Recall Mode",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 99,
+      "min": 0,
+      "name": "Tuning",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 5,
+      "min": 0,
+      "name": "Expression Pedal Function",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Channel Aftertouch",
+      "number": 6
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 99,
+      "min": 0,
+      "name": "LCD Brightness",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 99,
+      "min": 0,
+      "name": "LCD Contrast",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Firmware Mode",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Oscillator Mode",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "LFO Mode (Global)",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Upper WT Select",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 6,
+      "min": 0,
+      "name": "Sub Osc Mode",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 7,
+      "min": 0,
+      "name": "Key to Wave",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Key to Filter",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 7,
+      "min": 0,
+      "name": "Key to Loudness",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Mod Wheel to Wave",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Mod Wheel to Filter",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Mod Wheel to Loudness",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 7,
+      "min": 0,
+      "name": "Bender Destination",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Bender Interval",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Touch to Wave",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Touch to Filter",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Touch to Loudness",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Touch to Mod Wheel",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Velocity to Filter",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Velocity to Loudness",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Sub Osc Detune",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Mod to Main Osc Pitch",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Mod to Sub Osc Pitch",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Env 3 to Main Osc Pitch",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Env 3 to Sub Osc Pitch",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 1 Semi Offset",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 2 Semi Offset",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 3 Semi Offset",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 4 Semi Offset",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 5 Semi Offset",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 6 Semi Offset",
+      "number": 38
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 7 Semi Offset",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 63,
+      "min": 0,
+      "name": "Voice 8 Semi Offset",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Arp/Seq State",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 25,
+      "min": 0,
+      "name": "Arp/Seq Mode",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 34,
+      "min": 0,
+      "name": "Arp/Seq Clock",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 99,
+      "min": 0,
+      "name": "Arp/Seq Gate Time",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 6,
+      "min": 0,
+      "name": "Arp/Seq Sequencer Time",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 4,
+      "max": 240,
+      "min": 40,
+      "name": "Arp/Seq Speed (BPM)",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "LFO Mode per Preset",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Envelope Mode",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Velocity to WT Position",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Oscillator Mode per Preset",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "NRPN",
+      "kind": 3,
+      "max": 7,
+      "min": 0,
+      "name": "A/B Voice Detune",
+      "number": 51
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

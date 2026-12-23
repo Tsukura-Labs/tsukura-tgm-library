@@ -1,0 +1,189 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Behringer-Produktseite (https://www.behringer.com/en/products/0718-ABX) und offizielle Anleitung (https://cdn-media.empowertribe.com/0bb5115060fa46eabc939cefcac50001/QSG_BE_0718-ABX_TD-3-MO_WW.pdf).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Out/Thru",
+            "en": "Out/Thru"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "MIDI über USB (class compliant)",
+            "en": "MIDI over USB (class compliant)"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "6,3-mm-Line-Ausgang und Filter Out",
+            "en": "1/4\" line output and Filter Out"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Filter In",
+            "en": "Filter In"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 4,
+          "note": {
+            "de": "CV, Filter CV, Filter FM, Slide",
+            "en": "CV, filter CV, filter FM, slide"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Gate In, Accent In",
+            "en": "Gate In, Accent In"
+          },
+          "type": "gate-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "cv-out"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Gate Out, Accent Out",
+            "en": "Gate Out, Accent Out"
+          },
+          "type": "gate-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync In",
+            "en": "Sync In"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der TD-3-MO ist eine erweiterte Variante des TD-3 im Stil bekannter Modifikationen. Gegenüber dem Grundmodell bietet er unter anderem Sub-Oszillator, Filter-FM, Soft Attack, Accent Sweep und eine Muffler-Verzerrung. Die Filterfrequenz lässt sich zusätzlich per MIDI-Controller steuern, und ein erweitertes Patchfeld stellt zahlreiche CV-Anschlüsse bereit.",
+          "features": [
+            "VCO mit Sägezahn und Rechteck plus Sub-Oszillator",
+            "24-dB-Tiefpassfilter mit Filter-FM",
+            "Sweep-Speed- und Accent-Sweep-Schalter",
+            "Muffler-Verzerrung",
+            "16-Schritt-Sequenzer mit 7 Tracks",
+            "Arpeggiator",
+            "Erweitertes CV-Patchfeld",
+            "Poly Chain für bis zu 16 Stimmen"
+          ]
+        },
+        "en": {
+          "description": "The TD-3-MO is an extended version of the TD-3 in the style of well-known modifications. It adds, among other things, a sub oscillator, filter FM, soft attack, accent sweep and a muffler distortion stage. Filter cutoff can also be controlled by MIDI CC, and an enlarged patchbay offers many CV connections.",
+          "features": [
+            "VCO with saw and square plus sub oscillator",
+            "24 dB low-pass filter with filter FM",
+            "Sweep speed and accent sweep switches",
+            "Muffler distortion",
+            "16-step sequencer with 7 tracks",
+            "Arpeggiator",
+            "Extended CV patchbay",
+            "Poly Chain for up to 16 voices"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "TD-3-MO",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer TD-3-MO, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "7bd6ae301097448fa401a38c30d0a042"
+  },
+  "id": "behringer/td-3-mo",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-ABX"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Kurzanleitung",
+        "en": "Quick start guide"
+      },
+      "url": "https://cdn-media.empowertribe.com/0bb5115060fa46eabc939cefcac50001/QSG_BE_0718-ABX_TD-3-MO_WW.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Cutoff",
+      "number": 74
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

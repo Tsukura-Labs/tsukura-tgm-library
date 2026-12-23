@@ -89,8 +89,18 @@
       ]
     },
     {
+      "name": "Strymon",
+      "aliases": []
+    },
+    {
       "name": "Studio Electronics",
       "aliases": []
+    },
+    {
+      "name": "TC Electronic",
+      "aliases": [
+        "TC-Helicon"
+      ]
     },
     {
       "name": "Viscount",

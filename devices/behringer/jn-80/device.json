@@ -1,0 +1,737 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0722-AAP und das offizielle Handbuch (https://cdn-media.empowertribe.com/62429b907e491313443cdbe56fbae7f5/Manual_BE_0722-AAP_JN-80.pdf).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "",
+            "en": ""
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Pedal/CV",
+            "en": "Foot pedal/CV"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sustain-Pedal",
+            "en": "Sustain pedal"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der JN-80 ist ein analoger achtstimmiger Polysynth mit DCOs, angelehnt an die Juno-Klasse der frühen 1980er. Er hat 49 Tasten mit Anschlagdynamik und Aftertouch, ein 24-dB-Tiefpassfilter mit Hochpass, einen LFO, eine ADSR-Hüllkurve und einen BBD-Chorus. Arpeggiator, Unison- und weitere Stimmenmodi kommen dazu. 400 Speicherplätze sind in 20 Bänken (A bis T) geordnet.",
+          "features": [
+            "8 Stimmen mit DCO und Suboszillator",
+            "24-dB-Tiefpass plus Hochpass",
+            "BBD-Chorus",
+            "49 Tasten mit Aftertouch",
+            "Arpeggiator",
+            "400 Speicherplätze in 20 Bänken"
+          ]
+        },
+        "en": {
+          "description": "The JN-80 is an analog eight-voice DCO polysynth modelled on the Juno class of the early 1980s. It offers 49 keys with velocity and aftertouch, a 24 dB low-pass with high-pass filter, one LFO, one ADSR envelope and a BBD chorus. An arpeggiator, unison and further voice modes are included. 400 memories are arranged in 20 banks (A to T).",
+          "features": [
+            "8 voices with DCO and sub oscillator",
+            "24 dB low-pass plus high-pass",
+            "BBD chorus",
+            "49 keys with aftertouch",
+            "Arpeggiator",
+            "400 memories in 20 banks"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "JN-80",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer JN-80, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "137df95d0bfd492fa3ea8198bf2054a2"
+  },
+  "id": "behringer/jn-80",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0722-AAP"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung",
+        "en": "Manual"
+      },
+      "url": "https://cdn-media.empowertribe.com/62429b907e491313443cdbe56fbae7f5/Manual_BE_0722-AAP_JN-80.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Delay",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Delay Ramp Ratio",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Mode",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Sync",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Shape",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Re-Trigger",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO LFO Modulation",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO PWM Duty Cycle",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO Sub Amount",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO Noise",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO Pulse",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO Saw",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO Sub",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "DCO PWM Mod Source",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "DCO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "VCF",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Resonance",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "VCF",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF ENV Modulation",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "VCF",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF LFO Modulation",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "VCF",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Key Modulation",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "VCF",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Frequency",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "VCF",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "HPF",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "VCF",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF ENV Mod Invert",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Level",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Attack",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Decay",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Sustain",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Release",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA ENV Gate",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ENV Decay/Release Mode",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "VCA / Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Envelope Re-Trigger",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ARP Rate",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Note Length",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Swing",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp On",
+      "number": 51
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Mode",
+      "number": 52
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Range",
+      "number": 53
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Div",
+      "number": 54
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity ENV Modulation",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Aftertouch ENV Modulation",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Aftertouch LFO-DCO Mod Amount",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Aftertouch LFO Rate Mod",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Bender DCO Modulation",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Bender VCF Modulation",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Aftertouch VCF Mod Amount",
+      "number": 57
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity VCF Mod Amount",
+      "number": 58
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Aftertouch LFO-VCF Mod Amount",
+      "number": 59
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel to LFO-DCO Amount",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel to LFO-VCF Amount",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Aftertouch PWM Mod Amount",
+      "number": 63
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity to VCA Modulation",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression VCF Modulation",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression ENV Modulation",
+      "number": 95
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Time",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chorus",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice Allocation Mode",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Porta Mode",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Time Mode",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice Spread",
+      "number": 62
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Note Priority",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Same Note Assignment",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Octave Transpose",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Voice / Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Key Transpose",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Damper Pedal",
+      "number": 64
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

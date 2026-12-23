@@ -1,0 +1,171 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-AAO und offizielle Anleitung https://cdn-media.empowertribe.com/0c97d98d4d5f450bbb098fcc8a11283a/QSG_BE_0718-AAO_PROTON.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, class compliant",
+            "en": "USB 2.0 type B, class compliant"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,35 mm, externes Signal",
+            "en": "6.35 mm external input"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,35 mm",
+            "en": "6.35 mm"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,35 mm",
+            "en": "6.35 mm"
+          },
+          "type": "headphones"
+        },
+        {
+          "count": 64,
+          "note": {
+            "de": "Patchpunkte (CV/Gate/Audio), 3,5 mm",
+            "en": "Patch points (CV/gate/audio), 3.5 mm"
+          },
+          "type": "other"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der Proton ist ein semi-modularer Analogsynthesizer im Eurorack-Format mit zwei VCOs samt Sub-Oszillatoren. Er ist monophon oder paraphonisch spielbar und besitzt zwei umschaltbare Multimode-Filter sowie einen Wavefolder. Zwei ADSR- und zwei ASR-Hüllkurven und zwei LFOs stehen bereit. Über 64 Patchpunkte lässt sich der Signalweg umverkabeln.",
+          "features": [
+            "2 VCOs mit je 5 Wellenformen und Sub-Oszillator",
+            "2 Multimode-Filter 12 dB (TP/BP/HP)",
+            "Wavefolder",
+            "2 ADSR, 2 ASR, 2 LFOs",
+            "64 Patchpunkte",
+            "DIN- und USB-MIDI, Eurorack 80 TE"
+          ]
+        },
+        "en": {
+          "description": "The Proton is a semi-modular analog synthesizer in Eurorack format with two VCOs including sub oscillators. It can be played monophonically or paraphonically and has two switchable multimode filters and a wavefolder. Two ADSR and two ASR envelopes and two LFOs are available. 64 patch points let you reroute the signal path.",
+          "features": [
+            "2 VCOs with 5 waveshapes and sub oscillator each",
+            "2 multimode 12 dB filters (LP/BP/HP)",
+            "Wavefolder",
+            "2 ADSR, 2 ASR, 2 LFOs",
+            "64 patch points",
+            "DIN and USB MIDI, 80 HP Eurorack"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Proton",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer Proton, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "9a308233bfd24628ba2f62c9bbceab9b"
+  },
+  "id": "behringer/proton",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-AAO"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/0c97d98d4d5f450bbb098fcc8a11283a/QSG_BE_0718-AAO_PROTON.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation Wheel (MSB)",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation Wheel (LSB)",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain Pedal",
+      "number": 64
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,116 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog Labyrinth User's Manual (https://cdn.inmusicbrands.com/Moog/Labyrinth/LABYRINTH-MANUAL%201.pdf) und Produktseite https://www.moogmusic.com/synthesizers/labyrinth.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5-mm-MIDI-Eingang (Typ A) im Patchfeld",
+            "en": "3.5 mm MIDI input (Type A) in the patch bay"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke, wahlweise Kopfhörer (TRS) oder Instrumentenpegel (TS)",
+            "en": "1/4-inch jack, either headphones (TRS) or instrument level (TS)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 20,
+          "note": {
+            "de": "Eingänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Inputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 12,
+          "note": {
+            "de": "Ausgänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Outputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Labyrinth ist ein halbmodularer Analogsynthesizer mit zwei generativen Sequenzern zu je acht Schritten. Ein Oszillator, ein Modulationsoszillator, Ringmodulator und Rauschen werden mit Wavefolder und State-Variable-Filter geformt. Zwei Decay-Hüllkurven und 32 Patchbuchsen sorgen für experimentelle Klänge. Klänge werden nicht gespeichert.",
+          "features": [
+            "2 generative 8-Schritt-Sequenzer mit Skalen-Quantisierung",
+            "VCO, Modulations-VCO, Ringmodulator, Rauschen",
+            "Wavefolder und State-Variable-Filter",
+            "32 Patchbuchsen, 60 TE Eurorack",
+            "MIDI-Eingang (3,5 mm): Noten, Clock, Start/Stop"
+          ]
+        },
+        "en": {
+          "description": "Labyrinth is a semi-modular analog synthesizer with two generative eight-step sequencers. An oscillator, a modulation oscillator, ring modulator and noise are shaped by a wavefolder and a state-variable filter. Two decay envelopes and 32 patch jacks invite experimental sounds. Sounds are not stored.",
+          "features": [
+            "2 generative 8-step sequencers with scale quantizing",
+            "VCO, mod VCO, ring modulator, noise",
+            "Wavefolder and state-variable filter",
+            "32 patch jacks, 60 HP Eurorack",
+            "MIDI input (3.5 mm): notes, clock, start/stop"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Labyrinth",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Labyrinth, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "ffe8a53a28fb439298de341f5c860d24"
+  },
+  "id": "moog/labyrinth",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/labyrinth"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Labyrinth/LABYRINTH-MANUAL%201.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

@@ -1,0 +1,161 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Offizielle Produktseite https://www.behringer.com/en/products/0718-AAY und offizielle Anleitung https://cdn-media.empowertribe.com/1fefb565c06f4835a37f7fc8e64d4c26/QSG_BE_0718-AAY_JT-2.pdf.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-thru"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB 2.0 Typ B, class compliant",
+            "en": "USB 2.0 type B, class compliant"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "Tonhöhe und Filter-CV, 3,5 mm",
+            "en": "Pitch and filter CV, 3.5 mm"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "gate-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Sync-Eingang",
+            "en": "Sync input"
+          },
+          "type": "other"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "3,5 mm oben, 6,35 mm hinten",
+            "en": "3.5 mm top, 6.35 mm rear"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "3,5 mm",
+            "en": "3.5 mm"
+          },
+          "type": "headphones"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der JT-2 ist ein analoger Synthesizer im Eurorack-Format nach dem Vorbild einer Jupiter-8-Stimme. Zwei VCOs mit Sync und Cross-Modulation laufen durch ein Hochpass- und ein Tiefpassfilter mit 12 oder 24 dB. Er spielt monophon oder zweistimmig paraphonisch und lässt sich per Poly Chain verketten. Arpeggiator, zwei ADSR-Hüllkurven und ein LFO mit Verzögerung sind an Bord.",
+          "features": [
+            "2 VCOs, Sync und Cross-Modulation",
+            "Hochpass- und Tiefpassfilter (12/24 dB)",
+            "2 ADSR, LFO mit Delay",
+            "Arpeggiator über 1-4 Oktaven",
+            "Mono oder paraphonisch, Poly Chain",
+            "DIN- und USB-MIDI, CV/Gate/Sync-Eingänge"
+          ]
+        },
+        "en": {
+          "description": "The JT-2 is an analog synthesizer in Eurorack format modelled on a Jupiter-8 voice. Two VCOs with sync and cross modulation run through a high-pass and a 12 or 24 dB low-pass filter. It plays monophonically or with two paraphonic notes and can be linked via Poly Chain. An arpeggiator, two ADSR envelopes and a delayed LFO are included.",
+          "features": [
+            "2 VCOs, sync and cross modulation",
+            "High-pass and low-pass filter (12/24 dB)",
+            "2 ADSR, LFO with delay",
+            "Arpeggiator over 1-4 octaves",
+            "Mono or paraphonic, Poly Chain",
+            "DIN and USB MIDI, CV/gate/sync inputs"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "JT-2",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Behringer JT-2, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "240350bb334c4539aba91f9e20a778dd"
+  },
+  "id": "behringer/jt-2",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.behringer.com/en/products/0718-AAY"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Anleitung (PDF)",
+        "en": "Manual (PDF)"
+      },
+      "url": "https://cdn-media.empowertribe.com/1fefb565c06f4835a37f7fc8e64d4c26/QSG_BE_0718-AAY_JT-2.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Behringer",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel",
+      "number": 1
+    }
+  ],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

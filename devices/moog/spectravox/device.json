@@ -1,0 +1,116 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog Spectravox User's Manual (https://cdn.inmusicbrands.com/Moog/Spectravox/Spectravox_Manual_RevB.pdf) und Produktseite https://www.moogmusic.com/synthesizers/spectravox.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 2,
+          "note": {
+            "de": "Kombibuchse 6,3 mm/XLR oder 3,5 mm mit Vorverstärker",
+            "en": "1/4-inch/XLR combo jack or 3.5 mm with preamp"
+          },
+          "type": "audio-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke, wahlweise Kopfhörer (TRS) oder Instrumentenpegel (TS)",
+            "en": "1/4-inch jack, either headphones (TRS) or instrument level (TS)"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 19,
+          "note": {
+            "de": "Eingänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Inputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 17,
+          "note": {
+            "de": "Ausgänge im 3,5-mm-Patchfeld (CV, Gate, Audio)",
+            "en": "Outputs in the 3.5 mm patch bay (CV, gate, audio)"
+          },
+          "type": "cv-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Spectravox ist ein halbmodularer analoger Spektralprozessor mit eigener Klangquelle und einer Filterbank aus zehn Bändern. Mit VCO und Rauschen erzeugt er Drones und Klangfahrten; mit einem Mikrofon arbeitet er als 10-Band-Vocoder. Ein Patchfeld mit 36 Buchsen verbindet ihn mit anderen Geräten. Das Gerät hat weder MIDI noch Klangspeicher.",
+          "features": [
+            "10-Band-Filterbank (Tiefpass, 8 Bandpässe, Hochpass)",
+            "10-Band-Vocoder mit Analysefilterbank",
+            "VCO, weißes Rauschen, VCA-Hüllkurve",
+            "36 Patchbuchsen, 60 TE Eurorack",
+            "Mikrofon-/Audioeingang mit Vorverstärker"
+          ]
+        },
+        "en": {
+          "description": "Spectravox is a semi-modular analog spectral processor with its own sound source and a ten-band filter bank. With its VCO and noise it creates drones and sweeps; with a microphone it works as a 10-band vocoder. A 36-jack patch bay connects it to other gear. The unit has neither MIDI nor patch memory.",
+          "features": [
+            "10-band filter bank (low-pass, 8 band-pass, high-pass)",
+            "10-band vocoder with analysis filter bank",
+            "VCO, white noise, VCA envelope",
+            "36 patch jacks, 60 HP Eurorack",
+            "Microphone/audio input with preamp"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "Spectravox",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog Spectravox, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "f92b0ec6126441a5ba14ec69a71d2332"
+  },
+  "id": "moog/spectravox",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/spectravox"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Spectravox/Spectravox_Manual_RevB.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}
