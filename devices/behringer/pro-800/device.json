@@ -1,6 +1,31 @@
 {
   "authors": [],
-  "banks": [],
+  "banks": [
+    {
+      "lsb": -1,
+      "msb": 0,
+      "name": "Bank A",
+      "uuid": "3daf66de-6a7d-82ce-80ce-cd206577f06e"
+    },
+    {
+      "lsb": -1,
+      "msb": 1,
+      "name": "Bank B",
+      "uuid": "2a35bcfc-328b-884d-a1b1-500d56f1bcfc"
+    },
+    {
+      "lsb": -1,
+      "msb": 2,
+      "name": "Bank C",
+      "uuid": "ee1640b1-87b7-810e-b688-943be63f0419"
+    },
+    {
+      "lsb": -1,
+      "msb": 3,
+      "name": "Bank D",
+      "uuid": "428a07e0-08ad-86af-9fb3-f30d02a44778"
+    }
+  ],
   "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-ABF and PRO-800 manual (prefill by Tsukura Labs).",
   "device": {
     "alias": "",
@@ -129,6 +154,241 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "state": "unknown",
+        "hint": {
+          "de": "Ob der PRO-800 auf die allgemeine Geräteabfrage antwortet, ist nicht belegt. Belegt ist nur eine eigene Versionsabfrage, die TGM zum Erkennen noch nicht nutzen kann.",
+          "en": "It is not documented that the PRO-800 answers the standard device inquiry. Only its own version request is documented, which TGM cannot yet use for detection."
+        }
+      },
+      "portNames": [
+        "PRO-800"
+      ],
+      "pacing": {
+        "gapMs": 100,
+        "msgDelayMs": 0,
+        "quietMs": 300,
+        "timeoutMs": 3000
+      },
+      "ack": null,
+      "prepare": [],
+      "areas": [
+        {
+          "id": "programs",
+          "name": {
+            "de": "Klänge (Bank A–D)",
+            "en": "Sounds (banks A–D)"
+          },
+          "kind": "sound",
+          "slots": 400,
+          "progsPerBank": 100,
+          "bankMap": [
+            {
+              "msb": 0,
+              "lsb": -1
+            },
+            {
+              "msb": 1,
+              "lsb": -1
+            },
+            {
+              "msb": 2,
+              "lsb": -1
+            },
+            {
+              "msb": 3,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 00 20 32 00 01 24 00 77 {slot:14r} F7",
+          "reply": {
+            "header": "F0 00 20 32 00 01 24 00 78",
+            "messages": 1,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 9,
+            "fmt": "14r",
+            "var": "slot"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 150,
+            "length": 16,
+            "enc": "packed7",
+            "packedDataOffset": 11
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 20 32 00 01 24 00 78 ?? ??",
+              "replace": "F0 00 20 32 00 01 24 00 78 {slot:14r}"
+            }
+          },
+          "writable": true,
+          "source": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Eine Antwort auf die allgemeine Geräteabfrage ist nicht belegt. Das Gerät wird über den MIDI-Portnamen oder von Hand gewählt.",
+            "en": "A reply to the standard device inquiry is not documented. Choose the device by MIDI port name or by hand."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "TGM liest jeden Klang einzeln und entnimmt ihm den Namen. Nach dem Kopieren am Gerät fehlt der Name laut Nutzerbericht (Firmware 1.4.6) manchmal.",
+            "en": "TGM reads each sound and takes the name from it. According to a user report (firmware 1.4.6), the name is sometimes lost when a sound is copied on the device."
+          },
+          "source": 0
+        },
+        "readCurrent": {
+          "state": "unknown",
+          "hint": {
+            "de": "Es ist kein Befehl bekannt, der den gerade gespielten Klang mit ungespeicherten Änderungen liefert.",
+            "en": "No command is known that returns the sound being played with its unsaved changes."
+          }
+        },
+        "readSlot": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "TGM holt einen gespeicherten Klang (A-00 bis D-99). Von Nutzern erforscht, nicht vom Hersteller veröffentlicht.",
+            "en": "TGM fetches a stored sound (A-00 to D-99). Reverse engineered by users, not published by the maker."
+          },
+          "source": 0
+        },
+        "readBank": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "TGM holt die 100 Klänge einer Bank nacheinander; eine Abfrage für eine ganze Bank ist nicht bekannt.",
+            "en": "TGM fetches the 100 sounds of a bank one by one; no request for a whole bank is known."
+          },
+          "source": 0
+        },
+        "readSystem": {
+          "state": "auto",
+          "request": "F0 00 20 32 00 01 24 00 77 7E 03 F7",
+          "reply": {
+            "header": "F0 00 20 32 00 01 24 00 78 7E 03",
+            "messages": 1,
+            "group": "single"
+          },
+          "hint": {
+            "de": "TGM holt die Geräteeinstellungen als Block. Ihr Aufbau ist nur teilweise erforscht.",
+            "en": "TGM fetches the device settings as one block. Its layout is only partly known."
+          },
+          "source": 0
+        },
+        "backupAll": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Sichert die 400 Klänge und den Einstellungsblock. Die beiden Sequenzen lassen sich per SysEx nicht sichern.",
+            "en": "Backs up the 400 sounds and the settings block. The two sequences cannot be saved via SysEx."
+          },
+          "source": 1
+        },
+        "audition": {
+          "state": "unknown",
+          "hint": {
+            "de": "Es ist kein SysEx-Befehl bekannt, der einen Klang spielbar macht, ohne ihn zu speichern.",
+            "en": "No SysEx command is known that makes a sound playable without storing it."
+          }
+        },
+        "writeSlot": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Überschreibt den gewählten Speicherplatz sofort und dauerhaft. Aus dem offenen Programm KnobKraft Orm übernommen, nicht selbst am Gerät getestet. Vorher den alten Klang sichern.",
+            "en": "Overwrites the chosen slot immediately and permanently. Taken from the open-source program KnobKraft Orm, not tested on a device by us. Back up the old sound first."
+          },
+          "source": 2
+        },
+        "writeBank": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Schreibt 100 Klänge einzeln in den Dauerspeicher und überschreibt die Bank. Das dauert.",
+            "en": "Writes 100 sounds one by one into permanent memory and overwrites the bank. This takes a while."
+          },
+          "source": 2
+        },
+        "restoreAll": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Schreibt die gesicherten Klänge einzeln zurück. Geräteeinstellungen und Sequenzen werden nicht zurückgespielt.",
+            "en": "Writes the backed-up sounds back one by one. Device settings and sequences are not restored."
+          },
+          "source": 2
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Eine Abfrage einzelner Werte per SysEx ist nicht bekannt.",
+            "en": "No SysEx request for single values is known."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Lage der Werte im Klang ist von Nutzern erforscht, aber in diesem Profil noch keinen Reglern zugeordnet.",
+            "en": "The position of the values inside a sound has been worked out by users but is not yet mapped to controls in this profile."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/samstaton/pro800/main/pro800syx.md",
+          "title": "samstaton/pro800: Pro 800 System Exclusive implementation (reverse engineered)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/samstaton/pro800/main/defros/pro800syx-defros.md",
+          "title": "samstaton/pro800: Defros additions, firmware 1.4.6"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/christofmuc/KnobKraft-orm/master/adaptations/Behringer_Pro_800.py",
+          "title": "KnobKraft Orm adaptation Behringer_Pro_800.py"
+        },
+        {
+          "url": "https://github.com/christofmuc/KnobKraft-orm/issues/304",
+          "title": "KnobKraft Orm issue 304: Behringer Pro 800"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/samstaton/pro800/main/defros/firmware-1.4.6-defros.md",
+          "title": "samstaton/pro800: Defros observations on firmware 1.4.6"
+        }
+      ],
+      "notes": "No official SysEx document from Behringer. Format byte at decoded offset 4: 0x6E up to firmware 1.2.7, 0x6F from 1.3.6 (observed up to 1.4.6). Name at decoded offset 150: fixed 16 bytes zero padded (0x6F); variable length, zero terminated and followed by LFO aftertouch (0x6E), so old sounds may show trailing characters. KnobKraft limits new names to 15 characters. Version request F0 00 20 32 00 01 24 00 08 00 F7, reply ...09 00 major minor patch. Defros: reply ...01 00 xx means unknown address; whether empty slots answer is untested (the full dump from the panel, SETTINGS then 3, omits init patches). Current patch number: system dump decoded bytes 5-6, low first. Bank select: CC0 0-3 = A-D (Defros CC table, firmware 1.4.6, source 1), followed by program change 0-99; not tested by us. Port name 'PRO-800' and pacing values are assumptions. Nothing tested on hardware."
     }
   },
   "id": "behringer/pro-800",
@@ -140,5 +400,5 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }
