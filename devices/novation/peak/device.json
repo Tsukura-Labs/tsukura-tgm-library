@@ -2,31 +2,31 @@
   "authors": [],
   "banks": [
     {
-      "lsb": -1,
+      "lsb": 1,
       "msb": -1,
       "name": "Bank A (000-127) factory",
       "uuid": "786e383ff8ff454494fb47510c2a5669"
     },
     {
-      "lsb": -1,
+      "lsb": 2,
       "msb": -1,
       "name": "Bank B (000-127) factory",
       "uuid": "eb5023533744406b9d007d8ea013c379"
     },
     {
-      "lsb": -1,
+      "lsb": 3,
       "msb": -1,
       "name": "Bank C (000-127) user",
       "uuid": "6574a6bc0ab445ddb0c9c0eaf5299383"
     },
     {
-      "lsb": -1,
+      "lsb": 4,
       "msb": -1,
       "name": "Bank D (000-127) user",
       "uuid": "aafb4ecebdd644e79da543af9092418b"
     }
   ],
-  "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values, so only the banks are listed, without MSB/LSB values, and there are no sounds. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual.",
+  "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values; the bank values listed here are not confirmed by Novation. The patch names are read from the device itself via SysEx. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual.",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -113,7 +113,7 @@
       "source": "tgm-prefill",
       "text": {
         "de": {
-          "description": "Der Peak ist ein achtstimmiger polyphoner Synthesizer von Novation; jede Stimme hat drei Oszillatoren (Sinus, Dreieck, Sägezahn, Rechteck sowie 60 Wavetables), dazu kommen ein analoges Filter mit Übersteuerung, vier LFOs, eine Modulationsmatrix, ein Arpeggiator und die Effekte Verzerrung, Reverb, Chorus und Delay. Im Speicher liegen 512 Patches in vier Bänken A bis D zu je 128; die Bänke A und B enthalten 256 Werks-Patches, C und D sind Anwenderspeicher mit dem Init-Patch. Novation veröffentlicht weder eine Namensliste der Werks-Patches noch die Bank-Select-Werte, deshalb sind nur die Bänke ohne MSB/LSB-Werte eingetragen und es gibt keine Klänge. Quelle: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) und Peak 1.2 Manual.",
+          "description": "Der Peak ist ein achtstimmiger polyphoner Synthesizer von Novation; jede Stimme hat drei Oszillatoren (Sinus, Dreieck, Sägezahn, Rechteck sowie 60 Wavetables), dazu kommen ein analoges Filter mit Übersteuerung, vier LFOs, eine Modulationsmatrix, ein Arpeggiator und die Effekte Verzerrung, Reverb, Chorus und Delay. Im Speicher liegen 512 Patches in vier Bänken A bis D zu je 128; die Bänke A und B enthalten 256 Werks-Patches, C und D sind Anwenderspeicher mit dem Init-Patch. Novation veröffentlicht weder eine Namensliste der Werks-Patches noch die Bank-Select-Werte; die hier eingetragenen Bankwerte sind von Novation nicht bestätigt. Die Namen der Klänge werden per SysEx aus dem Gerät gelesen. Quelle: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) und Peak 1.2 Manual.",
           "features": [
             "Acht Stimmen mit je drei Oszillatoren",
             "60 Wavetables",
@@ -124,7 +124,7 @@
           ]
         },
         "en": {
-          "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values, so only the banks are listed, without MSB/LSB values, and there are no sounds. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual.",
+          "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values; the bank values listed here are not confirmed by Novation. The patch names are read from the device itself via SysEx. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual.",
           "features": [
             "Eight voices with three oscillators each",
             "60 wavetables",
@@ -150,7 +150,295 @@
     "sysexQuietMs": 300,
     "sysexRequest": "",
     "sysexTimeoutMs": 3000,
-    "uuid": "3f76505b65ad4e90a07946e512d0a230"
+    "uuid": "3f76505b65ad4e90a07946e512d0a230",
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "manufacturer": "00 20 29",
+        "family": "7E 00",
+        "model": "00 00",
+        "devIdFromReply": false,
+        "state": "auto",
+        "source": 0,
+        "hint": {
+          "de": "TGM erkennt den Peak über die allgemeine Geräteabfrage.",
+          "en": "TGM recognizes the Peak by the universal device inquiry."
+        }
+      },
+      "portNames": [
+        "Peak"
+      ],
+      "devId": {
+        "default": 0,
+        "min": 0,
+        "max": 0
+      },
+      "pacing": {
+        "gapMs": 20,
+        "msgDelayMs": 250,
+        "quietMs": 600,
+        "timeoutMs": 3000
+      },
+      "ack": null,
+      "prepare": [
+        {
+          "id": "memProtectOff",
+          "source": 3,
+          "text": {
+            "de": "Am Peak: Settings öffnen und 'Protect' auf 'Off' stellen (Werkseinstellung).",
+            "en": "On the Peak: open Settings and set 'Protect' to 'Off' (factory default)."
+          }
+        }
+      ],
+      "areas": [
+        {
+          "id": "patches",
+          "name": {
+            "de": "Klänge (Bank A-D)",
+            "en": "Patches (banks A-D)"
+          },
+          "kind": "sound",
+          "slots": 512,
+          "progsPerBank": 128,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": 1
+            },
+            {
+              "msb": -1,
+              "lsb": 2
+            },
+            {
+              "msb": -1,
+              "lsb": 3
+            },
+            {
+              "msb": -1,
+              "lsb": 4
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 00 20 29 01 10 00 7E 41 00 00 00 {bank+1} {prog} F7",
+          "bankRequest": "F0 00 20 29 01 10 00 7E 4A 00 00 00 {bank+1} 00 F7",
+          "reply": {
+            "header": "F0 00 20 29 01 10 00 7E 01 00 00 00 {bank+1} {prog}",
+            "messages": 1,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 13,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 16,
+            "length": 16,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 20 29 01 10 00 7E ?? 00 00 00 ?? ??",
+              "replace": "F0 00 20 29 01 10 00 7E 00 00 00 00 00 00"
+            }
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 20 29 01 10 00 7E ?? 00 00 00 ?? ??",
+              "replace": "F0 00 20 29 01 10 00 7E 01 00 00 00 {bank+1} {prog}"
+            }
+          },
+          "writable": true,
+          "source": 0,
+          "bankField": {
+            "offset": 12,
+            "fmt": "b7",
+            "var": "bank",
+            "add": 1
+          },
+          "bankReply": {
+            "header": "F0 00 20 29 01 10 00 7E 01 00 00 00 {bank+1}",
+            "messages": 128,
+            "group": "single"
+          }
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Der Peak antwortet auf die allgemeine Geräteabfrage.",
+            "en": "The Peak answers the universal device inquiry."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Es gibt keine reine Namensliste: TGM liest die Klänge selbst (ganze Bank mit einer Anfrage, über DIN etwa 21 s je Bank).",
+            "en": "There is no names-only list: TGM reads the patches themselves (a whole bank per request, about 21 s per bank over DIN)."
+          },
+          "areas": [
+            "patches"
+          ]
+        },
+        "readCurrent": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Liest den gerade klingenden, auch ungespeicherten Klang.",
+            "en": "Reads the sound currently playing, including unsaved edits."
+          },
+          "request": "F0 00 20 29 01 10 00 7E 40 00 00 00 00 00 F7",
+          "reply": {
+            "header": "F0 00 20 29 01 10 00 7E 00",
+            "messages": 1,
+            "group": "single"
+          }
+        },
+        "readSlot": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Einzelabruf je Platz, Bank A-D, Platz 000-127 (geprüft von Dritten mit Firmware 2.2).",
+            "en": "Single slot request, bank A-D, patch 000-127 (verified by third parties on firmware 2.2)."
+          },
+          "areas": [
+            "patches"
+          ]
+        },
+        "readBank": {
+          "state": "auto",
+          "source": 1,
+          "hint": {
+            "de": "Ganze Bank mit einer Anfrage; der Peak schickt 128 Klänge nacheinander.",
+            "en": "Whole bank with one request; the Peak sends 128 patches in a row."
+          },
+          "areas": [
+            "patches"
+          ]
+        },
+        "readSystem": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Liest die globalen Einstellungen.",
+            "en": "Reads the global settings."
+          },
+          "request": "F0 00 20 29 01 10 00 7E 44 00 00 00 00 00 F7",
+          "reply": {
+            "header": "F0 00 20 29 01 10 00 7E 04",
+            "messages": 1,
+            "group": "single"
+          }
+        },
+        "backupAll": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Alle vier Bänke und die globalen Einstellungen. Anwender-Wavetables und Stimmtabellen sind nicht dabei.",
+            "en": "All four banks and the global settings. User wavetables and tuning tables are not included."
+          },
+          "areas": [
+            "patches"
+          ]
+        },
+        "audition": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Lädt den Klang in den Arbeitsspeicher, ohne zu speichern. Ungespeicherte Änderungen am Gerät gehen verloren.",
+            "en": "Loads the patch into the edit buffer without saving. Unsaved edits on the device are lost."
+          },
+          "areas": [
+            "patches"
+          ]
+        },
+        "writeSlot": {
+          "state": "prepare",
+          "source": 0,
+          "hint": {
+            "de": "Überschreibt den Platz sofort, ohne Rückfrage am Gerät. Vorher Memory Protect ausschalten.",
+            "en": "Overwrites the slot immediately, without asking on the device. Turn Memory Protect off first."
+          },
+          "areas": [
+            "patches"
+          ],
+          "prepare": [
+            "memProtectOff"
+          ]
+        },
+        "writeBank": {
+          "state": "prepare",
+          "source": 0,
+          "hint": {
+            "de": "Schreibt die 128 Klänge einzeln auf ihre Plätze, mit Pause dazwischen.",
+            "en": "Writes the 128 patches one by one to their slots, with a pause in between."
+          },
+          "areas": [
+            "patches"
+          ],
+          "prepare": [
+            "memProtectOff"
+          ]
+        },
+        "restoreAll": {
+          "state": "prepare",
+          "source": 0,
+          "hint": {
+            "de": "Schreibt die Klang-Bänke zurück. Globale Einstellungen werden dabei nicht zurückgeschrieben.",
+            "en": "Writes the patch banks back. Global settings are not written back."
+          },
+          "areas": [
+            "patches"
+          ],
+          "prepare": [
+            "memProtectOff"
+          ]
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine Abfrage einzelner Reglerwerte belegt; die Werte stehen im Klang-Dump.",
+            "en": "No request for single control values is documented; the values are inside the patch dump."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der Aufbau des Klang-Dumps ist von Dritten entschlüsselt, in diesem Profil aber noch nicht eingetragen.",
+            "en": "Third parties have decoded the patch dump layout, but it is not entered in this profile yet."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://github.com/jwalkermed/peak-editor/blob/main/docs/sysex-notes.md",
+          "title": "jwalkermed/peak-editor: docs/sysex-notes.md, Source/peak/core/Sysex.cpp, Tests/fixtures/*.syx (verified on a Peak, firmware 2.2)"
+        },
+        {
+          "url": "https://github.com/armandhammer/PeakMPE/blob/main/docs/findings/peak-2.2-build2108.md",
+          "title": "armandhammer/PeakMPE: firmware 2.2 (build 2108) analysis; tools/editor_check.py, tests/test_peak_editor.py"
+        },
+        {
+          "url": "https://docs.google.com/spreadsheets/d/1l2pmChldan5rKX16_9F1Q6kN67XePRF1hlxebOXR3lk/",
+          "title": "Community SysEx spreadsheet (Summit, linked in DanimanX/ReplicantPeak issue 11): commands 40/41, 527-byte patch, name at 0x10"
+        },
+        {
+          "url": "https://fael-downloads-prod.focusrite.com/customer/dev/s3fs-public/novation/downloads/15610/peak-ug-fr.pdf",
+          "title": "Novation Peak User Guide (French): Settings Protect, Backup page, SysEx import"
+        }
+      ],
+      "notes": "Novation publishes no SysEx specification; request commands come from third-party hardware tests and firmware analysis on firmware 2.2 (build 2108; identity revision bytes 02 01 00 08). Not tested by us. Older firmware unverified. Messages: header F0 00 20 29 01 10 00 7E, command byte 8, bytes 9-11 zero, bank byte 12 (A-D = 1-4), patch byte 13 (0-127). Requests 40 current, 41 slot, 44 settings, 4A bank. Replies 00 current, 01 stored patch, 04 settings; patch dump 527 bytes, no checksum, name 16 ASCII at 0x10. Answers leave on the port the request came from. Writing = sending the reply back: type 01 overwrites the slot in its header, type 00 loads the edit buffer, type 04 applies settings (not modelled: no system write function). Writes paced 250 ms in peak-editor. Read-back quirks: stored patches report Arp Chance 0 where the current sound reports 100. bankField is deliberately absent (bank byte is 1-based), so TGM's verify after writing to another slot than the dump came from may warn although the write succeeded. timeoutMs is high because a whole bank takes about 21 s over DIN. Unverified: whether Memory Protect blocks SysEx writes (prepare step is precautionary); exact USB port name. Also available, not modelled: user wavetables (46/47), tuning tables (F0 7E 00 08 ...). Manual alternative: Settings > Backup page sends Current / Bank A-D / all / Settings. Summit is related but differs (header 00 20 29 01 11 01 33, identity family 33 01): needs its own profile. Edisyn and KnobKraft have no Peak module."
+    }
   },
   "id": "novation/peak",
   "images": {},
@@ -161,5 +449,5 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }

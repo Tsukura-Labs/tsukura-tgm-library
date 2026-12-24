@@ -1,0 +1,882 @@
+{
+  "authors": [],
+  "banks": [
+    {
+      "lsb": 0,
+      "msb": -1,
+      "name": "RAM A",
+      "uuid": "e0c8138f-4642-8dac-9af4-2fa462e2a0f8"
+    },
+    {
+      "lsb": 1,
+      "msb": -1,
+      "name": "RAM B",
+      "uuid": "8a6b300c-5113-8b90-9558-63a5251bfac7"
+    },
+    {
+      "lsb": 2,
+      "msb": -1,
+      "name": "RAM C",
+      "uuid": "a3278f8f-dd6f-8292-8a43-15b21af36d0c"
+    },
+    {
+      "lsb": 3,
+      "msb": -1,
+      "name": "RAM D",
+      "uuid": "468a41bf-4501-855d-9f60-8115a0c469df"
+    },
+    {
+      "lsb": 4,
+      "msb": -1,
+      "name": "ROM A",
+      "uuid": "f93814a7-e4fd-8c92-9fad-de4bdb0c88e1"
+    },
+    {
+      "lsb": 5,
+      "msb": -1,
+      "name": "ROM B",
+      "uuid": "756a827f-5e09-82da-be2a-4294c6b566db"
+    },
+    {
+      "lsb": 6,
+      "msb": -1,
+      "name": "ROM C",
+      "uuid": "94adac4f-bb3a-88e7-98a0-32e35082a2a8"
+    },
+    {
+      "lsb": 7,
+      "msb": -1,
+      "name": "ROM D",
+      "uuid": "eae78418-babf-83e9-8f3e-e51f1ea613cf"
+    },
+    {
+      "lsb": 8,
+      "msb": -1,
+      "name": "ROM E",
+      "uuid": "8397e4cb-71e6-8a9b-817c-c85f6bf36bad"
+    },
+    {
+      "lsb": 9,
+      "msb": -1,
+      "name": "ROM F",
+      "uuid": "6f5804ab-b2dd-8ae9-a0a8-2b35792a1dcf"
+    },
+    {
+      "lsb": 10,
+      "msb": -1,
+      "name": "ROM G",
+      "uuid": "b56d25c1-f1d6-8890-ae5d-0f99245dcbc5"
+    },
+    {
+      "lsb": 11,
+      "msb": -1,
+      "name": "ROM H",
+      "uuid": "c90c7f6c-2752-8937-9ba6-78aedf885096"
+    },
+    {
+      "lsb": 12,
+      "msb": -1,
+      "name": "ROM I",
+      "uuid": "05000e69-1463-82b6-a8c3-b2a213e22ec9"
+    },
+    {
+      "lsb": 13,
+      "msb": -1,
+      "name": "ROM J",
+      "uuid": "a584c224-9363-862e-a252-b6b0da6c17a3"
+    },
+    {
+      "lsb": 14,
+      "msb": -1,
+      "name": "ROM K",
+      "uuid": "20bda0b0-7bbb-8482-bc3c-2139eca277cb"
+    },
+    {
+      "lsb": 15,
+      "msb": -1,
+      "name": "ROM L",
+      "uuid": "9fc4ab11-58c5-86be-a370-1cc01279ed1f"
+    },
+    {
+      "lsb": 16,
+      "msb": -1,
+      "name": "ROM M",
+      "uuid": "27bd3624-fb5a-8d92-bc4a-6ae1ed916bd4"
+    },
+    {
+      "lsb": 17,
+      "msb": -1,
+      "name": "ROM N",
+      "uuid": "f476f3fb-34b1-8b91-9318-9f7429c90977"
+    },
+    {
+      "lsb": 18,
+      "msb": -1,
+      "name": "ROM O",
+      "uuid": "cecad8ce-f63e-824d-942e-45889ce5ae4d"
+    },
+    {
+      "lsb": 19,
+      "msb": -1,
+      "name": "ROM P",
+      "uuid": "6f2c5e85-c6a4-8b5d-b0b0-171e2056c227"
+    },
+    {
+      "lsb": 20,
+      "msb": -1,
+      "name": "ROM Q",
+      "uuid": "c5685aa2-baff-837d-8253-7584c901ab44"
+    },
+    {
+      "lsb": 21,
+      "msb": -1,
+      "name": "ROM R",
+      "uuid": "16589c38-1596-84a2-83a7-5cd013c407bf"
+    },
+    {
+      "lsb": 22,
+      "msb": -1,
+      "name": "ROM S",
+      "uuid": "27bb47fa-6d30-83bc-922f-83c4224bc899"
+    },
+    {
+      "lsb": 23,
+      "msb": -1,
+      "name": "ROM T",
+      "uuid": "f3fcc178-db8d-8db1-81d3-e713820047c8"
+    },
+    {
+      "lsb": 24,
+      "msb": -1,
+      "name": "ROM U",
+      "uuid": "5b4a70f4-9da9-81f7-bee9-b056558a63d7"
+    },
+    {
+      "lsb": 25,
+      "msb": -1,
+      "name": "ROM V",
+      "uuid": "3e49e155-2eff-89e7-9138-12400cad9c60"
+    },
+    {
+      "lsb": 26,
+      "msb": -1,
+      "name": "ROM W",
+      "uuid": "d056c1f8-d876-86c9-a281-50de211e1ccd"
+    },
+    {
+      "lsb": 27,
+      "msb": -1,
+      "name": "ROM X",
+      "uuid": "70b2aba3-188d-8b0a-a2e2-c2305b30c8a6"
+    },
+    {
+      "lsb": 28,
+      "msb": -1,
+      "name": "ROM Y",
+      "uuid": "4c419f23-0110-87e1-8f8d-c78923c5082f"
+    },
+    {
+      "lsb": 29,
+      "msb": -1,
+      "name": "ROM Z",
+      "uuid": "c2034dac-49b4-8e6f-a78f-1cfd814499dd"
+    }
+  ],
+  "description": "The Virus TI is a DSP synthesizer from the German maker Access (TI = Total Integration). It holds 512 user sounds in four RAM banks A to D of 128 each, plus factory sounds in ROM banks whose number depends on the model and the operating system. The sound names are read from the device itself via SysEx.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Virus TI",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Access Virus TI, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "014a8509-4326-8b3d-b353-f09697e8857c",
+    "info": {
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "ports": [
+        {
+          "type": "midi-in",
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          }
+        },
+        {
+          "type": "midi-out",
+          "count": 1,
+          "note": {
+            "de": "5-polige DIN-Buchse",
+            "en": "5-pin DIN"
+          }
+        },
+        {
+          "type": "usb",
+          "count": 1,
+          "note": {
+            "de": "USB; unter Windows mit dem Access-Treiber kein gewöhnlicher MIDI-Anschluss, SysEx deshalb über DIN-MIDI",
+            "en": "USB; with the Access driver on Windows it is no ordinary MIDI port, so use DIN MIDI for SysEx"
+          }
+        }
+      ],
+      "text": {
+        "de": {
+          "description": "Der Virus TI ist ein DSP-Synthesizer des deutschen Herstellers Access (TI = Total Integration). Er hat 512 eigene Klänge in vier RAM-Bänken A bis D zu je 128; dazu kommen Werksklänge in ROM-Bänken, deren Anzahl vom Modell und vom Betriebssystem abhängt. Die Namen der Klänge werden per SysEx aus dem Gerät gelesen.",
+          "features": [
+            "512 eigene Klänge (RAM A-D)",
+            "Werksklänge in ROM-Bänken (je nach Modell und Betriebssystem bis Z)",
+            "128 Multis"
+          ]
+        },
+        "en": {
+          "description": "The Virus TI is a DSP synthesizer from the German maker Access (TI = Total Integration). It holds 512 user sounds in four RAM banks A to D of 128 each, plus factory sounds in ROM banks whose number depends on the model and the operating system. The sound names are read from the device itself via SysEx.",
+          "features": [
+            "512 user sounds (RAM A-D)",
+            "Factory sounds in ROM banks (up to Z, depending on model and operating system)",
+            "128 multis"
+          ]
+        }
+      }
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "state": "unknown",
+        "hint": {
+          "de": "Automatisches Erkennen ist nicht belegt; das Gerät von Hand wählen.",
+          "en": "Automatic detection is not documented; choose the device by hand."
+        }
+      },
+      "portNames": [
+        "Virus TI"
+      ],
+      "devId": {
+        "default": 16,
+        "min": 0,
+        "max": 16
+      },
+      "pacing": {
+        "gapMs": 250,
+        "msgDelayMs": 250,
+        "quietMs": 2000,
+        "timeoutMs": 5000
+      },
+      "ack": null,
+      "prepare": [
+        {
+          "id": "dinMidi",
+          "source": 4,
+          "text": {
+            "de": "Virus über MIDI IN und OUT (5-polig) mit einem MIDI-Interface verbinden und das USB-Kabel abziehen: Bei aktivem USB sendet der Virus nichts über MIDI OUT.",
+            "en": "Connect the Virus MIDI IN and OUT (5-pin) to a MIDI interface and unplug USB: while USB is active the Virus sends nothing on MIDI OUT."
+          }
+        },
+        {
+          "id": "memProtectOff",
+          "source": 5,
+          "text": {
+            "de": "Am Virus: EDIT CONFIG > System > Memory Protect auf Disabled stellen.",
+            "en": "On the Virus: EDIT CONFIG > System > Memory Protect, set to Disabled."
+          }
+        },
+        {
+          "id": "dumpRx",
+          "source": 5,
+          "text": {
+            "de": "Am Virus im CONFIG-Menü (MIDI) 'MIDI Dump RX' auf Enable stellen (nicht Disable).",
+            "en": "On the Virus, in the CONFIG menu (MIDI), set 'MIDI Dump RX' to Enable (not Disable)."
+          }
+        }
+      ],
+      "areas": [
+        {
+          "id": "userSingles",
+          "name": {
+            "de": "Eigene Klänge (RAM A-D)",
+            "en": "User singles (RAM A-D)"
+          },
+          "kind": "sound",
+          "slots": 512,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "request": "F0 00 20 33 01 {dev} 30 {bank+1} {prog} F7",
+          "bankRequest": "F0 00 20 33 01 {dev} 32 {bank+1} F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+1}",
+            "messages": 1,
+            "group": "single",
+            "messagesPerSlot": 1
+          },
+          "slotField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 249,
+            "length": 10,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 5,
+            "to": -2
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 20 33 01 ?? 10 ?? ??",
+              "replace": "F0 00 20 33 01 {dev} 10 00 40"
+            }
+          },
+          "writable": true,
+          "source": 0,
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 20 33 01 ?? 10 ?? ??",
+              "replace": "F0 00 20 33 01 {dev} 10 {bank+1} {prog}"
+            }
+          },
+          "bankField": {
+            "offset": 7,
+            "fmt": "b7",
+            "var": "bank",
+            "add": 1
+          },
+          "bankReply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+1}",
+            "messages": 128,
+            "group": "single"
+          },
+          "innerChecksums": [
+            {
+              "type": "sum",
+              "from": 5,
+              "to": 265
+            }
+          ],
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": 0
+            },
+            {
+              "msb": -1,
+              "lsb": 1
+            },
+            {
+              "msb": -1,
+              "lsb": 2
+            },
+            {
+              "msb": -1,
+              "lsb": 3
+            }
+          ],
+          "pcOffset": 0
+        },
+        {
+          "id": "romSingles",
+          "name": {
+            "de": "Werksklänge ROM A-P",
+            "en": "Factory singles ROM A-P"
+          },
+          "kind": "sound",
+          "slots": 2048,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "request": "F0 00 20 33 01 {dev} 30 {bank+5} {prog} F7",
+          "bankRequest": "F0 00 20 33 01 {dev} 32 {bank+5} F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+5}",
+            "messages": 1,
+            "group": "single",
+            "messagesPerSlot": 1
+          },
+          "slotField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 249,
+            "length": 10,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 5,
+            "to": -2
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 20 33 01 ?? 10 ?? ??",
+              "replace": "F0 00 20 33 01 {dev} 10 00 40"
+            }
+          },
+          "writable": false,
+          "source": 0,
+          "bankField": {
+            "offset": 7,
+            "fmt": "b7",
+            "var": "bank",
+            "add": 5
+          },
+          "bankReply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+5}",
+            "messages": 128,
+            "group": "single"
+          },
+          "innerChecksums": [
+            {
+              "type": "sum",
+              "from": 5,
+              "to": 265
+            }
+          ],
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": 4
+            },
+            {
+              "msb": -1,
+              "lsb": 5
+            },
+            {
+              "msb": -1,
+              "lsb": 6
+            },
+            {
+              "msb": -1,
+              "lsb": 7
+            },
+            {
+              "msb": -1,
+              "lsb": 8
+            },
+            {
+              "msb": -1,
+              "lsb": 9
+            },
+            {
+              "msb": -1,
+              "lsb": 10
+            },
+            {
+              "msb": -1,
+              "lsb": 11
+            },
+            {
+              "msb": -1,
+              "lsb": 12
+            },
+            {
+              "msb": -1,
+              "lsb": 13
+            },
+            {
+              "msb": -1,
+              "lsb": 14
+            },
+            {
+              "msb": -1,
+              "lsb": 15
+            },
+            {
+              "msb": -1,
+              "lsb": 16
+            },
+            {
+              "msb": -1,
+              "lsb": 17
+            },
+            {
+              "msb": -1,
+              "lsb": 18
+            },
+            {
+              "msb": -1,
+              "lsb": 19
+            }
+          ],
+          "pcOffset": 0
+        },
+        {
+          "id": "romSinglesExtra",
+          "name": {
+            "de": "Werksklänge ROM Q-Z (neueres OS)",
+            "en": "Factory singles ROM Q-Z (newer OS)"
+          },
+          "kind": "sound",
+          "slots": 1280,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "request": "F0 00 20 33 01 {dev} 30 {bank+21} {prog} F7",
+          "bankRequest": "F0 00 20 33 01 {dev} 32 {bank+21} F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+21}",
+            "messages": 1,
+            "group": "single",
+            "messagesPerSlot": 1
+          },
+          "slotField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 249,
+            "length": 10,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 5,
+            "to": -2
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 20 33 01 ?? 10 ?? ??",
+              "replace": "F0 00 20 33 01 {dev} 10 00 40"
+            }
+          },
+          "writable": false,
+          "source": 0,
+          "bankField": {
+            "offset": 7,
+            "fmt": "b7",
+            "var": "bank",
+            "add": 21
+          },
+          "bankReply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+21}",
+            "messages": 128,
+            "group": "single"
+          },
+          "innerChecksums": [
+            {
+              "type": "sum",
+              "from": 5,
+              "to": 265
+            }
+          ],
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": 20
+            },
+            {
+              "msb": -1,
+              "lsb": 21
+            },
+            {
+              "msb": -1,
+              "lsb": 22
+            },
+            {
+              "msb": -1,
+              "lsb": 23
+            },
+            {
+              "msb": -1,
+              "lsb": 24
+            },
+            {
+              "msb": -1,
+              "lsb": 25
+            },
+            {
+              "msb": -1,
+              "lsb": 26
+            },
+            {
+              "msb": -1,
+              "lsb": 27
+            },
+            {
+              "msb": -1,
+              "lsb": 28
+            },
+            {
+              "msb": -1,
+              "lsb": 29
+            }
+          ],
+          "pcOffset": 0
+        },
+        {
+          "id": "multis",
+          "name": {
+            "de": "Multis",
+            "en": "Multis"
+          },
+          "kind": "multi",
+          "slots": 128,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "request": "F0 00 20 33 01 {dev} 31 01 {prog} F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 11 01 {prog}",
+            "messages": 1,
+            "group": "single",
+            "messagesPerSlot": 1
+          },
+          "slotField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 13,
+            "length": 10,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 5,
+            "to": -2
+          },
+          "writable": false,
+          "source": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine Quelle belegt die Antwort des Virus TI auf die allgemeine Geräteabfrage.",
+            "en": "No source documents the Virus TI's reply to the standard identity request."
+          },
+          "source": 3
+        },
+        "readNames": {
+          "state": "prepare",
+          "hint": {
+            "de": "Keine Namensliste: TGM liest jeden Klang bzw. jedes Multi ganz und entnimmt den Namen (etwa 1 Sekunde je Platz über USB gemessen).",
+            "en": "No name list request: TGM reads each sound or multi completely and takes the name from it (about 1 s per slot measured over USB)."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles",
+            "romSingles",
+            "romSinglesExtra",
+            "multis"
+          ],
+          "prepare": [
+            "dinMidi"
+          ]
+        },
+        "readCurrent": {
+          "state": "prepare",
+          "hint": {
+            "de": "Holt den Klang aus dem Single-Bearbeitungsspeicher (auch ungespeichert). Im Multi-Modus ist das nicht der Klang der Parts.",
+            "en": "Fetches the Single mode edit buffer (also unsaved). In Multi mode this is not the sound of the parts."
+          },
+          "source": 0,
+          "prepare": [
+            "dinMidi"
+          ],
+          "request": "F0 00 20 33 01 {dev} 30 00 40 F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 10 00",
+            "messages": 1,
+            "group": "single"
+          }
+        },
+        "readSlot": {
+          "state": "prepare",
+          "hint": {
+            "de": "Ein Klang oder Multi je Abfrage. Immer nur eine Abfrage gleichzeitig, sonst kommen Antworten unvollständig.",
+            "en": "One sound or multi per request. Only one request at a time, otherwise replies arrive truncated."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles",
+            "romSingles",
+            "romSinglesExtra",
+            "multis"
+          ],
+          "prepare": [
+            "dinMidi"
+          ]
+        },
+        "readBank": {
+          "state": "prepare",
+          "hint": {
+            "de": "Eine ganze Klangbank (128 Klänge) kommt auf eine Abfrage; das dauert. Für Multis holt TGM die Plätze einzeln.",
+            "en": "A whole single bank (128 sounds) comes from one request; this takes a while. Multis are read slot by slot."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles",
+            "romSingles",
+            "romSinglesExtra"
+          ],
+          "prepare": [
+            "dinMidi"
+          ]
+        },
+        "readSystem": {
+          "state": "unknown",
+          "hint": {
+            "de": "Eine Abfrage der Grundeinstellungen ist nur im Emulator belegt, nicht am echten Gerät.",
+            "en": "A global settings request is only shown in an emulator, not verified on real hardware."
+          },
+          "source": 2
+        },
+        "backupAll": {
+          "state": "prepare",
+          "hint": {
+            "de": "Sichert RAM A-D und die 128 Multis. Grundeinstellungen und die 16 Klänge eingebetteter Multis (Platz 0-15) sind nicht dabei.",
+            "en": "Backs up RAM A-D and the 128 multis. Global settings and the 16 sounds embedded in multis (slots 0-15) are not included."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles",
+            "multis"
+          ],
+          "prepare": [
+            "dinMidi"
+          ]
+        },
+        "audition": {
+          "state": "prepare",
+          "hint": {
+            "de": "Schickt den Klang in den Single-Bearbeitungsspeicher, ohne zu speichern. Am Gerät den SINGLE-Modus wählen.",
+            "en": "Sends the sound to the Single mode edit buffer without storing. Select SINGLE mode on the device."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles",
+            "romSingles",
+            "romSinglesExtra"
+          ],
+          "prepare": [
+            "dinMidi"
+          ]
+        },
+        "writeSlot": {
+          "state": "prepare",
+          "hint": {
+            "de": "Speichert den Klang auf einem Platz in RAM A-D und ersetzt den alten. Die Anleitung (altes OS) beschreibt nur Laden in den Zwischenspeicher: danach zurücklesen.",
+            "en": "Stores the sound in a RAM A-D slot, replacing the old one. The manual (old OS) only describes loading into the edit buffer: read the slot back afterwards."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles"
+          ],
+          "prepare": [
+            "dinMidi",
+            "memProtectOff",
+            "dumpRx"
+          ]
+        },
+        "writeBank": {
+          "state": "prepare",
+          "hint": {
+            "de": "Schreibt 128 Klänge einzeln nacheinander in eine RAM-Bank und ersetzt die alten.",
+            "en": "Writes 128 sounds one by one into a RAM bank, replacing the old ones."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles"
+          ],
+          "prepare": [
+            "dinMidi",
+            "memProtectOff",
+            "dumpRx"
+          ]
+        },
+        "restoreAll": {
+          "state": "prepare",
+          "hint": {
+            "de": "Spielt nur die gesicherten Klänge in RAM A-D zurück. Multis und Grundeinstellungen werden nicht zurückgeschrieben.",
+            "en": "Restores only the backed-up sounds into RAM A-D. Multis and global settings are not written back."
+          },
+          "source": 0,
+          "areas": [
+            "userSingles"
+          ],
+          "prepare": [
+            "dinMidi",
+            "memProtectOff",
+            "dumpRx"
+          ]
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine belegte Abfrage für einzelne Werte.",
+            "en": "No documented request for single values."
+          },
+          "source": 0
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Byte-Positionen im Klang-Dump sind in Quellen beschrieben, aber noch nicht in dieses Profil übernommen.",
+            "en": "Byte positions in the sound dump are described by sources but not yet entered in this profile."
+          },
+          "source": 1
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://github.com/redconfetti/access-virus-ti-sysex/blob/main/docs/dumps/bank.md",
+          "title": "redconfetti/access-virus-ti-sysex: bank, single, multi requests (tested on TI2, OS 5.1.7); also docs/dumps/single.md, multi.md"
+        },
+        {
+          "url": "https://github.com/danielhuebert/access-virus-ti-preset-format/blob/main/docs/format.md",
+          "title": "danielhuebert: TI single dump format, checksum, name; write verified on hardware"
+        },
+        {
+          "url": "https://github.com/dsp56300/gearmulator/blob/main/source/axel/virusLib/microcontroller.cpp",
+          "title": "gearmulator (OsTIrus) microcontroller.cpp: SysEx handling, two checksums, omni device id 0x10"
+        },
+        {
+          "url": "https://github.com/spandthat/access-virus-ti-revive/blob/main/findings/evidence.md",
+          "title": "TI Revive: USB traces on TI2 (E032, E037, E144, E145)"
+        },
+        {
+          "url": "https://github.com/redconfetti/access-virus-ti-sysex/blob/main/docs/live-edit/global.md",
+          "title": "redconfetti: global parameters, USB/DIN behaviour, device ID, Memory Protect"
+        },
+        {
+          "url": "https://images.thomann.de/pics/prod/222753_manual.pdf",
+          "title": "Access Virus TI Benutzerhandbuch rev. 1.0.4 (German): Device ID, Memory Protect, MIDI Dump RX/TX, ROM A-P"
+        }
+      ],
+      "notes": "Firmware: request behaviour verified by third parties on TI2 OS 5.1.7; manual is rev 1.0.4 (OS 1). Snow not verified (fewer ROM banks). Single dump = 1 message, 524 bytes: header F0 00 20 33 01 dev 10 bank prog, 256 bytes, checksum1 (offset 265 = sum of bytes 5..264 & 7F), 256 bytes, checksum2 (offset 522 = sum of 5..521 & 7F). Both are recomputed after a rewrite (innerChecksums) (redconfetti: the device ignores/maintains it; danielhuebert keeps it unchanged and wrote to hardware; TI Revive recomputes both). Name: offset 249, 10 ASCII. Multi dump 267 bytes, name at 13, 10 ASCII. Bank bytes: 00 edit buffer, 01-04 RAM A-D, 05-1E ROM A-Z. Manual lists ROM A-P; TI2 OS 5.1.7 answers A-Z; gearmulator counts differ per model; ROM Q-Z may time out. Device byte 10 = omni is accepted by gearmulator and used by TI Revive/Access software; 00 = ID 1. Behaviour of a unit set to another ID when addressed with 10 is verified only in the emulator. Manual vs sources: manual says a single received dump only goes to the edit buffer; redconfetti and gearmulator show a dump with bank 01-04 stores the slot. USB: redconfetti reports the TI is no standard Windows MIDI port with Access's driver, hence DIN preparation; on macOS/Linux use 'Virus TI USB Plugin I/O' / 'Virus TI Synth' (External I/O ignores SysEx). Over DIN the port name is the interface's, so portNames will not match. Not expressed: bank checksum request 39 bank -> 14 (per-slot fingerprints, RAM only); multi edit buffer request F0 00 20 33 01 dev 31 00 7F chk F7 (chk = (128-sum of bytes 1..8)&7F); arrangement request 34 00 (multi + 16 singles). Multi writing (11 01 slot) is only shown by emulator source, so multis are read-only here. Multi slot 0 is assumed from gearmulator (redconfetti documents 1-127). Bank Select values for Program Change are not documented, so no bankMap. Pacing: device answers about 1 s per single over USB; overlapping requests truncate; it may drop SysEx right after a multi dump (250 ms pause). A bank request takes up to about 2 minutes. Bank select: CC32 0..3 = RAM A..D (manual, MIDI implementation; gearmulator MC_BANKSELECTLSB); ROM banks continue at 4 (gearmulator only). Not tested on hardware."
+    }
+  },
+  "id": "access/virus-ti",
+  "images": {},
+  "manufacturer": {
+    "name": "Access",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}
