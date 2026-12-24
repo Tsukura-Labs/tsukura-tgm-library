@@ -138,7 +138,7 @@
         "timeoutMs": 3000
       },
       "ack": {
-        "header": "F0 00 01 38 {dev} 4C 34",
+        "header": "F0 00 01 38 {dev} 4C 34 01",
         "timeoutMs": 3000
       },
       "prepare": [
@@ -185,13 +185,7 @@
               "replace": "F0 00 01 38 {dev} 4C 20 00 00"
             }
           },
-          "toSlot": {
-            "prefix": {
-              "match": "F0 00 01 38 ?? 4C 20 ?? ??",
-              "replace": "F0 00 01 38 {dev} 4C 20 {slot+1:14r}"
-            }
-          },
-          "writable": true,
+          "writable": false,
           "source": 0
         },
         {
@@ -221,8 +215,14 @@
             "from": 22,
             "to": -2
           },
-          "writable": false,
-          "source": 0
+          "writable": true,
+          "source": 0,
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 01 38 ?? 4C 20 ?? ??",
+              "replace": "F0 00 01 38 {dev} 4C 20 {slot+101:14r}"
+            }
+          }
         },
         {
           "id": "songs",
@@ -266,8 +266,8 @@
         "readNames": {
           "state": "prepare",
           "areas": [
-            "presets",
             "userNumbers",
+            "presets",
             "songs"
           ],
           "prepare": [
@@ -299,8 +299,8 @@
         "readSlot": {
           "state": "prepare",
           "areas": [
-            "presets",
             "userNumbers",
+            "presets",
             "songs"
           ],
           "prepare": [
@@ -343,8 +343,8 @@
         "backupAll": {
           "state": "prepare",
           "areas": [
-            "presets",
             "userNumbers",
+            "presets",
             "songs"
           ],
           "prepare": [
@@ -365,31 +365,45 @@
           }
         },
         "writeSlot": {
-          "state": "unknown",
+          "state": "prepare",
+          "source": 0,
           "areas": [
-            "presets"
+            "userNumbers"
           ],
           "prepare": [
             "midiSysex"
           ],
-          "source": 0,
           "hint": {
-            "de": "Noch gesperrt: Ob die 100 Speicherplätze die SysEx-Nummern 1-100 oder 101-200 haben, ist am Gerät nicht geprüft.",
-            "en": "Blocked for now: whether the 100 user memories are SysEx numbers 1-100 or 101-200 has not been checked on the unit."
+            "de": "Speichert den Klang auf dem Platz und ersetzt den alten. TGM sichert ihn vorher und liest danach zurück. Am Gerät noch nicht geprüft.",
+            "en": "Stores the sound in the slot and replaces the old one. TGM backs it up first and reads the slot back afterwards. Not checked on a device yet."
           }
         },
         "writeBank": {
-          "state": "unknown",
+          "state": "prepare",
+          "source": 0,
+          "areas": [
+            "userNumbers"
+          ],
+          "prepare": [
+            "midiSysex"
+          ],
           "hint": {
-            "de": "Erst wenn die Nummerierung am Gerät geprüft ist.",
-            "en": "Only after the numbering has been checked on the unit."
+            "de": "Schreibt die Klänge der Bank einzeln nacheinander und ersetzt die alten. Am Gerät noch nicht geprüft.",
+            "en": "Writes the sounds of the bank one by one and replaces the old ones. Not checked on a device yet."
           }
         },
         "restoreAll": {
-          "state": "unknown",
+          "state": "prepare",
+          "source": 0,
+          "areas": [
+            "userNumbers"
+          ],
+          "prepare": [
+            "midiSysex"
+          ],
           "hint": {
-            "de": "Erst wenn die Nummerierung am Gerät geprüft ist.",
-            "en": "Only after the numbering has been checked on the unit."
+            "de": "Spielt die gesicherten Klänge einzeln zurück. Grundeinstellungen werden nicht geschrieben. Am Gerät noch nicht geprüft.",
+            "en": "Sends the saved sounds back one by one. Global settings are not written. Not checked on a device yet."
           }
         },
         "readParams": {
@@ -4052,5 +4066,5 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3
 }

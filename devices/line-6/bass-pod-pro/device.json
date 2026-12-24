@@ -96,6 +96,193 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "manufacturer": "00 01 0C",
+        "family": "02 00",
+        "model": "00 00",
+        "state": "auto",
+        "source": 0
+      },
+      "portNames": [],
+      "pacing": {
+        "gapMs": 100,
+        "msgDelayMs": 0,
+        "quietMs": 500,
+        "timeoutMs": 3000
+      },
+      "ack": null,
+      "prepare": [],
+      "areas": [
+        {
+          "id": "programs",
+          "name": {
+            "de": "Klänge (1A–9D)",
+            "en": "Programs (1A-9D)"
+          },
+          "kind": "sound",
+          "slots": 36,
+          "progsPerBank": 36,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 1,
+          "readVia": "request",
+          "request": "F0 00 01 0C 02 00 00 {prog} F7",
+          "reply": {
+            "header": "F0 00 01 0C 02 01 00",
+            "messages": 1,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 7,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 137,
+            "length": 16,
+            "enc": "nibbleHiLo"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 01 0C 02 01 00 ??",
+              "replace": "F0 00 01 0C 02 01 01"
+            }
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 01 0C 02 01 00 ??",
+              "replace": "F0 00 01 0C 02 01 00 {prog}"
+            }
+          },
+          "writable": true,
+          "source": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "auto",
+          "source": 0
+        },
+        "readNames": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "source": 0
+        },
+        "readCurrent": {
+          "state": "auto",
+          "request": "F0 00 01 0C 02 00 01 F7",
+          "reply": {
+            "header": "F0 00 01 0C 02 01 01",
+            "messages": 1,
+            "group": "single"
+          },
+          "source": 0
+        },
+        "readSlot": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "source": 0
+        },
+        "readBank": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "source": 0
+        },
+        "readSystem": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das Dokument beschreibt keinen Abruf der Geräteeinstellungen.",
+            "en": "The document describes no request for global settings."
+          }
+        },
+        "backupAll": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "source": 0
+        },
+        "audition": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "source": 0
+        },
+        "writeSlot": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Speichert den Klang auf dem Platz und ersetzt den alten. TGM sichert ihn vorher und liest danach zurück. Am Gerät noch nicht geprüft.",
+            "en": "Stores the sound in the slot and replaces the old one. TGM backs it up first and reads the slot back afterwards. Not checked on a device yet."
+          }
+        },
+        "writeBank": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Schreibt die Klänge der Bank einzeln nacheinander und ersetzt die alten. Am Gerät noch nicht geprüft.",
+            "en": "Writes the sounds of the bank one by one and replaces the old ones. Not checked on a device yet."
+          }
+        },
+        "restoreAll": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Spielt die gesicherten Klänge einzeln zurück. Grundeinstellungen werden nicht geschrieben. Am Gerät noch nicht geprüft.",
+            "en": "Sends the saved sounds back one by one. Global settings are not written. Not checked on a device yet."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Eine Abfrage einzelner Werte ist nicht beschrieben.",
+            "en": "No request for single values is documented."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Lage der Werte ist dokumentiert, hier aber noch keinen Reglern zugeordnet.",
+            "en": "Value positions are documented but not yet mapped to controls here."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://l6c-acdn2.line6.net/data/6/0a060b316ac34f0593e8c17a6/application/pdf/Bass%20POD%20Pro%20Sysex.pdf",
+          "title": "Line 6: Bass POD Pro Midi / Sysex Specification and Notes (2000)"
+        }
+      ],
+      "notes": "Official spec. Data 80 bytes nibbled hi/lo (160), dump version 1; name = data bytes 64-79. PC 0 = Manual, 1-36 = programs. Writing a dump with another version is ignored by the unit. Pacing values assumed. Nothing tested on hardware."
     }
   },
   "id": "line-6/bass-pod-pro",
@@ -1576,5 +1763,5 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }

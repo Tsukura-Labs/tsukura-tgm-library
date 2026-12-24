@@ -366,7 +366,7 @@
           }
         },
         "writeSlot": {
-          "state": "unknown",
+          "state": "prepare",
           "source": 0,
           "areas": [
             "userSingles"
@@ -376,12 +376,12 @@
             "dumpRx"
           ],
           "hint": {
-            "de": "Noch gesperrt: Laut Handbuch landen einzelne Klänge teils nur im Zwischenspeicher; ob sie den Platz wirklich ersetzen, ist nicht geprüft.",
-            "en": "Blocked for now: the manual says single sounds may only reach the edit buffer; whether they really replace the slot is not verified."
+            "de": "Speichert den Klang auf dem Platz und ersetzt den alten. TGM sichert ihn vorher und liest danach zurück. Am Gerät noch nicht geprüft.",
+            "en": "Stores the sound in the slot and replaces the old one. TGM backs it up first and reads the slot back afterwards. Not checked on a device yet."
           }
         },
         "writeBank": {
-          "state": "unknown",
+          "state": "prepare",
           "source": 0,
           "areas": [
             "userSingles"
@@ -391,12 +391,12 @@
             "dumpRx"
           ],
           "hint": {
-            "de": "Noch gesperrt: Die Bank geht als einzelne Klänge zum Gerät, und deren Speichern ist nicht geprüft.",
-            "en": "Blocked for now: the bank is sent as single sounds, and storing those is not verified."
+            "de": "Schreibt die Klänge der Bank einzeln nacheinander und ersetzt die alten. Am Gerät noch nicht geprüft.",
+            "en": "Writes the sounds of the bank one by one and replaces the old ones. Not checked on a device yet."
           }
         },
         "restoreAll": {
-          "state": "unknown",
+          "state": "prepare",
           "source": 0,
           "areas": [
             "userSingles"
@@ -406,8 +406,8 @@
             "dumpRx"
           ],
           "hint": {
-            "de": "Noch gesperrt: Die Klänge gehen einzeln zum Gerät, und deren Speichern ist nicht geprüft.",
-            "en": "Blocked for now: the sounds are sent one by one, and storing them is not verified."
+            "de": "Spielt die gesicherten Klänge einzeln zurück. Grundeinstellungen werden nicht geschrieben. Am Gerät noch nicht geprüft.",
+            "en": "Sends the saved sounds back one by one. Global settings are not written. Not checked on a device yet."
           }
         },
         "readParams": {
@@ -452,5 +452,5 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }
