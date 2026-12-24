@@ -124,6 +124,309 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "manufacturer": "42",
+        "family": "44 01",
+        "model": "00 00",
+        "devIdFromReply": true,
+        "devIdOffset": 48,
+        "state": "auto",
+        "source": 0
+      },
+      "portNames": [
+        "monologue"
+      ],
+      "devId": {
+        "default": 48,
+        "min": 48,
+        "max": 63
+      },
+      "pacing": {
+        "gapMs": 20,
+        "msgDelayMs": 0,
+        "quietMs": 300,
+        "timeoutMs": 3000
+      },
+      "ack": {
+        "header": "F0 42 {dev} 00 01 44 23",
+        "timeoutMs": 1000
+      },
+      "prepare": [],
+      "areas": [
+        {
+          "id": "programs",
+          "name": {
+            "de": "Programme (001-100)",
+            "en": "Programs (001-100)"
+          },
+          "kind": "sound",
+          "slots": 100,
+          "progsPerBank": 100,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 42 {dev} 00 01 44 1C {slot:14r} F7",
+          "reply": {
+            "header": "F0 42 {dev} 00 01 44 4C {slot:14r}",
+            "messages": 1,
+            "group": "single"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": true,
+          "source": 0,
+          "slotField": {
+            "offset": 7,
+            "fmt": "14r",
+            "var": "slot"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 4,
+            "length": 12,
+            "enc": "packed7",
+            "packedDataOffset": 9
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 42 ?? 00 01 44 4C ?? ??",
+              "replace": "F0 42 {dev} 00 01 44 40"
+            }
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 42 ?? 00 01 44 4C ?? ??",
+              "replace": "F0 42 {dev} 00 01 44 4C {slot:14r}"
+            }
+          }
+        },
+        {
+          "id": "userScales",
+          "name": {
+            "de": "Eigene Stimmungen / Scale (1-6)",
+            "en": "User tuning scales (1-6)"
+          },
+          "kind": "other",
+          "slots": 6,
+          "progsPerBank": 6,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 42 {dev} 00 01 44 14 {slot} F7",
+          "reply": {
+            "header": "F0 42 {dev} 00 01 44 44 {slot}",
+            "messages": 1,
+            "group": "single"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": true,
+          "source": 0,
+          "toSlot": {
+            "prefix": {
+              "match": "F0 42 ?? 00 01 44 44 ??",
+              "replace": "F0 42 {dev} 00 01 44 44 {slot}"
+            }
+          }
+        },
+        {
+          "id": "userOctaves",
+          "name": {
+            "de": "Eigene Stimmungen / Octave (1-6)",
+            "en": "User tuning octaves (1-6)"
+          },
+          "kind": "other",
+          "slots": 6,
+          "progsPerBank": 6,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 42 {dev} 00 01 44 15 {slot} F7",
+          "reply": {
+            "header": "F0 42 {dev} 00 01 44 45 {slot}",
+            "messages": 1,
+            "group": "single"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": true,
+          "source": 0,
+          "toSlot": {
+            "prefix": {
+              "match": "F0 42 ?? 00 01 44 45 ??",
+              "replace": "F0 42 {dev} 00 01 44 45 {slot}"
+            }
+          }
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "auto",
+          "source": 0
+        },
+        "readNames": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Eine reine Namensliste gibt es nicht: TGM liest die 100 Programme einzeln und nimmt die Namen daraus. Über MIDI-DIN muss am Gerät MIDI Route auf USB+MIDI stehen.",
+            "en": "There is no names-only list: TGM reads the 100 programs one by one and takes the names from them. Over DIN MIDI, set MIDI Route on the device to USB+MIDI."
+          },
+          "source": 0
+        },
+        "readCurrent": {
+          "state": "auto",
+          "request": "F0 42 {dev} 00 01 44 10 F7",
+          "reply": {
+            "header": "F0 42 {dev} 00 01 44 40",
+            "messages": 1,
+            "group": "single"
+          },
+          "source": 0
+        },
+        "readSlot": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "source": 0
+        },
+        "readBank": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Keine Bank-Abfrage: TGM liest die 100 Programme einzeln nacheinander.",
+            "en": "No bank request: TGM reads the 100 programs one by one."
+          },
+          "source": 0
+        },
+        "readSystem": {
+          "state": "auto",
+          "request": "F0 42 {dev} 00 01 44 0E F7",
+          "reply": {
+            "header": "F0 42 {dev} 00 01 44 51",
+            "messages": 1,
+            "group": "single"
+          },
+          "source": 0
+        },
+        "backupAll": {
+          "state": "auto",
+          "areas": [
+            "programs",
+            "userScales",
+            "userOctaves"
+          ],
+          "hint": {
+            "de": "Liest Programme und eigene Stimmungen einzeln, dazu die Global-Daten. Alternativ am Gerät: GLOBAL-Modus, ALL DUMP (USB oder MIDI), dann WRITE.",
+            "en": "Reads programs and user tunings one by one, plus global data. Alternatively on the device: GLOBAL mode, ALL DUMP (USB or MIDI), then WRITE."
+          },
+          "source": 0
+        },
+        "audition": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Das Programm geht nur in den Arbeitsspeicher; gespeichert wird nichts.",
+            "en": "The program goes into the edit buffer only; nothing is stored."
+          },
+          "source": 0
+        },
+        "writeSlot": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Speichert direkt im Gerät und überschreibt den Platz.",
+            "en": "Stores directly in the device and overwrites the slot."
+          },
+          "source": 0
+        },
+        "writeBank": {
+          "state": "auto",
+          "areas": [
+            "programs"
+          ],
+          "hint": {
+            "de": "Schreibt 100 Programme nacheinander und überschreibt alle Plätze.",
+            "en": "Writes 100 programs in a row and overwrites all slots."
+          },
+          "source": 0
+        },
+        "restoreAll": {
+          "state": "auto",
+          "areas": [
+            "programs",
+            "userScales",
+            "userOctaves"
+          ],
+          "hint": {
+            "de": "Schreibt Programme und Stimmungen zurück. Die Global-Daten werden nicht automatisch zurückgespielt.",
+            "en": "Writes programs and tunings back. Global data is not restored automatically."
+          },
+          "source": 0
+        },
+        "readParams": {
+          "state": "none",
+          "hint": {
+            "de": "Einzelne Reglerwerte kann TGM nicht abfragen; sie stehen im Programm-Dump.",
+            "en": "TGM cannot request single knob values; they are inside the program dump."
+          },
+          "source": 0
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der Aufbau der Programmdaten ist von Korg beschrieben, die Werte sind aber noch nicht in diesem Profil eingetragen.",
+            "en": "Korg documents the program data layout, but the values are not yet entered in this profile."
+          },
+          "source": 0
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://cdn.korg.com/us/support/download/files/16ee9047b932f624ed640d98940ff798.txt",
+          "title": "KORG monologue MIDI Implementation, Revision 1.00 (2019.02.19)"
+        },
+        {
+          "url": "https://github.com/julzelements/monologue-midi/blob/HEAD/docs/korg%20monologue%20manual.pdf",
+          "title": "KORG monologue Owner's Manual (copy in julzelements/monologue-midi): Program Dump, All Dump, MIDI Route"
+        },
+        {
+          "url": "https://github.com/Windfisch/monologue-extract/blob/HEAD/monologue_extract.py",
+          "title": "Windfisch/monologue-extract: dump lengths 520/522, PROG marker, name position, 40/4C conversion"
+        }
+      ],
+      "notes": "Official Korg MIDI Implementation 1.00; no firmware version is stated there. Program data 448 bytes -> 512 (7-in-8, MSB byte first): current dump (40) is 520 bytes, program dump (4C) 522 bytes (confirmed by monologue-extract). Name: unpacked offset 4..15, 12 ASCII chars, after 'PROG'; packed data starts at message offset 9 (7 in the 40 dump). Program number: one byte 0..99 plus a reserved 00 (written here as 14r). The document calls it 'LSB bit 7~0' in the request and 'bit 6~0' in the dump. The document text for 44/45 says 'Receive Func=1C' for user scales; the function table gives request 14 (scale) and 15 (octave), used here. Sections (8), (10-2) are headed 'USER SCALE' although they describe the user octave (15/45). The search device reply mentions a 'SystemEx' MIDI filter, but no such setting exists in the global table or manual. Scale 384 bytes, octave 36 bytes, not 7-in-8 packed. Global 96 -> 110 bytes. Identity reply F0 7E 0g 06 02 42 44 01 00 00 ... (SysEx device byte 30+g). Device replies 23 ok, 24 error, 26 format error.  The port name 'monologue' is the product name, not quoted from a driver document. Sequence data is part of the program dump."
     }
   },
   "id": "korg/monologue",
@@ -2056,5 +2359,5 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }
