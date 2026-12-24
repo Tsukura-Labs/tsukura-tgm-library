@@ -1,0 +1,332 @@
+{
+  "authors": [],
+  "banks": [
+    {
+      "lsb": 5,
+      "msb": -1,
+      "name": "Bank A",
+      "uuid": "de0d17460a7e4537b08d8e20a23b6b8d"
+    },
+    {
+      "lsb": 6,
+      "msb": -1,
+      "name": "Bank B",
+      "uuid": "8269fc8c45094584a636d2c61aff8e3d"
+    },
+    {
+      "lsb": 7,
+      "msb": -1,
+      "name": "Bank C",
+      "uuid": "6359ea4eb83d4a54882e26b47122601c"
+    },
+    {
+      "lsb": 8,
+      "msb": -1,
+      "name": "Bank D",
+      "uuid": "26d928c4e7c2414db56938b5392ffdd1"
+    }
+  ],
+  "description": "Source: Novation Supernova II keyboard manual (OS 2.0) and third-party beta code from KnobKraft-orm; not tested on hardware (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Supernova II",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Novation Supernova II, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "ec1ed48d52894e7da1d632bdb9db1c93",
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "state": "unknown",
+        "hint": {
+          "de": "Keine Quelle belegt eine Geräteabfrage; das Gerät von Hand wählen.",
+          "en": "No source documents an identity reply; choose the device by hand."
+        }
+      },
+      "portNames": [],
+      "devId": {
+        "default": 0,
+        "min": 0,
+        "max": 15
+      },
+      "pacing": {
+        "gapMs": 150,
+        "msgDelayMs": 150,
+        "quietMs": 500,
+        "timeoutMs": 3000
+      },
+      "ack": null,
+      "prepare": [
+        {
+          "id": "memProtectOff",
+          "source": 1,
+          "text": {
+            "de": "Am Supernova II: Global-Menü, Seite 7, 'Memory Protect' auf Off stellen; mit 'Write' dauerhaft speichern.",
+            "en": "On the Supernova II: Global menu, page 7, set 'Memory Protect' to Off; press 'Write' to keep it."
+          }
+        },
+        {
+          "id": "sysexRx",
+          "source": 1,
+          "text": {
+            "de": "Im Global-Menü 'Sysex reception' auf 'Normal (Rx as sent)' stellen. Der globale MIDI-Kanal muss zu dem passen, mit dem der Klang gesichert wurde.",
+            "en": "In the Global menu set 'Sysex reception' to 'Normal (Rx as sent)'. The global MIDI channel must match the one the sound was saved with."
+          }
+        }
+      ],
+      "areas": [
+        {
+          "id": "programsAD",
+          "name": {
+            "de": "Klänge (Bank A-D)",
+            "en": "Programs (banks A-D)"
+          },
+          "kind": "sound",
+          "slots": 512,
+          "progsPerBank": 128,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": 5
+            },
+            {
+              "msb": -1,
+              "lsb": 6
+            },
+            {
+              "msb": -1,
+              "lsb": 7
+            },
+            {
+              "msb": -1,
+              "lsb": 8
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 00 20 29 01 20 7F 13 {bank+5} {prog} F7",
+          "reply": {
+            "header": "F0 00 20 29 01",
+            "messages": 1,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 9,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "bankField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "bank",
+            "add": 5
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 10,
+            "length": 16,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "toSlot": {
+            "fields": [
+              {
+                "offset": 8,
+                "fmt": "b7",
+                "var": "bank",
+                "add": 5
+              },
+              {
+                "offset": 9,
+                "fmt": "b7",
+                "var": "prog"
+              }
+            ]
+          },
+          "writable": true,
+          "source": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine belegte Geräteabfrage.",
+            "en": "No documented identity request."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "programsAD"
+          ],
+          "hint": {
+            "de": "TGM liest jeden Klang ganz und entnimmt den Namen. Nur Bank A-D; der Abruf stammt aus fremdem Code (Beta) und ist am Gerät noch nicht geprüft.",
+            "en": "TGM reads each program and takes the name from it. Banks A-D only; the request comes from third-party beta code and is not verified on hardware."
+          }
+        },
+        "readCurrent": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Liest den Klang im Bearbeitungsspeicher (Program-Modus). Noch nicht am Supernova II geprüft.",
+            "en": "Reads the edit buffer (Program mode). Not yet verified on a Supernova II."
+          },
+          "request": "F0 00 20 29 01 20 7F 13 09 00 F7",
+          "reply": {
+            "header": "F0 00 20 29 01",
+            "messages": 1,
+            "group": "single"
+          }
+        },
+        "readSlot": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "programsAD"
+          ],
+          "hint": {
+            "de": "Einzelabruf je Platz, Bank A-D. Für Bank E-H ist kein Abrufcode belegt (am Gerät von Hand senden).",
+            "en": "One request per slot, banks A-D. No request code is documented for banks E-H (send them from the device)."
+          }
+        },
+        "readBank": {
+          "state": "manual",
+          "source": 1,
+          "areas": [
+            "programsAD"
+          ],
+          "hint": {
+            "de": "Am Gerät: Global-Menü, Seite 'Sysex transmission', z. B. 'Program bank A' wählen und die MIDI-Taste (Part Edit) drücken. Geht auch für Bank E-H.",
+            "en": "On the device: Global menu, page 'Sysex transmission', choose e.g. 'Program bank A' and press the MIDI button (Part Edit). Also works for banks E-H."
+          }
+        },
+        "readSystem": {
+          "state": "manual",
+          "source": 1,
+          "hint": {
+            "de": "Am Gerät: 'Sysex transmission' auf 'Global parameters' und MIDI-Taste drücken. Ein Abrufbefehl ist nicht belegt.",
+            "en": "On the device: set 'Sysex transmission' to 'Global parameters' and press the MIDI button. No request command is documented."
+          }
+        },
+        "backupAll": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "programsAD"
+          ],
+          "hint": {
+            "de": "Sichert nur die Klänge der Bänke A-D. Für alles: am Gerät 'Total data' senden (Bänke E-H, Performances, Drum Maps, Muster, Global).",
+            "en": "Backs up only banks A-D. For everything send 'Total data' from the device (banks E-H, performances, drum maps, patterns, globals)."
+          }
+        },
+        "audition": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der Umbau eines gespeicherten Klangs in den Bearbeitungsspeicher lässt sich im Profil noch nicht ausdrücken (Modell-Byte muss erhalten bleiben).",
+            "en": "Turning a stored program into an edit buffer dump cannot be expressed in this profile yet (the model byte must be kept)."
+          }
+        },
+        "writeSlot": {
+          "state": "unknown",
+          "source": 0,
+          "areas": [
+            "programsAD"
+          ],
+          "prepare": [
+            "memProtectOff",
+            "sysexRx"
+          ],
+          "hint": {
+            "de": "Noch gesperrt: Das Schreibformat stammt nur aus fremdem Beta-Code und ist nicht am Gerät geprüft.",
+            "en": "Blocked for now: the write format comes only from third-party beta code and is untested on hardware."
+          }
+        },
+        "writeBank": {
+          "state": "unknown",
+          "source": 0,
+          "areas": [
+            "programsAD"
+          ],
+          "prepare": [
+            "memProtectOff",
+            "sysexRx"
+          ],
+          "hint": {
+            "de": "Noch gesperrt: Das Schreibformat stammt nur aus fremdem Beta-Code und ist nicht am Gerät geprüft.",
+            "en": "Blocked for now: the write format comes only from third-party beta code and is untested on hardware."
+          }
+        },
+        "restoreAll": {
+          "state": "unknown",
+          "source": 0,
+          "areas": [
+            "programsAD"
+          ],
+          "prepare": [
+            "memProtectOff",
+            "sysexRx"
+          ],
+          "hint": {
+            "de": "Noch gesperrt: Das Schreibformat stammt nur aus fremdem Beta-Code und ist nicht am Gerät geprüft.",
+            "en": "Blocked for now: the write format comes only from third-party beta code and is untested on hardware."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine belegte Abfrage einzelner Werte.",
+            "en": "No documented request for single values."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Aufbau des Klang-Dumps ist nicht dokumentiert.",
+            "en": "The layout of the program dump is not documented."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://github.com/christofmuc/KnobKraft-orm/blob/a4d27ec2a91acf3caa001139d1f09bbaa82a1679/adaptations/Novation_Supernova.py",
+          "title": "KnobKraft-orm PR 537 (open, beta): Novation_Supernova.py and testData dumps"
+        },
+        {
+          "url": "https://synth.market/media/shop_items_docs/Novation_Supernova_2_Keyboard_Manual_os20.pdf",
+          "title": "Novation Supernova II Keyboard manual (OS 2.0): Global menu SysEx transmission/reception, memory protect, bank select values"
+        }
+      ],
+      "notes": "No manufacturer SysEx specification found. Requests: F0 00 20 29 01 20 7F 13 <location> <prog> F7; location 05-08 = program banks A-D, 09 = edit buffer (so banks E-H cannot simply continue at 09: their request codes are unknown). Replies: program dump 297 bytes (type 02 at byte 7, location byte 8, program byte 9, name 16 at 10), edit buffer 296 bytes (type 00, name at 9), no checksum. Byte 5 = model (20-24 accepted by KnobKraft; test dumps use 20 and 21, which unit sends what is not documented), byte 6 = channel/device. Test dumps are real captures (Nova preset banks A+B), request behaviour on a Supernova II untested. Manual is for the keyboard version. Missing profile capability: REWRITE prefix.replace cannot copy '??' bytes from the match (needed for audition: keep model byte, set type 00 location 09, drop program byte)."
+    }
+  },
+  "id": "novation/supernova-ii",
+  "images": {},
+  "manufacturer": {
+    "name": "Novation",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

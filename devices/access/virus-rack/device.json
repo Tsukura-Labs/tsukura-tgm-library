@@ -1,0 +1,456 @@
+{
+  "authors": [],
+  "banks": [
+    {
+      "lsb": 0,
+      "msb": -1,
+      "name": "RAM A",
+      "uuid": "e227681a0e2f4dd4b6cf81567019939f"
+    },
+    {
+      "lsb": 1,
+      "msb": -1,
+      "name": "RAM B",
+      "uuid": "42a16a19c41f4919a7e45dadf351867d"
+    },
+    {
+      "lsb": 2,
+      "msb": -1,
+      "name": "ROM C",
+      "uuid": "2a42a17f9c3d4b3f86b80966e4a54e5a"
+    },
+    {
+      "lsb": 3,
+      "msb": -1,
+      "name": "ROM D",
+      "uuid": "7d6dfa36156f4a3d98f1bdf3a5591249"
+    }
+  ],
+  "description": "Source: Access Virus Rack owner's manual and Virus MIDI System Exclusive Implementation (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Virus Rack",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Access Virus Rack, 1.0, Tsukura Labs",
+    "sysexDeviceId": 16,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "ab983d96681b47ef831bc802571cd2bc",
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "state": "unknown",
+        "hint": {
+          "de": "Die allgemeine Geräteabfrage ist nicht dokumentiert; das Gerät von Hand wählen.",
+          "en": "The universal device inquiry is not documented; choose the device by hand."
+        }
+      },
+      "portNames": [],
+      "devId": {
+        "default": 16,
+        "min": 0,
+        "max": 16
+      },
+      "pacing": {
+        "gapMs": 100,
+        "msgDelayMs": 150,
+        "quietMs": 1000,
+        "timeoutMs": 4000
+      },
+      "ack": null,
+      "prepare": [
+        {
+          "id": "memProtectOff",
+          "source": 0,
+          "text": {
+            "de": "Am Virus im SYSTEM-Menü 'MemProtect' auf Off stellen.",
+            "en": "On the Virus, in the SYSTEM menu, set 'MemProtect' to Off."
+          }
+        },
+        {
+          "id": "dumpRx",
+          "source": 0,
+          "text": {
+            "de": "Am Virus: CTRL-Menü, 'MIDI DUMP RX' auf Enable stellen (nicht Disable, Verify oder Force).",
+            "en": "On the Virus: CTRL menu, set 'MIDI DUMP RX' to Enable (not Disable, Verify or Force)."
+          }
+        }
+      ],
+      "areas": [
+        {
+          "id": "userSingles",
+          "name": {
+            "de": "Eigene Klänge (RAM A-B)",
+            "en": "User singles (RAM A-B)"
+          },
+          "kind": "sound",
+          "slots": 256,
+          "progsPerBank": 128,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": 0
+            },
+            {
+              "msb": -1,
+              "lsb": 1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 00 20 33 01 {dev} 30 {bank+1} {prog} F7",
+          "bankRequest": "F0 00 20 33 01 {dev} 32 {bank+1} F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+1}",
+            "messages": 1,
+            "group": "single"
+          },
+          "bankReply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+1}",
+            "messages": 128,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "bankField": {
+            "offset": 7,
+            "fmt": "b7",
+            "var": "bank",
+            "add": 1
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 249,
+            "length": 10,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 5,
+            "to": -2
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 20 33 01 ?? 10 ?? ??",
+              "replace": "F0 00 20 33 01 {dev} 10 00 40"
+            }
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 20 33 01 ?? 10 ?? ??",
+              "replace": "F0 00 20 33 01 {dev} 10 {bank+1} {prog}"
+            }
+          },
+          "writable": true,
+          "source": 1
+        },
+        {
+          "id": "romSingles",
+          "name": {
+            "de": "Werksklänge (ROM C-D)",
+            "en": "Factory singles (ROM C-D)"
+          },
+          "kind": "sound",
+          "slots": 256,
+          "progsPerBank": 128,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": 2
+            },
+            {
+              "msb": -1,
+              "lsb": 3
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 00 20 33 01 {dev} 30 {bank+3} {prog} F7",
+          "bankRequest": "F0 00 20 33 01 {dev} 32 {bank+3} F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+3}",
+            "messages": 1,
+            "group": "single"
+          },
+          "bankReply": {
+            "header": "F0 00 20 33 01 {dev} 10 {bank+3}",
+            "messages": 128,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "bankField": {
+            "offset": 7,
+            "fmt": "b7",
+            "var": "bank",
+            "add": 3
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 249,
+            "length": 10,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 5,
+            "to": -2
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 20 33 01 ?? 10 ?? ??",
+              "replace": "F0 00 20 33 01 {dev} 10 00 40"
+            }
+          },
+          "writable": false,
+          "source": 1
+        },
+        {
+          "id": "multis",
+          "name": {
+            "de": "Multis",
+            "en": "Multis"
+          },
+          "kind": "multi",
+          "slots": 128,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "request": "F0 00 20 33 01 {dev} 31 01 {prog} F7",
+          "bankRequest": "F0 00 20 33 01 {dev} 33 01 F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 11 01",
+            "messages": 1,
+            "group": "single"
+          },
+          "bankReply": {
+            "header": "F0 00 20 33 01 {dev} 11 01",
+            "messages": 128,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 8,
+            "fmt": "b7",
+            "var": "prog"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 13,
+            "length": 10,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 5,
+            "to": -2
+          },
+          "writable": false,
+          "source": 1
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine Quelle belegt die Antwort auf die allgemeine Geräteabfrage.",
+            "en": "No source documents a reply to the universal device inquiry."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "source": 1,
+          "areas": [
+            "userSingles",
+            "romSingles",
+            "multis"
+          ],
+          "hint": {
+            "de": "Keine reine Namensliste: TGM liest Klänge und Multis ganz und entnimmt den Namen.",
+            "en": "No names-only list: TGM reads sounds and multis completely and takes the name from them."
+          }
+        },
+        "readCurrent": {
+          "state": "auto",
+          "source": 1,
+          "hint": {
+            "de": "Holt den Klang aus dem Single-Bearbeitungsspeicher (auch ungespeichert). Im Multi-Modus ist das nicht der Klang der Parts.",
+            "en": "Fetches the Single mode edit buffer (also unsaved). In Multi mode this is not the sound of the parts."
+          },
+          "request": "F0 00 20 33 01 {dev} 30 00 40 F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 10 00",
+            "messages": 1,
+            "group": "single"
+          }
+        },
+        "readSlot": {
+          "state": "auto",
+          "source": 1,
+          "areas": [
+            "userSingles",
+            "romSingles",
+            "multis"
+          ],
+          "hint": {
+            "de": "Ein Klang oder Multi je Abfrage. Antwortet der Virus nicht, seine Device ID im MIDI-Menü auf Omni stellen.",
+            "en": "One sound or multi per request. If the Virus does not answer, set its Device ID in the MIDI menu to Omni."
+          }
+        },
+        "readBank": {
+          "state": "auto",
+          "source": 1,
+          "areas": [
+            "userSingles",
+            "romSingles",
+            "multis"
+          ],
+          "hint": {
+            "de": "Eine Bank (128) kommt auf eine Abfrage.",
+            "en": "One bank (128) comes from one request."
+          }
+        },
+        "readSystem": {
+          "state": "auto",
+          "source": 2,
+          "hint": {
+            "de": "Holt die globalen Einstellungen. Die Abfrage steht im Handbuch, der Aufbau der Antwort nur in fremdem Code.",
+            "en": "Fetches the global settings. The request is in the manual, the reply format only in third-party code."
+          },
+          "request": "F0 00 20 33 01 {dev} 35 F7",
+          "reply": {
+            "header": "F0 00 20 33 01 {dev} 12",
+            "messages": 1,
+            "group": "single"
+          }
+        },
+        "backupAll": {
+          "state": "auto",
+          "source": 1,
+          "areas": [
+            "userSingles",
+            "multis"
+          ],
+          "hint": {
+            "de": "Sichert RAM A-B, die 128 Multis und die globalen Einstellungen.",
+            "en": "Backs up RAM A-B, the 128 multis and the global settings."
+          }
+        },
+        "audition": {
+          "state": "auto",
+          "source": 1,
+          "areas": [
+            "userSingles",
+            "romSingles"
+          ],
+          "hint": {
+            "de": "Schickt den Klang in den Single-Bearbeitungsspeicher, ohne zu speichern. Am Gerät den Single-Modus wählen.",
+            "en": "Sends the sound to the Single mode edit buffer without storing. Select Single mode on the device."
+          }
+        },
+        "writeSlot": {
+          "state": "unknown",
+          "source": 0,
+          "areas": [
+            "userSingles"
+          ],
+          "prepare": [
+            "memProtectOff",
+            "dumpRx"
+          ],
+          "hint": {
+            "de": "Noch gesperrt: Laut Handbuch landen einzelne Klänge teils nur im Zwischenspeicher; ob sie den Platz wirklich ersetzen, ist nicht geprüft.",
+            "en": "Blocked for now: the manual says single sounds may only reach the edit buffer; whether they really replace the slot is not verified."
+          }
+        },
+        "writeBank": {
+          "state": "unknown",
+          "source": 0,
+          "areas": [
+            "userSingles"
+          ],
+          "prepare": [
+            "memProtectOff",
+            "dumpRx"
+          ],
+          "hint": {
+            "de": "Noch gesperrt: Die Bank geht als einzelne Klänge zum Gerät, und deren Speichern ist nicht geprüft.",
+            "en": "Blocked for now: the bank is sent as single sounds, and storing those is not verified."
+          }
+        },
+        "restoreAll": {
+          "state": "unknown",
+          "source": 0,
+          "areas": [
+            "userSingles"
+          ],
+          "prepare": [
+            "memProtectOff",
+            "dumpRx"
+          ],
+          "hint": {
+            "de": "Noch gesperrt: Die Klänge gehen einzeln zum Gerät, und deren Speichern ist nicht geprüft.",
+            "en": "Blocked for now: the sounds are sent one by one, and storing them is not verified."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine belegte Abfrage einzelner Werte.",
+            "en": "No documented request for single values."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der Aufbau (Seite A und B) ist dokumentiert, in diesem Profil aber noch nicht eingetragen.",
+            "en": "The layout (pages A and B) is documented but not entered in this profile yet."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://www.polynominal.com/Access-virus-rack-classic/access-virus-rack-classic.pdf",
+          "title": "Access Virus Rack owner's manual (2001): banks, MIDI Dump TX/RX, MemProtect, SysEx implementation"
+        },
+        {
+          "url": "http://www.waf80.de/virus/sysex.html",
+          "title": "Copy of Access' Virus MIDI System Exclusive Implementation (1999): requests, dump format, checksum, name positions"
+        },
+        {
+          "url": "https://github.com/christofmuc/KnobKraft-orm/blob/master/synths/access-virus/Virus.cpp",
+          "title": "KnobKraft-orm Virus.cpp (Virus B): global dump reply command 12, 8 banks, edit buffer 7F on Virus C"
+        }
+      ],
+      "notes": "Original Virus Rack: 512 singles (RAM A-B, ROM C-D), 128 multis. Protocol F0 00 20 33 01 <dev> <cmd>: single dump 267 bytes, 256 data bytes, checksum = sum(bytes 5..264) & 7F, name at 249 (10); multi name at 13 (10). dev 00-0F individual, 10 omni. Same message set is printed for Virus A (1999 document) and in the Virus B OS4 manual (https://www.deepsonic.ch/deep/docs_manuals/access_virus_b_os4_manual.pdf, banks 01-04 there). KnobKraft uses banks 01-08 for Virus B, so later OS/models have more ROM banks (05-08 not in this profile). Virus C: no manufacturer SysEx document read; only KnobKraft's remark that the edit buffer may answer with program 7F. Not tested on hardware."
+    }
+  },
+  "id": "access/virus-rack",
+  "images": {},
+  "manufacturer": {
+    "name": "Access",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

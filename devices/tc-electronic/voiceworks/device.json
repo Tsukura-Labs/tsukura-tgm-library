@@ -112,6 +112,314 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "state": "unknown",
+        "hint": {
+          "de": "Das SysEx-Dokument beschreibt keine Geräteabfrage; das Gerät von Hand wählen.",
+          "en": "The SysEx document describes no device inquiry; select the device by hand."
+        }
+      },
+      "portNames": [
+        "VoiceWorks"
+      ],
+      "devId": {
+        "default": 0,
+        "min": 0,
+        "max": 127
+      },
+      "pacing": {
+        "gapMs": 100,
+        "msgDelayMs": 0,
+        "quietMs": 500,
+        "timeoutMs": 3000
+      },
+      "ack": {
+        "header": "F0 00 01 38 {dev} 4C 34",
+        "timeoutMs": 3000
+      },
+      "prepare": [
+        {
+          "id": "midiSysex",
+          "source": 1,
+          "text": {
+            "de": "MIDI IN und OUT verbinden. Die SysEx-Geräte-ID am Gerät muss zur ID in TGM passen (Werk: 0).",
+            "en": "Connect MIDI IN and OUT. The SysEx device ID on the unit must match the ID in TGM (factory: 0)."
+          }
+        }
+      ],
+      "areas": [
+        {
+          "id": "presets",
+          "name": {
+            "de": "Presets (SysEx-Nummern 1-100)",
+            "en": "Presets (SysEx numbers 1-100)"
+          },
+          "kind": "sound",
+          "slots": 100,
+          "progsPerBank": 100,
+          "readVia": "request",
+          "request": "F0 00 01 38 {dev} 4C 45 {slot+1:14r} F7",
+          "reply": {
+            "header": "F0 00 01 38 {dev} 4C 20 {slot+1:14r}",
+            "messages": 1,
+            "group": "single"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 9,
+            "length": 12,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 22,
+            "to": -2
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 01 38 ?? 4C 20 ?? ??",
+              "replace": "F0 00 01 38 {dev} 4C 20 00 00"
+            }
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 01 38 ?? 4C 20 ?? ??",
+              "replace": "F0 00 01 38 {dev} 4C 20 {slot+1:14r}"
+            }
+          },
+          "writable": true,
+          "source": 0
+        },
+        {
+          "id": "userNumbers",
+          "name": {
+            "de": "Presets (SysEx-Nummern 101-200)",
+            "en": "Presets (SysEx numbers 101-200)"
+          },
+          "kind": "sound",
+          "slots": 100,
+          "progsPerBank": 100,
+          "readVia": "request",
+          "request": "F0 00 01 38 {dev} 4C 45 {slot+101:14r} F7",
+          "reply": {
+            "header": "F0 00 01 38 {dev} 4C 20 {slot+101:14r}",
+            "messages": 1,
+            "group": "single"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 9,
+            "length": 12,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 22,
+            "to": -2
+          },
+          "writable": false,
+          "source": 0
+        },
+        {
+          "id": "songs",
+          "name": {
+            "de": "Songs",
+            "en": "Songs"
+          },
+          "kind": "other",
+          "slots": 50,
+          "progsPerBank": 50,
+          "readVia": "request",
+          "request": "F0 00 01 38 {dev} 4C 14 {slot} F7",
+          "reply": {
+            "header": "F0 00 01 38 {dev} 4C 12 {slot}",
+            "messages": 1,
+            "group": "single"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 8,
+            "length": 16,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 24,
+            "to": -2
+          },
+          "writable": false,
+          "source": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine Geräteabfrage dokumentiert.",
+            "en": "No device inquiry documented."
+          }
+        },
+        "readNames": {
+          "state": "prepare",
+          "areas": [
+            "presets",
+            "userNumbers",
+            "songs"
+          ],
+          "prepare": [
+            "midiSysex"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Keine reine Namensliste: TGM liest jedes Preset einzeln (Name 12 Zeichen). Welcher Nummernbereich belegt ist, am Gerät prüfen.",
+            "en": "No names-only list: TGM reads each preset (12-character name). Check on the unit which number range is used."
+          }
+        },
+        "readCurrent": {
+          "state": "prepare",
+          "prepare": [
+            "midiSysex"
+          ],
+          "request": "F0 00 01 38 {dev} 4C 45 00 00 F7",
+          "reply": {
+            "header": "F0 00 01 38 {dev} 4C 20 00 00",
+            "messages": 1,
+            "group": "single"
+          },
+          "source": 0,
+          "hint": {
+            "de": "Preset-Nummer 0 ist laut SysEx-Dokument das gerade bearbeitete Preset.",
+            "en": "According to the SysEx document, preset number 0 is the currently edited preset."
+          }
+        },
+        "readSlot": {
+          "state": "prepare",
+          "areas": [
+            "presets",
+            "userNumbers",
+            "songs"
+          ],
+          "prepare": [
+            "midiSysex"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Ein Preset oder Song je Abfrage.",
+            "en": "One preset or song per request."
+          }
+        },
+        "readBank": {
+          "state": "manual",
+          "areas": [
+            "presets"
+          ],
+          "source": 1,
+          "hint": {
+            "de": "Am Gerät: SETUP drücken, zu MIDIDump drehen, mit dem Datenrad Preset, Song oder Setup wählen, ENTER drücken.",
+            "en": "On the unit: press SETUP, scroll to MIDIDump, choose preset, song or setup with the data wheel, press ENTER."
+          }
+        },
+        "readSystem": {
+          "state": "prepare",
+          "prepare": [
+            "midiSysex"
+          ],
+          "request": "F0 00 01 38 {dev} 4C 15 00 F7",
+          "reply": {
+            "header": "F0 00 01 38 {dev} 4C 13",
+            "messages": 1,
+            "group": "single"
+          },
+          "source": 0,
+          "hint": {
+            "de": "TGM holt die Geräteeinstellungen (Setup).",
+            "en": "TGM fetches the setup settings."
+          }
+        },
+        "backupAll": {
+          "state": "prepare",
+          "areas": [
+            "presets",
+            "userNumbers",
+            "songs"
+          ],
+          "prepare": [
+            "midiSysex"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Presets, Songs und Setup einzeln. Alternativ am Gerät MIDIDump nutzen.",
+            "en": "Presets, songs and setup one by one. Alternatively use MIDIDump on the unit."
+          }
+        },
+        "audition": {
+          "state": "unknown",
+          "source": 1,
+          "hint": {
+            "de": "Widerspruch: Laut SysEx-Dokument ist Nummer 0 das bearbeitete Preset, laut Handbuch landen Dumps nur in gespeicherten Presets.",
+            "en": "Conflict: the SysEx document calls number 0 the edited preset, the manual says dumps only go to stored presets."
+          }
+        },
+        "writeSlot": {
+          "state": "unknown",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiSysex"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Noch gesperrt: Ob die 100 Speicherplätze die SysEx-Nummern 1-100 oder 101-200 haben, ist am Gerät nicht geprüft.",
+            "en": "Blocked for now: whether the 100 user memories are SysEx numbers 1-100 or 101-200 has not been checked on the unit."
+          }
+        },
+        "writeBank": {
+          "state": "unknown",
+          "hint": {
+            "de": "Erst wenn die Nummerierung am Gerät geprüft ist.",
+            "en": "Only after the numbering has been checked on the unit."
+          }
+        },
+        "restoreAll": {
+          "state": "unknown",
+          "hint": {
+            "de": "Erst wenn die Nummerierung am Gerät geprüft ist.",
+            "en": "Only after the numbering has been checked on the unit."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "source": 0,
+          "hint": {
+            "de": "Es gibt eine Einzelwert-Abfrage (Nachricht 47); sie ist hier noch nicht den Reglern zugeordnet.",
+            "en": "A single parameter request (message 47) exists; it is not yet mapped to controls here."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Werte im Preset sind gepackt (4 Bytes je 24 Bit) und hier nicht abgebildet.",
+            "en": "Values in a preset are packed (4 bytes per 24 bits) and not mapped here."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://www.manualsdir.com/manuals/713358/tc-helicon-voiceworks-sysex-manual.html",
+          "title": "TC-Helicon VoiceWorks MIDI System Exclusive (manufacturer document, pages 1-7): header, message IDs, preset number, preset/song/setup data, checksum"
+        },
+        {
+          "url": "https://www.manualslib.com/manual/640024/Tc-Helicon-Voiceworks.html?page=14",
+          "title": "VoiceWorks user manual, pages 14, 15 and 23: 100 stored presets, MIDIDump, dumps go to and from stored presets"
+        }
+      ],
+      "notes": "All IDs are hex (stated in the document). Preset data: 396-byte message, number LSB first at offset 7, 12-char name at 9, packed data 22..393, checksum 394. Unverified: VoiceWorks Plus (model byte 4C assumed, no Plus SysEx document found); which SysEx number range holds the 100 stored presets (document: factory n, user 100+n, 0 = edited); identity; dump behaviour into number 0."
     }
   },
   "id": "tc-electronic/voiceworks",
@@ -3744,5 +4052,5 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }

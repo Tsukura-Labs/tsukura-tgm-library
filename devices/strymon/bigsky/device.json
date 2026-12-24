@@ -116,6 +116,282 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "manufacturer": "00 01 55",
+        "family": "12 00",
+        "model": "03 00",
+        "state": "auto",
+        "source": 0,
+        "hint": {
+          "de": "TGM erkennt den BigSky über die allgemeine Geräteabfrage.",
+          "en": "TGM recognizes the BigSky with the standard device inquiry."
+        }
+      },
+      "portNames": [
+        "BigSky"
+      ],
+      "devId": {
+        "default": 0,
+        "min": 0,
+        "max": 0
+      },
+      "pacing": {
+        "gapMs": 60,
+        "msgDelayMs": 0,
+        "quietMs": 400,
+        "timeoutMs": 3000
+      },
+      "ack": {
+        "header": "F0 00 01 55 12 03",
+        "timeoutMs": 800
+      },
+      "prepare": [
+        {
+          "id": "midiCables",
+          "source": 2,
+          "text": {
+            "de": "BigSky mit beiden MIDI-Kabeln an ein MIDI-Interface anschließen: Interface OUT an MIDI IN, MIDI OUT an Interface IN.",
+            "en": "Connect the BigSky to a MIDI interface with both cables: interface OUT to MIDI IN, MIDI OUT to interface IN."
+          }
+        }
+      ],
+      "areas": [
+        {
+          "id": "presets",
+          "name": {
+            "de": "Presets (00A-99C)",
+            "en": "Presets (00A-99C)"
+          },
+          "kind": "sound",
+          "slots": 300,
+          "progsPerBank": 128,
+          "bankMap": [
+            {
+              "msb": 0,
+              "lsb": -1
+            },
+            {
+              "msb": 1,
+              "lsb": -1
+            },
+            {
+              "msb": 2,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 00 01 55 12 03 63 {slot:14} F7",
+          "reply": {
+            "header": "F0 00 01 55 12 03 62 {slot:14}",
+            "messages": 1,
+            "group": "single"
+          },
+          "slotField": {
+            "offset": 7,
+            "fmt": "14",
+            "var": "slot"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 632,
+            "length": 16,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "sum",
+            "from": 9,
+            "to": -2
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 01 55 12 03 62 ?? ??",
+              "replace": "F0 00 01 55 12 03 62 02 2C"
+            }
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 00 01 55 12 03 62 ?? ??",
+              "replace": "F0 00 01 55 12 03 62 {slot:14}"
+            }
+          },
+          "writable": true,
+          "source": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Antwort mit Strymon-Kennung und Firmware-Version.",
+            "en": "Reply with the Strymon ID and the firmware version."
+          }
+        },
+        "readNames": {
+          "state": "prepare",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiCables"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Keine reine Namensliste: TGM liest die 300 Presets einzeln, der Name steht in jedem.",
+            "en": "No names-only list: TGM reads the 300 presets one by one, each contains its name."
+          }
+        },
+        "readCurrent": {
+          "state": "unknown",
+          "source": 3,
+          "hint": {
+            "de": "Ungeklärte Berichte: Eine Abfrage liefert gespeicherte Presets; ungespeicherte Reglerstellungen sind nicht enthalten.",
+            "en": "Conflicting reports: a request returns stored presets; unsaved knob positions are not included."
+          }
+        },
+        "readSlot": {
+          "state": "prepare",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiCables"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Ein gespeichertes Preset je Abfrage.",
+            "en": "One stored preset per request."
+          }
+        },
+        "readBank": {
+          "state": "none",
+          "source": 0,
+          "hint": {
+            "de": "Keine Sammelabfrage bekannt; TGM liest die Presets einzeln.",
+            "en": "No bulk request known; TGM reads the presets one by one."
+          }
+        },
+        "readSystem": {
+          "state": "unknown",
+          "hint": {
+            "de": "Kein belegter Weg, die Geräteeinstellungen zu lesen.",
+            "en": "No documented way to read the global settings."
+          }
+        },
+        "backupAll": {
+          "state": "prepare",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiCables"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Alle 300 Presets einzeln, ohne Geräteeinstellungen.",
+            "en": "All 300 presets one by one, without global settings."
+          }
+        },
+        "audition": {
+          "state": "prepare",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiCables"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Der Klang geht auf Platz 300 (Arbeitsspeicher) und wird nicht gespeichert.",
+            "en": "The sound goes to slot 300 (edit buffer) and is not stored."
+          }
+        },
+        "writeSlot": {
+          "state": "prepare",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiCables"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Überschreibt das Preset am gewählten Platz. Das Gerät bestätigt jedes Preset.",
+            "en": "Overwrites the preset in the chosen slot. The device acknowledges each preset."
+          }
+        },
+        "writeBank": {
+          "state": "prepare",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiCables"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Presets werden einzeln nacheinander gespeichert.",
+            "en": "Presets are stored one after the other."
+          }
+        },
+        "restoreAll": {
+          "state": "prepare",
+          "areas": [
+            "presets"
+          ],
+          "prepare": [
+            "midiCables"
+          ],
+          "source": 0,
+          "hint": {
+            "de": "Alle gesicherten Presets gehen an ihre Plätze zurück.",
+            "en": "All backed-up presets go back to their slots."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Einzelwerte lassen sich nicht belegt abfragen.",
+            "en": "No documented way to query single values."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine vollständige Tabelle der Werte im Preset veröffentlicht.",
+            "en": "No complete table of the values inside a preset is published."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://github.com/strymon/spl/blob/master/spl/DcPresetLib.cpp",
+          "title": "Strymon Preset Librarian (manufacturer source): BigSky ident, read 63, preset 62, 650 bytes, name at 632, checksum, ACK 45 / NAK 46, edit buffer"
+        },
+        {
+          "url": "https://www.manualslib.com/manual/963033/Strymon-Bigsky.html?page=23",
+          "title": "BigSky user manual, MIDI: program change and CC0 0/1/2, 300 presets"
+        },
+        {
+          "url": "https://www.strymon.net/support/bigsky/",
+          "title": "Strymon BigSky support: MIDI interface cabling, backup as .syx"
+        },
+        {
+          "url": "https://patchforge.nl/blog/reverse-engineering-the-strymon-bigsky",
+          "title": "Third-party test: 650-byte dump, checksum confirmed, request returns flash not panel"
+        },
+        {
+          "url": "https://forum.electra.one/t/handling-dynamic-parameter-offsets-in-strymon-bigsky-sysex-dumps/3952",
+          "title": "Forum: request format, 14-bit preset number, edit buffer = 300 (02 2C)"
+        }
+      ],
+      "notes": "Gen-1 BigSky only (product 03); BigSky MX uses a different protocol. Source: Strymon's open-source librarian (DcMidiDevDefs.h, DcPresetLib.cpp, lib/DcMidi). Firmware 1.2.3+ has an optional faster read opcode 67 in the librarian, not used here. To verify on the device: identity reply bytes, edit buffer behaviour, BigSky USB port name does not apply (DIN via interface)."
     }
   },
   "id": "strymon/bigsky",
@@ -8550,5 +8826,5 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }

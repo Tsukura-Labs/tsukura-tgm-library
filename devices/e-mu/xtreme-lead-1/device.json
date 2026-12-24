@@ -1,0 +1,489 @@
+{
+  "authors": [],
+  "banks": [
+    {
+      "lsb": 0,
+      "msb": 0,
+      "name": "User 0",
+      "uuid": "ddf0e8c63dbb4cfb8d4923da78db9409"
+    },
+    {
+      "lsb": 1,
+      "msb": 0,
+      "name": "User 1",
+      "uuid": "f659dd05182d4dc9844c431b9e2b5070"
+    },
+    {
+      "lsb": 2,
+      "msb": 0,
+      "name": "User 2",
+      "uuid": "8909ddc6b6b840b7b7e7b86f98dc2fef"
+    },
+    {
+      "lsb": 3,
+      "msb": 0,
+      "name": "User 3",
+      "uuid": "14e8136963f74001a9c361a181f5a44a"
+    },
+    {
+      "lsb": 0,
+      "msb": 7,
+      "name": "X-Lead 0",
+      "uuid": "3da14dd46e7a47bab75f031b9e871740"
+    },
+    {
+      "lsb": 1,
+      "msb": 7,
+      "name": "X-Lead 1",
+      "uuid": "b17deeae3668444c8153859f933a43fc"
+    },
+    {
+      "lsb": 2,
+      "msb": 7,
+      "name": "X-Lead 2",
+      "uuid": "75969b9678cb4e8ab4189bf708661cbf"
+    },
+    {
+      "lsb": 3,
+      "msb": 7,
+      "name": "X-Lead 3",
+      "uuid": "0b8cf4dcdd6948db95bfe1cd074334e3"
+    }
+  ],
+  "description": "Source: E-MU Proteus Family System Exclusive Specification 2.2 and the Edisyn Proteus 2000 editor; not tested on hardware (prefill by Tsukura Labs).",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "kind": 0,
+    "name": "Xtreme Lead-1",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "E-mu Xtreme Lead-1, 1.0, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "75698fb200614e04b65b04528b5e2aa1",
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "state": "auto",
+        "source": 0,
+        "request": "F0 7E 7F 06 01 F7",
+        "manufacturer": "18",
+        "family": "04 04",
+        "devIdFromReply": true,
+        "devIdOffset": 0,
+        "hint": {
+          "de": "Erkennt die Proteus-Familie; welches Modell es ist, sagt die Antwort nach den Quellen nicht sicher.",
+          "en": "Recognises the Proteus family; the sources do not say reliably which model the reply means."
+        }
+      },
+      "portNames": [],
+      "devId": {
+        "default": 0,
+        "min": 0,
+        "max": 126
+      },
+      "pacing": {
+        "gapMs": 40,
+        "msgDelayMs": 100,
+        "quietMs": 800,
+        "timeoutMs": 4000
+      },
+      "ack": null,
+      "prepare": [],
+      "areas": [
+        {
+          "id": "userPresets",
+          "name": {
+            "de": "Eigene Klänge (User)",
+            "en": "User presets"
+          },
+          "kind": "sound",
+          "slots": 512,
+          "progsPerBank": 128,
+          "bankMap": [
+            {
+              "msb": 0,
+              "lsb": 0
+            },
+            {
+              "msb": 0,
+              "lsb": 1
+            },
+            {
+              "msb": 0,
+              "lsb": 2
+            },
+            {
+              "msb": 0,
+              "lsb": 3
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 18 0F {dev} 55 11 04 {slot:14r} {msb} 00 F7",
+          "reply": {
+            "header": "F0 18 0F {dev} 55 10",
+            "messages": 0,
+            "group": "single"
+          },
+          "nameRule": {
+            "messageIndex": 1,
+            "offset": 9,
+            "length": 16,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": false,
+          "source": 0
+        },
+        {
+          "id": "xleadRom",
+          "name": {
+            "de": "Werksklänge X-Lead (ROM)",
+            "en": "Factory presets X-Lead (ROM)"
+          },
+          "kind": "sound",
+          "slots": 512,
+          "progsPerBank": 128,
+          "bankMap": [
+            {
+              "msb": 7,
+              "lsb": 0
+            },
+            {
+              "msb": 7,
+              "lsb": 1
+            },
+            {
+              "msb": 7,
+              "lsb": 2
+            },
+            {
+              "msb": 7,
+              "lsb": 3
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 18 0F {dev} 55 11 04 {slot:14r} {msb} 00 F7",
+          "reply": {
+            "header": "F0 18 0F {dev} 55 10",
+            "messages": 0,
+            "group": "single"
+          },
+          "nameRule": {
+            "messageIndex": 1,
+            "offset": 9,
+            "length": 16,
+            "enc": "ascii"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": false,
+          "source": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Allgemeine Geräteabfrage; Antwort nennt Hersteller E-mu und die Proteus-Familie.",
+            "en": "Universal device inquiry; the reply names E-mu and the Proteus family."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "userPresets",
+            "xleadRom"
+          ],
+          "hint": {
+            "de": "Fragt nur die Namen ab (16 Zeichen), eine Anfrage je Platz.",
+            "en": "Asks for the names only (16 characters), one request per slot."
+          },
+          "request": [
+            "F0 18 0F {dev} 55 0C 01 {slot:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+1:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+2:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+3:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+4:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+5:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+6:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+7:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+8:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+9:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+10:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+11:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+12:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+13:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+14:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+15:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+16:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+17:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+18:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+19:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+20:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+21:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+22:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+23:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+24:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+25:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+26:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+27:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+28:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+29:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+30:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+31:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+32:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+33:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+34:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+35:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+36:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+37:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+38:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+39:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+40:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+41:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+42:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+43:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+44:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+45:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+46:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+47:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+48:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+49:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+50:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+51:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+52:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+53:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+54:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+55:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+56:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+57:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+58:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+59:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+60:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+61:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+62:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+63:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+64:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+65:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+66:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+67:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+68:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+69:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+70:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+71:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+72:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+73:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+74:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+75:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+76:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+77:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+78:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+79:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+80:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+81:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+82:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+83:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+84:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+85:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+86:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+87:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+88:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+89:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+90:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+91:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+92:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+93:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+94:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+95:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+96:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+97:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+98:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+99:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+100:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+101:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+102:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+103:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+104:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+105:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+106:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+107:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+108:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+109:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+110:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+111:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+112:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+113:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+114:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+115:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+116:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+117:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+118:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+119:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+120:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+121:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+122:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+123:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+124:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+125:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+126:14r} {msb} 00 F7",
+            "F0 18 0F {dev} 55 0C 01 {slot+127:14r} {msb} 00 F7"
+          ],
+          "reply": {
+            "header": "F0 18 0F {dev} 55 0B 01",
+            "messages": 128,
+            "group": "single"
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 11,
+            "length": 16,
+            "enc": "ascii"
+          }
+        },
+        "readCurrent": {
+          "state": "auto",
+          "source": 1,
+          "hint": {
+            "de": "Liest den Klang im Bearbeitungsspeicher (Platznummer 7F 7F, aus fremdem Editor übernommen).",
+            "en": "Reads the edit buffer (preset number 7F 7F, taken from a third-party editor)."
+          },
+          "request": "F0 18 0F {dev} 55 11 04 7F 7F 00 00 F7",
+          "reply": {
+            "header": "F0 18 0F {dev} 55 10",
+            "messages": 0,
+            "group": "single"
+          }
+        },
+        "readSlot": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "userPresets",
+            "xleadRom"
+          ],
+          "hint": {
+            "de": "Ganzer Klang je Platz (offene Übertragung in mehreren Paketen), immer nur einer gleichzeitig.",
+            "en": "Full preset per slot (open-loop transfer in several packets), only one at a time."
+          }
+        },
+        "readBank": {
+          "state": "none",
+          "source": 0,
+          "hint": {
+            "de": "Keine Abfrage für eine ganze Bank; die Klänge werden einzeln geholt.",
+            "en": "There is no whole-bank request; presets are fetched one by one."
+          }
+        },
+        "readSystem": {
+          "state": "auto",
+          "source": 0,
+          "hint": {
+            "de": "Holt das aktuelle Setup (Master, MIDI, Effekte, Multi-Kanäle). Tabellen für Programmwechsel und Stimmung sind nicht dabei.",
+            "en": "Fetches the current setup (master, MIDI, effects, multi channels). Program change map and tunings are not included."
+          },
+          "request": "F0 18 0F {dev} 55 1D F7",
+          "reply": {
+            "header": "F0 18 0F {dev} 55 1C",
+            "messages": 1,
+            "group": "single"
+          }
+        },
+        "backupAll": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "userPresets"
+          ],
+          "hint": {
+            "de": "Sichert die 512 eigenen Klänge und das aktuelle Setup. Eigene Arpeggio-Muster sind nicht dabei.",
+            "en": "Backs up the 512 user presets and the current setup. User arpeggio patterns are not included."
+          }
+        },
+        "audition": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das Gerät nimmt Dumps an, aber das Profil kann die Platznummer nicht nur im Kopfpaket ändern. Deshalb wird nichts gesendet.",
+            "en": "The device accepts dumps, but the profile cannot change the preset number in the header packet only. So nothing is sent."
+          }
+        },
+        "writeSlot": {
+          "state": "unknown",
+          "hint": {
+            "de": "Zurückschreiben ist dokumentiert, im Profil aber noch nicht ausdrückbar (Kopf- und Datenpakete brauchen verschiedene Regeln).",
+            "en": "Writing back is documented but cannot be expressed in the profile yet (header and data packets need different rules)."
+          }
+        },
+        "writeBank": {
+          "state": "unknown",
+          "hint": {
+            "de": "Wie beim einzelnen Platz: im Profil noch nicht ausdrückbar.",
+            "en": "Same as for a single slot: not expressible in the profile yet."
+          }
+        },
+        "restoreAll": {
+          "state": "unknown",
+          "hint": {
+            "de": "Wie beim einzelnen Platz: im Profil noch nicht ausdrückbar.",
+            "en": "Same as for a single slot: not expressible in the profile yet."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Einzelwerte sind abfragbar (Befehl 02), in diesem Profil aber noch nicht eingetragen.",
+            "en": "Single values can be requested (command 02) but are not entered in this profile yet."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Aufbau des Dumps ist dokumentiert, noch nicht eingetragen.",
+            "en": "The dump layout is documented but not entered yet."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://www.deepsonic.ch/deep/docs_manuals/e-mu_proteus_2000_family_sysex_v.2.2.pdf",
+          "title": "E-MU Proteus Family System Exclusive Specification 2.2"
+        },
+        {
+          "url": "https://github.com/eclab/edisyn/blob/master/edisyn/synth/emuproteus2000/EmuProteus2000.java",
+          "title": "Edisyn: Proteus 2000 family editor (lists Xtreme Lead-1; ROM IDs, bank select, edit buffer request, name position)"
+        }
+      ],
+      "notes": "The E-MU spec 2.2 does not list Xtreme Lead-1 by name; Edisyn treats it as the same family. ROM ID 0 = user, 7 = Extreme Lead (XL1) per Edisyn; bank select CC0 = ROM ID, CC32 = bank. Installed ROMs, their preset counts and the user preset count can be read with F0 18 0F dev 55 0A F7 (not modelled): check it on the unit, more SIMMs may be fitted and the user count (512) may differ. Preset dump: header 10 03 + data packets 10 04 (up to 244 bytes, checksum = one's complement), name = first 16 data bytes. Name request 0C may depend on the OS version of the unit (identity reply bytes 10-13). Missing profile capability: REWRITE applies to every message; writing and audition need a rule for the header message only (preset number at 7, ROM ID at 33, both LSB first). Not tested on hardware."
+    }
+  },
+  "id": "e-mu/xtreme-lead-1",
+  "images": {},
+  "manufacturer": {
+    "name": "E-mu",
+    "website": ""
+  },
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}
