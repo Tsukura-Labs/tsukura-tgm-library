@@ -268,6 +268,691 @@
     "channelModesJson": "",
     "color": "",
     "deviceType": "",
+    "dumpProfile": {
+      "ack": null,
+      "areas": [
+        {
+          "addr": {
+            "base": "40 00 00 00",
+            "stride": "00 05 00 00"
+          },
+          "addrOffset": 8,
+          "bankMap": [
+            {
+              "lsb": 0,
+              "msb": 85
+            },
+            {
+              "lsb": 1,
+              "msb": 85
+            }
+          ],
+          "checksum": {
+            "from": 8,
+            "to": -2,
+            "type": "roland"
+          },
+          "id": "userScenes",
+          "kind": "performance",
+          "name": {
+            "de": "Eigene Szenen 1-256",
+            "en": "User scenes 1-256"
+          },
+          "nameRule": {
+            "enc": "ascii",
+            "length": 16,
+            "messageIndex": 0,
+            "offset": 12
+          },
+          "pcOffset": 0,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 {addr}",
+            "messages": 1,
+            "messagesPerSlot": 1
+          },
+          "request": "F0 41 {dev} 00 00 00 65 11 < {addr} 00 00 00 2E > {rchk} F7",
+          "slots": 256,
+          "source": 0,
+          "writable": false
+        },
+        {
+          "addr": {
+            "base": "60 00 00 00",
+            "stride": "00 05 00 00"
+          },
+          "addrOffset": 8,
+          "bankMap": [
+            {
+              "lsb": 2,
+              "msb": 85
+            },
+            {
+              "lsb": 3,
+              "msb": 85
+            }
+          ],
+          "checksum": {
+            "from": 8,
+            "to": -2,
+            "type": "roland"
+          },
+          "id": "userScenes2",
+          "kind": "performance",
+          "name": {
+            "de": "Eigene Szenen 257-512",
+            "en": "User scenes 257-512"
+          },
+          "nameRule": {
+            "enc": "ascii",
+            "length": 16,
+            "messageIndex": 0,
+            "offset": 12
+          },
+          "pcOffset": 0,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 {addr}",
+            "messages": 1,
+            "messagesPerSlot": 1
+          },
+          "request": "F0 41 {dev} 00 00 00 65 11 < {addr} 00 00 00 2E > {rchk} F7",
+          "slots": 256,
+          "source": 0,
+          "writable": false
+        },
+        {
+          "addr": {
+            "base": "50 00 00 00",
+            "stride": "00 02 00 00"
+          },
+          "bankMap": [
+            {
+              "lsb": 3,
+              "msb": 71
+            },
+            {
+              "lsb": 4,
+              "msb": 71
+            },
+            {
+              "lsb": 5,
+              "msb": 71
+            },
+            {
+              "lsb": 6,
+              "msb": 71
+            }
+          ],
+          "id": "userTones",
+          "kind": "sound",
+          "name": {
+            "de": "Eigene Klänge",
+            "en": "User tones"
+          },
+          "pcOffset": 0,
+          "progsPerBank": 128,
+          "readVia": "none",
+          "slots": 512,
+          "source": 0,
+          "writable": false
+        },
+        {
+          "addr": {
+            "base": "01 00 00 00",
+            "stride": "00 00 00 00"
+          },
+          "addrOffset": 8,
+          "checksum": {
+            "from": 8,
+            "to": -2,
+            "type": "roland"
+          },
+          "id": "currentScene",
+          "kind": "performance",
+          "name": {
+            "de": "Aktuelle Szene",
+            "en": "Current scene"
+          },
+          "nameRule": {
+            "enc": "ascii",
+            "length": 16,
+            "messageIndex": 0,
+            "offset": 12
+          },
+          "progsPerBank": 1,
+          "readVia": "request",
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 01 00",
+            "messages": 0,
+            "messagesPerSlot": 36
+          },
+          "request": [
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 00 00 00 00 00 2E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 10 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 11 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 12 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 13 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 14 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 20 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 21 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 22 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 23 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 24 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 30 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 32 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 34 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 36 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 38 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 40 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 41 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 42 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 43 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 44 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 50 00 00 00 00 54 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 51 00 00 00 00 54 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 52 00 00 00 00 53 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 53 00 00 00 00 05 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 54 00 00 00 00 12 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 55 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 56 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 57 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 58 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 59 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 5A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 7A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 01 1A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 01 3A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 01 5A 00 00 00 10 40 > {rchk} F7"
+          ],
+          "slots": 1,
+          "source": 0,
+          "toEditBuffer": {
+            "addr": true,
+            "editAddr": "01 00 00 00"
+          },
+          "writable": false
+        },
+        {
+          "addr": {
+            "base": "02 00 00 00",
+            "stride": "00 00 00 00"
+          },
+          "addrOffset": 8,
+          "checksum": {
+            "from": 8,
+            "to": -2,
+            "type": "roland"
+          },
+          "id": "currentZCore",
+          "kind": "sound",
+          "name": {
+            "de": "Aktueller Klang Part 1 (ZEN-Core)",
+            "en": "Current tone part 1 (ZEN-Core)"
+          },
+          "nameRule": {
+            "enc": "ascii",
+            "length": 16,
+            "messageIndex": 0,
+            "offset": 12
+          },
+          "progsPerBank": 1,
+          "readVia": "request",
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 02 00",
+            "messages": 0,
+            "messagesPerSlot": 33
+          },
+          "request": [
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 00 00 00 00 00 36 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 01 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 10 00 00 00 00 26 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 20 00 00 00 01 00 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 21 00 00 00 01 00 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 22 00 00 00 01 00 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 23 00 00 00 01 00 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 24 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 25 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 26 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 27 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 28 00 00 00 00 2C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 29 00 00 00 00 2C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 2A 00 00 00 00 2C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 2B 00 00 00 00 2C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 2C 00 00 00 00 20 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 2D 00 00 00 00 20 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 2E 00 00 00 00 20 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 2F 00 00 00 00 20 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 30 00 00 00 01 1E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 32 00 00 00 01 1E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 34 00 00 00 01 1E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 36 00 00 00 01 1E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 38 00 00 00 00 1B > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 39 00 00 00 00 1B > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 3A 00 00 00 00 1B > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 3B 00 00 00 00 1B > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 3C 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 3D 00 00 00 00 17 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 3E 00 00 00 00 1E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 3F 00 00 00 00 1E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 40 00 00 00 00 1E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 00 41 00 00 00 00 1E > {rchk} F7"
+          ],
+          "slots": 1,
+          "source": 0,
+          "toEditBuffer": {
+            "addr": true,
+            "editAddr": "02 00 00 00"
+          },
+          "writable": false
+        },
+        {
+          "addr": {
+            "base": "02 10 00 00",
+            "stride": "00 00 00 00"
+          },
+          "addrOffset": 8,
+          "checksum": {
+            "from": 8,
+            "to": -2,
+            "type": "roland"
+          },
+          "id": "currentSynModel",
+          "kind": "sound",
+          "name": {
+            "de": "Aktueller Klang Part 1 (Analog-Synth-Modell)",
+            "en": "Current tone part 1 (analog synth model)"
+          },
+          "nameRule": {
+            "enc": "ascii",
+            "length": 16,
+            "messageIndex": 2,
+            "offset": 12
+          },
+          "progsPerBank": 1,
+          "readVia": "request",
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 02 10",
+            "messages": 0,
+            "messagesPerSlot": 3
+          },
+          "request": [
+            "F0 41 {dev} 00 00 00 65 11 < 02 10 00 00 00 00 01 27 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 10 02 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 10 04 00 00 00 00 17 > {rchk} F7"
+          ],
+          "slots": 1,
+          "source": 0,
+          "toEditBuffer": {
+            "addr": true,
+            "editAddr": "02 10 00 00"
+          },
+          "writable": false
+        },
+        {
+          "addr": {
+            "base": "02 20 00 00",
+            "stride": "00 00 00 00"
+          },
+          "addrOffset": 8,
+          "checksum": {
+            "from": 8,
+            "to": -2,
+            "type": "roland"
+          },
+          "id": "currentRdPiano",
+          "kind": "sound",
+          "name": {
+            "de": "Aktueller Klang (RD-Piano)",
+            "en": "Current tone (RD piano)"
+          },
+          "nameRule": {
+            "enc": "ascii",
+            "length": 16,
+            "messageIndex": 0,
+            "offset": 12
+          },
+          "progsPerBank": 1,
+          "readVia": "request",
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 02 20",
+            "messages": 0,
+            "messagesPerSlot": 2
+          },
+          "request": [
+            "F0 41 {dev} 00 00 00 65 11 < 02 20 00 00 00 00 00 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 20 01 00 00 00 00 04 > {rchk} F7"
+          ],
+          "slots": 1,
+          "source": 0,
+          "toEditBuffer": {
+            "addr": true,
+            "editAddr": "02 20 00 00"
+          },
+          "writable": false
+        },
+        {
+          "addr": {
+            "base": "02 50 00 00",
+            "stride": "00 00 00 00"
+          },
+          "addrOffset": 8,
+          "checksum": {
+            "from": 8,
+            "to": -2,
+            "type": "roland"
+          },
+          "id": "currentJupiterX",
+          "kind": "sound",
+          "name": {
+            "de": "Aktueller Klang Part 1 (JUPITER-X-Modell)",
+            "en": "Current tone part 1 (JUPITER-X model)"
+          },
+          "nameRule": {
+            "enc": "ascii",
+            "length": 16,
+            "messageIndex": 2,
+            "offset": 12
+          },
+          "progsPerBank": 1,
+          "readVia": "request",
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 02 50",
+            "messages": 0,
+            "messagesPerSlot": 3
+          },
+          "request": [
+            "F0 41 {dev} 00 00 00 65 11 < 02 50 00 00 00 00 02 0D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 50 03 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 02 50 05 00 00 00 00 17 > {rchk} F7"
+          ],
+          "slots": 1,
+          "source": 0,
+          "toEditBuffer": {
+            "addr": true,
+            "editAddr": "02 50 00 00"
+          },
+          "writable": false
+        }
+      ],
+      "devId": {
+        "default": 16,
+        "max": 31,
+        "min": 16
+      },
+      "device": "JUPITER-X / JUPITER-Xm",
+      "functions": {
+        "audition": {
+          "areas": [
+            "currentScene",
+            "currentZCore",
+            "currentSynModel",
+            "currentRdPiano",
+            "currentJupiterX"
+          ],
+          "hint": {
+            "de": "TGM schickt eine gelesene Szene oder einen Klang in den Zwischenspeicher und überschreibt den aktuellen Stand.",
+            "en": "TGM sends a read scene or tone to the temporary area and overwrites the current state."
+          },
+          "prepare": [
+            "rxSysex"
+          ],
+          "source": 0,
+          "state": "prepare"
+        },
+        "backupAll": {
+          "hint": {
+            "de": "Eine vollständige Sicherung der Speicherplätze ist noch nicht umgesetzt. Bitte die Sicherung des Geräts nutzen.",
+            "en": "A complete backup of the memory slots is not implemented yet. Please use the device's own backup."
+          },
+          "source": 0,
+          "state": "unknown"
+        },
+        "identify": {
+          "hint": {
+            "de": "TGM erkennt JUPITER-X und JUPITER-Xm an der Geräteantwort.",
+            "en": "TGM recognizes JUPITER-X and JUPITER-Xm by the device reply."
+          },
+          "source": 0,
+          "state": "auto"
+        },
+        "paramsFromDump": {
+          "hint": {
+            "de": "Reglerwerte aus den Klangdaten sind nicht zugeordnet.",
+            "en": "Knob values inside the sound data are not mapped."
+          },
+          "source": 0,
+          "state": "unknown"
+        },
+        "readBank": {
+          "hint": {
+            "de": "Eine Bank-Anfrage ist nicht dokumentiert.",
+            "en": "No bank request is documented."
+          },
+          "source": 0,
+          "state": "none"
+        },
+        "readCurrent": {
+          "areas": [
+            "currentScene",
+            "currentZCore",
+            "currentSynModel",
+            "currentRdPiano",
+            "currentJupiterX"
+          ],
+          "hint": {
+            "de": "TGM liest die aktuelle Szene und den Klang von Part 1. Welcher Klangbereich antwortet, hängt vom geladenen Klangtyp ab.",
+            "en": "TGM reads the current scene and the part 1 tone. Which tone area answers depends on the loaded tone type."
+          },
+          "prepare": [
+            "rxSysex"
+          ],
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 01 00",
+            "messages": 0
+          },
+          "request": [
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 00 00 00 00 00 2E > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 10 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 11 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 12 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 13 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 14 00 00 00 00 50 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 20 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 21 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 22 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 23 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 24 00 00 00 00 09 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 30 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 32 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 34 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 36 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 38 00 00 00 01 10 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 40 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 41 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 42 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 43 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 44 00 00 00 00 1C > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 50 00 00 00 00 54 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 51 00 00 00 00 54 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 52 00 00 00 00 53 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 53 00 00 00 00 05 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 54 00 00 00 00 12 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 55 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 56 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 57 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 58 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 59 00 00 00 00 3D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 5A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 00 7A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 01 1A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 01 3A 00 00 00 10 40 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 01 01 5A 00 00 00 10 40 > {rchk} F7"
+          ],
+          "source": 0,
+          "state": "prepare"
+        },
+        "readNames": {
+          "areas": [
+            "userScenes",
+            "userScenes2"
+          ],
+          "hint": {
+            "de": "TGM liest die Namen der 512 eigenen Szenen direkt aus dem Speicher. Namen gespeicherter eigener Klänge sind so nicht belegt.",
+            "en": "TGM reads the names of the 512 user scenes straight from memory. Names of stored user tones are not documented this way."
+          },
+          "prepare": [
+            "rxSysex"
+          ],
+          "source": 0,
+          "state": "prepare"
+        },
+        "readParams": {
+          "hint": {
+            "de": "Einzelne Werte sind nicht zugeordnet.",
+            "en": "Single values are not mapped."
+          },
+          "source": 0,
+          "state": "unknown"
+        },
+        "readSlot": {
+          "hint": {
+            "de": "Von gespeicherten Szenen wird nur der Kopf mit dem Namen gelesen, nicht die ganze Szene.",
+            "en": "Only the name header of a stored scene is read, not the whole scene."
+          },
+          "source": 0,
+          "state": "unknown"
+        },
+        "readSystem": {
+          "hint": {
+            "de": "TGM liest die Systemeinstellungen des Geräts.",
+            "en": "TGM reads the device's system settings."
+          },
+          "prepare": [
+            "rxSysex"
+          ],
+          "reply": {
+            "group": "single",
+            "header": "F0 41 {dev} 00 00 00 65 12 00",
+            "messages": 0
+          },
+          "request": [
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 00 00 00 00 00 30 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 01 00 00 00 00 20 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 02 00 00 00 00 54 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 03 00 00 00 00 54 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 04 00 00 00 00 53 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 05 00 00 00 00 0F > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 06 00 00 00 00 15 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 07 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 08 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 09 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 0A 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 0B 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 0C 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 0D 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 0E 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 0F 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 10 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 11 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 12 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 13 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 14 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 15 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 16 00 00 00 00 31 > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 17 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 18 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 19 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 1A 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 1B 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 1C 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 1D 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 1E 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 1F 00 00 00 00 2D > {rchk} F7",
+            "F0 41 {dev} 00 00 00 65 11 < 00 00 20 00 00 00 00 2D > {rchk} F7"
+          ],
+          "source": 0,
+          "state": "prepare"
+        },
+        "restoreAll": {
+          "hint": {
+            "de": "Nicht dokumentiert. Bitte die Wiederherstellung des Geräts nutzen.",
+            "en": "Not documented. Please use the device's own restore."
+          },
+          "source": 0,
+          "state": "unknown"
+        },
+        "writeBank": {
+          "hint": {
+            "de": "Nicht dokumentiert.",
+            "en": "Not documented."
+          },
+          "source": 0,
+          "state": "unknown"
+        },
+        "writeSlot": {
+          "hint": {
+            "de": "Ob Daten an die Speicheradressen dauerhaft gespeichert werden, ist nicht dokumentiert. Am Gerät mit WRITE speichern.",
+            "en": "Whether data sent to the memory addresses is stored permanently is not documented. Store on the device with WRITE."
+          },
+          "source": 0,
+          "state": "unknown"
+        }
+      },
+      "id": "roland/jupiter-x",
+      "identity": {
+        "devIdFromReply": true,
+        "family": "65 03",
+        "hint": {
+          "de": "TGM erkennt JUPITER-X und JUPITER-Xm an der Geräteantwort.",
+          "en": "TGM recognizes JUPITER-X and JUPITER-Xm by the device reply."
+        },
+        "manufacturer": "41",
+        "model": "00 00",
+        "request": "F0 7E 7F 06 01 F7",
+        "source": 0,
+        "state": "auto"
+      },
+      "notes": "Model ID 00 00 00 65 (header, DT1, address map, example; the RQ1 byte table prints 52H for byte #4, taken as a typo). User scenes 40 00 00 00 / 60 00 00 00 (stride 00 05 00 00) and user tones 50 00 00 00 (stride 00 02 00 00, 16 nibbled data blocks of 256 bytes) are directly addressable. Scenes: only Scene Common is requested (name) because {addr} takes no block offset. User tones: name position inside the data blocks is undocumented, and the tone type per slot is unknown, so no names are read. Bank select: scenes 85/0-3, user tones 71/3-6. Preset tones left out.",
+      "pacing": {
+        "gapMs": 20,
+        "msgDelayMs": 0,
+        "quietMs": 300,
+        "timeoutMs": 3000
+      },
+      "params": [],
+      "portNames": [
+        "JUPITER-X"
+      ],
+      "prepare": [
+        {
+          "id": "rxSysex",
+          "source": 0,
+          "text": {
+            "de": "Am JUPITER-X: SYSTEM > MIDI RX > Rx Exclusive auf ON.",
+            "en": "On the JUPITER-X: SYSTEM > MIDI RX > Rx Exclusive = ON."
+          }
+        }
+      ],
+      "schema": "tgm.dump/1",
+      "sources": [
+        {
+          "title": "Roland JUPITER-X/Xm MIDI Implementation v1.06 (Apr 19, 2022), Ver. 3.0 and later",
+          "url": "https://static.roland.com/assets/media/pdf/JUPITER-X_Xm_MIDI_imple_eng06_W.pdf"
+        }
+      ],
+      "status": "partial"
+    },
     "info": {
       "ports": [
         {
