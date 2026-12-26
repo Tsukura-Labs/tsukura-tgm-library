@@ -140,7 +140,7 @@
       "uuid": "cad062d7a4794758bcd4b505ed19e0bb"
     }
   ],
-  "description": "The Leviasynth is a 16-voice synthesizer from Ashun Sound Machines (ASM) with up to eight oscillators per voice, over 300 waveforms, phase, frequency and pulse-width modulation, over 140 algorithms, a digital and an analog filter, arpeggiator, step sequencer, effects and CV/gate connections. Single mode offers 8 banks of 128 patches, Multi mode 5 banks of 128 multis made of two patches. Only the banks that can be selected over MIDI are listed (Bank Select MSB 0, LSB 0-22, followed by a program change 0-127); no reliable list of the factory patch names is published, so there are no sounds. Source: Leviasynth Desktop and Keyboard Owner's Manual, section MIDI Bank select & Program changes.",
+  "description": "The Leviasynth is a 16-voice synthesizer from Ashun Sound Machines (ASM) with up to eight oscillators per voice, over 300 waveforms, phase, frequency and pulse-width modulation, over 140 algorithms, a digital and an analog filter, arpeggiator, step sequencer, effects and CV/gate connections. Single mode offers 8 banks of 128 patches, Multi mode 5 banks of 128 multis made of two patches. Only the banks that can be selected over MIDI are listed (Bank Select MSB 0, LSB 0-22, followed by a program change 0-127); no reliable list of the factory patch names is published, so there are no sounds. Source: Leviasynth Desktop and Keyboard Owner's Manual, section MIDI Bank select & Program changes. Controller source: ASM Leviasynth Owner's Manual, MIDI CC Charts (pages 168-171).",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -77045,5 +77045,970 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 3
+  "version": 4,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Time",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback Tone",
+      "number": 62
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Wet Tone",
+      "number": 63
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Dry / Wet",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Post-FX",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Param1",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Post-FX",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Param2",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Post-FX",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Dry / Wet",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Pre-FX",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Param1",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Pre-FX",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Param2",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Pre-FX",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Dry / Wet",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Time",
+      "number": 66
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Tone",
+      "number": 67
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Dry / Wet",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 96
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 97
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / ENV 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 109
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Analog Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pre-Drive",
+      "number": 57
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Analog Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Keytrack",
+      "number": 58
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Analog Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 Amt",
+      "number": 59
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Analog Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity > ENV",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Analog Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ENV 2 Amt",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Analog Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Analog Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Cutoff",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Digital Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Morph",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Digital Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Keytrack",
+      "number": 51
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Digital Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 Amt",
+      "number": 52
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Digital Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity > ENV",
+      "number": 53
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Digital Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ENV 1 Amt",
+      "number": 54
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Digital Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Cutoff",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "Filter / Digital Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation wheel",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Master Volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression pedal",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Waveform",
+      "number": 110
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Waveform",
+      "number": 111
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Waveform",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Waveform",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 79
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Waveform",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 1 Value",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 2 Value",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 3 Value",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 4 Value",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 5 Value",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 6 Value",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 7 Value",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "Macros",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Macro 8 Value",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Multi Edit",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Balance",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 4",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 5",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 6",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 6",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 6",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 7",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 7",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 7",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 8",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Initial Level",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 8",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / OSC 8",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "VCA",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Level",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "VCA",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 3 Amt",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Time",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Polyphony",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Density",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide (Toggle)",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Detune",
+      "number": 95
+    }
+  ]
 }
