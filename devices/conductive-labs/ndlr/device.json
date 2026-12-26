@@ -1,0 +1,872 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: The NDLR Rev2 User Manual for Firmware 3.3.x (v3.0), Appendix A MIDI CC Implementation (pages 63-66) and MIDI Program Change (pages 32-33), https://cdn.shopify.com/s/files/1/1004/2320/5174/files/The-NDLR-Rev2-User-Manual-for-Firmware-3.3.x-v3.0.pdf. CC numbers follow the decimal column.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "",
+    "info": {
+      "ports": [
+        {
+          "count": 2,
+          "note": {
+            "de": "5-polige DIN-Buchsen",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-in"
+        },
+        {
+          "count": 2,
+          "note": {
+            "de": "5-polige DIN-Buchsen",
+            "en": "5-pin DIN"
+          },
+          "type": "midi-out"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "USB mit 4 virtuellen MIDI-Ports und Stromversorgung",
+            "en": "USB with 4 virtual MIDI I/O ports and power"
+          },
+          "type": "usb"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Clock In, 3,5 mm",
+            "en": "Clock in, 1/8 inch"
+          },
+          "type": "clock-in"
+        },
+        {
+          "count": 1,
+          "note": {
+            "de": "Clock Out, 3,5 mm",
+            "en": "Clock out, 1/8 inch"
+          },
+          "type": "clock-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "Der NDLR ist ein MIDI-Controller und Sequenzer von Conductive Labs ohne eigene Klangerzeugung. Vier Teile (Pad, Drone, Motif 1 und Motif 2) spielen angeschlossene Synthesizer nach Tonart, Modus und Akkord. Programmwechsel 0-8 auf dem MIDI-Control-Kanal wählen die Presets 0-8. Die Controller für MIDI-Kanal und -Port von Pad, Drone und den Motifs sowie für die Volca-FM-Velocity fehlen hier, weil die Tabelle des Handbuchs sich dabei selbst widerspricht.",
+          "features": [
+            "Vier Teile: Pad, Drone, Motif 1, Motif 2",
+            "Steuerbar über MIDI CC und Programmwechsel",
+            "2 MIDI-Eingänge, 2 MIDI-Ausgänge, USB mit 4 virtuellen Ports",
+            "Clock-Ein- und -Ausgang"
+          ]
+        },
+        "en": {
+          "description": "The NDLR is a MIDI controller and sequencer by Conductive Labs without sound generation of its own. Four parts (Pad, Drone, Motif 1 and Motif 2) play connected synthesizers according to key, mode and chord. Program changes 0-8 on the MIDI control channel select presets 0-8. The controllers for the MIDI channel and port of Pad, Drone and the Motifs and for the Volca FM velocity are left out because the manual's table contradicts itself there.",
+          "features": [
+            "Four parts: Pad, Drone, Motif 1, Motif 2",
+            "Controllable by MIDI CC and program change",
+            "2 MIDI inputs, 2 MIDI outputs, USB with 4 virtual ports",
+            "Clock input and output"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "NDLR",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Conductive Labs NDLR, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "6d5962d252f447b2991853a15eb712c5"
+  },
+  "id": "conductive-labs/ndlr",
+  "images": {},
+  "links": [
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.shopify.com/s/files/1/1004/2320/5174/files/The-NDLR-Rev2-User-Manual-for-Firmware-3.3.x-v3.0.pdf"
+    },
+    {
+      "kind": "download",
+      "title": {
+        "de": "Downloads",
+        "en": "Downloads"
+      },
+      "url": "https://conductivelabs.com/download/"
+    }
+  ],
+  "manufacturer": {
+    "name": "Conductive Labs",
+    "website": ""
+  },
+  "params": [
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 6,
+      "min": 1,
+      "name": "Set Status MIDI Port",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 16,
+      "min": 1,
+      "name": "Set Status MIDI Channel",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 99,
+      "min": 99,
+      "name": "Get Status (99)",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 7,
+      "min": 1,
+      "name": "Chord Degree",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 7,
+      "min": 1,
+      "name": "Chord Type",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Black Keys Control On/Off",
+      "number": 57
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 5,
+      "min": 1,
+      "name": "Load a Chord Seq",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chord Inversion",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 12,
+      "min": 1,
+      "name": "Key",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 15,
+      "min": 0,
+      "name": "Mode / Scale",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 127,
+      "min": 5,
+      "name": "Tempo (BPM x2)",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 7,
+      "min": 0,
+      "name": "Clock-In Mode",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 4,
+      "min": 1,
+      "name": "Clock Out CV PPQ",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 6,
+      "min": 0,
+      "name": "Clock Out CV Divide",
+      "number": 62
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 8,
+      "min": 0,
+      "name": "Send MIDI Start/Stop/Continue to Ports",
+      "number": 58
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 10,
+      "min": 0,
+      "name": "Humanize",
+      "number": 59
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 16,
+      "min": 1,
+      "name": "Inbound Keyboard Transpose MIDI Channel",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "All Pause / Play",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 100,
+      "min": 1,
+      "name": "Pad Position",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 7,
+      "min": 1,
+      "name": "Pad Strum",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 100,
+      "min": 1,
+      "name": "Pad Range",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 6,
+      "min": 1,
+      "name": "Pad Spread",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "Pad Velocity",
+      "number": 63
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 4,
+      "min": 1,
+      "name": "Inter-leaved Poly Chain",
+      "number": 67
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 3,
+      "min": 1,
+      "name": "Pad Quantization",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "Pad",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pad Pause / Play",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Drone",
+      "kind": 1,
+      "max": 6,
+      "min": 2,
+      "name": "Drone Position",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "Drone",
+      "kind": 1,
+      "max": 4,
+      "min": 1,
+      "name": "Drone Type",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Drone",
+      "kind": 1,
+      "max": 19,
+      "min": 1,
+      "name": "Drone Trigger",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Drone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Drone Pause / Play",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 10,
+      "min": 1,
+      "name": "Motif 1 Position",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 16,
+      "min": 1,
+      "name": "Motif 1 Pattern Length",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 6,
+      "min": 1,
+      "name": "Motif 1 Variation - Pattern Play",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 40,
+      "min": 1,
+      "name": "Motif 1 Pattern",
+      "number": 38
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 6,
+      "min": 1,
+      "name": "Motif 1 Clock Divide",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 32,
+      "min": 4,
+      "name": "Motif 1 Rhythm Length",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 10,
+      "min": 1,
+      "name": "Motif 1 Accent",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 40,
+      "min": 1,
+      "name": "Motif 1 Rhythm",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "Motif 1 Velocity",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Motif 1 Pause / Play",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 127,
+      "min": 5,
+      "name": "Motif 1 Gate Length",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 10,
+      "min": 1,
+      "name": "Motif 2 Position",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 16,
+      "min": 1,
+      "name": "Motif 2 Pattern Length",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 6,
+      "min": 1,
+      "name": "Motif 2 Variation - Pattern Play",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 40,
+      "min": 1,
+      "name": "Motif 2 Pattern",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 6,
+      "min": 1,
+      "name": "Motif 2 Clock Divide",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 32,
+      "min": 4,
+      "name": "Motif 2 Rhythm Length",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 10,
+      "min": 1,
+      "name": "Motif 2 Accent",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 40,
+      "min": 1,
+      "name": "Motif 2 Rhythm",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "Motif 2 Velocity",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Motif 2 Pause / Play",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Motif 2",
+      "kind": 1,
+      "max": 127,
+      "min": 5,
+      "name": "Motif 2 Gate Length",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Motif 1",
+      "kind": 1,
+      "max": 100,
+      "min": 1,
+      "name": "Motif 1 + 2 Low Velocity",
+      "number": 66
+    },
+    {
+      "channel": -1,
+      "group": "Perlin Noise",
+      "kind": 1,
+      "max": 100,
+      "min": 0,
+      "name": "X Position",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "Perlin Noise",
+      "kind": 1,
+      "max": 100,
+      "min": 0,
+      "name": "Y Position",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Perlin Noise",
+      "kind": 1,
+      "max": 100,
+      "min": 0,
+      "name": "Zoom",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Perlin Noise",
+      "kind": 1,
+      "max": 100,
+      "min": 0,
+      "name": "SPC",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Perlin Noise",
+      "kind": 1,
+      "max": 100,
+      "min": 0,
+      "name": "RUFF",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Perlin Noise",
+      "kind": 1,
+      "max": 100,
+      "min": 0,
+      "name": "Persistence",
+      "number": 107
+    }
+  ],
+  "presets": [
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 0",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":0,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "2ecee8a61cc745cd9805c3b3b1b90dfe",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 1",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":1,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "ab63bb1efaea4c85b8dd83ebd5883354",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 2",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":2,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "0d3d2bde691341959803dce100b2cd9c",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 3",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":3,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "f19107cf6bb64041aaeae7279e968a2f",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 4",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":4,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "a329d9be625f4c42b905de521976234e",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 5",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":5,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "050ff3c732614da1a1facdf8c553c5d3",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 6",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":6,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "c977f3dd470c43c1a94245bc613c129c",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 7",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":7,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "088cba79546941e9a8508faabfba4194",
+      "version": ""
+    },
+    {
+      "authorUuid": "",
+      "bankUuid": "",
+      "category": "",
+      "expression": "",
+      "firmwareVersion": "",
+      "folderPath": [],
+      "mode": "",
+      "mood": "",
+      "name": "Preset 8",
+      "origin": "user",
+      "paramDumpJson": "",
+      "sequenceJson": "{\"steps\":[{\"kind\":2,\"ch\":-1,\"d1\":8,\"d2\":0,\"delay\":0,\"sysex\":\"\"}]}",
+      "soundpackUuid": "",
+      "style": "",
+      "subCategory": "",
+      "subStyle": "",
+      "sysexDumpHex": "",
+      "tint": "",
+      "tonlage": "",
+      "triggersJson": "",
+      "uuid": "bd1a035b5d314536bc402c6e120d69ae",
+      "version": ""
+    }
+  ],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}

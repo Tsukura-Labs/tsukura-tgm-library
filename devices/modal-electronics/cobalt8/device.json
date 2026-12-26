@@ -32,7 +32,7 @@
       "uuid": "25fdae75728b43e8908d3309979b157c"
     }
   ],
-  "description": "The COBALT8 is an eight-voice extended virtual-analogue synthesizer from Modal Electronics with two oscillator groups, 40 algorithms, 31 filter types, three effect engines, a step sequencer and arpeggiator, and MPE support. It has 500 patch memories and ships with 300 factory programs. According to the manual a bank change (controller 0, value 0-4) followed by a program change (0-99) loads the patch; these five banks are listed. The manual contains no name list of the factory programs, so there are no sounds. Source: Modal COBALT8 User Manual (OS Version 2.1), sections Specification and MIDI.",
+  "description": "The COBALT8 is an eight-voice extended virtual-analogue synthesizer from Modal Electronics with two oscillator groups, 40 algorithms, 31 filter types, three effect engines, a step sequencer and arpeggiator, and MPE support. It has 500 patch memories and ships with 300 factory programs. According to the manual a bank change (controller 0, value 0-4) followed by a program change (0-99) loads the patch; these five banks are listed. The manual contains no name list of the factory programs, so there are no sounds. Source: Modal COBALT8 User Manual (OS Version 2.1), sections Specification and MIDI. The CC table is the MIDI CC Implementation Chart of this manual (pages 64-65): https://modalelectronics.com/wp-content/uploads/2025/05/cobalt8_MANUAL_v2.pdf",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -13176,5 +13176,1015 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Global",
+      "kind": 1,
+      "max": 4,
+      "min": 0,
+      "name": "Bank Change",
+      "number": 0
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Main Volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Voice Mode",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression Pedal",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain Pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chord Mode",
+      "number": 96
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Transpose",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Octave",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Joystick X+",
+      "number": 116
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Joystick X-",
+      "number": 117
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Joystick Y-",
+      "number": 118
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Patch Gain",
+      "number": 119
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc1 Tune",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc1 Fine",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc1 Param A",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc1 Param B",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc1 Algorithm",
+      "number": 62
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc2 Tune",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc2 Fine",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc2 Param A",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc2 Param B",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc2 Algorithm",
+      "number": 63
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc Mix",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO3 Rate",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO3 Depth",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO3 Shape",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Type",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Cutoff",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Morph",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FEG Attack",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FEG Decay",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FEG Sustain",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FEG Release",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FEG Amount",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FEG Type",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "AEG Attack",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "AEG Decay",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "AEG Sustain",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "AEG Release",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "AEG Depth",
+      "number": 51
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "AEG Type",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "MEG Attack",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "MEG Decay",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "MEG Sustain",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "MEG Release",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "MEG Depth",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "MEG Type",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "All EG Attack",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "All EG Decay",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "All EG Sustain",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "All EG Release",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO1 Rate",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO1 Depth",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO1 Shape",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO1 MIDI Sync",
+      "number": 52
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO1 Mode",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO2 Rate",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO2 Depth",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO2 Shape",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO2 MIDI Sync",
+      "number": 54
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO2 Mode",
+      "number": 57
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Delay Mode",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Delay MIDI Sync",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "FX Amount",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Audio In",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Status",
+      "number": 58
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Gate",
+      "number": 53
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Octave",
+      "number": 59
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Direction",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Division",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Swing",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Seq Length",
+      "number": 67
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Seq Mute",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Seq Clear",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Seq Hold",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Seq Loop",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Seq Record",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "Sequencer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Seq Quantise",
+      "number": 79
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 1 Source",
+      "number": 100
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 2 Source",
+      "number": 101
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 3 Source",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 4 Source",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 5 Source",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 6 Source",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 7 Source",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 8 Source",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 1 Dest",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 2 Dest",
+      "number": 109
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 3 Dest",
+      "number": 110
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 4 Dest",
+      "number": 111
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 5 Dest",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 6 Dest",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 7 Dest",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 8 Dest",
+      "number": 115
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 1 Depth",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 2 Depth",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 3 Depth",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 4 Depth",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 5 Depth",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 6 Depth",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 7 Depth",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModSlot 8 Depth",
+      "number": 95
+    },
+    {
+      "channel": -1,
+      "group": "Channel Mode",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "All Sound Off",
+      "number": 120
+    },
+    {
+      "channel": -1,
+      "group": "Channel Mode",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Reset All Controllers",
+      "number": 121
+    },
+    {
+      "channel": -1,
+      "group": "Channel Mode",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "All Notes Off",
+      "number": 123
+    },
+    {
+      "channel": -1,
+      "group": "Channel Mode",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Omni Off",
+      "number": 124
+    },
+    {
+      "channel": -1,
+      "group": "Channel Mode",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Omni On",
+      "number": 125
+    }
+  ],
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.modalelectronics.com/cobalt8/"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://modalelectronics.com/wp-content/uploads/2025/05/cobalt8_MANUAL_v2.pdf"
+    }
+  ]
 }

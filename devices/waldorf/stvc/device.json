@@ -1,7 +1,7 @@
 {
   "authors": [],
   "banks": [],
-  "description": "Foto und Beschreibung: © Waldorf Music GmbH, mit freundlicher Genehmigung (Waldorf-Pressematerial).\nPhoto and description: © Waldorf Music GmbH, courtesy of Waldorf Music (press material).",
+  "description": "CC table: Waldorf STVC FAQ, \"Which MIDI CCs are assigned to the parameters?\", https://waldorfmusic.com/faq-stvc/.\nFoto und Beschreibung: © Waldorf Music GmbH, mit freundlicher Genehmigung (Waldorf-Pressematerial).\nPhoto and description: © Waldorf Music GmbH, courtesy of Waldorf Music (press material).",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -132,5 +132,196 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Strings",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Strings Registration",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "Strings",
+      "kind": 1,
+      "max": 2,
+      "min": 0,
+      "name": "Strings Octave Base/Both/8va",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Strings",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Strings Release",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "Strings",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Strings Crescendo",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Strings",
+      "kind": 1,
+      "max": 2,
+      "min": 0,
+      "name": "Strings Ensemble FX Type Strings/Both/Chorus",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Strings",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Strings Ensemble FX On/Off",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Solo",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Solo Tone",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "Solo",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Solo Tremolo",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 2,
+      "min": 0,
+      "name": "Low/Layer/High",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "Solo",
+      "kind": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Solo Env Decay/Release Type",
+      "number": 79
+    },
+    {
+      "channel": -1,
+      "group": "Solo",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Solo Attack",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "Solo",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Solo Decay/Release Amount",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "General",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Balance",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Animate Depth",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Phaser Depth",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Reverb Mix",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Animate Rate",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Phaser Rate",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Reverb Size",
+      "number": 104
+    }
+  ],
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://waldorfmusic.com/stvc/"
+    },
+    {
+      "kind": "support",
+      "title": {
+        "de": "FAQ mit MIDI-CC-Tabelle",
+        "en": "FAQ with MIDI CC table"
+      },
+      "url": "https://waldorfmusic.com/faq-stvc/"
+    }
+  ]
 }

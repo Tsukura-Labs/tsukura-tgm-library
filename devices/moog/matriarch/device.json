@@ -1,7 +1,7 @@
 {
   "authors": [],
   "banks": [],
-  "description": "",
+  "description": "Source: Moog Matriarch V1.0.0 MIDI Documentation, MIDI CC Mapping (pages 5-6), https://cdn.inmusicbrands.com/Moog/Matriarch/Matriarch_MIDI_Documentation.pdf. Program change 1-12 selects saved sequences (page 2).",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -98,5 +98,349 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel (LSB CC 33)",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Rate (LSB CC 35)",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Time (LSB CC 37)",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Rate (LSB CC 40)",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "Noise",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Noise Filter Cutoff (LSB CC 41)",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Delay Time (LSB CC 44)",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Delay Spacing (LSB CC 45)",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Swing (LSB CC 46)",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Gate Length (LSB CC 47)",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Frequency (LSB CC 48)",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 3 Frequency (LSB CC 49)",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 4 Frequency (LSB CC 50)",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain Pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide On",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Latch",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Play",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 1 Octave",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Octave",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 3 Octave",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 4 Octave",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Hard Sync Enable",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Sync",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 3 Sync",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 4 Sync",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Type",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Gated Glide",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Glide",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Legato Glide",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Delay Ping Pong",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Delay Sync",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Square LFO Polarity",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Mode",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Pattern",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Range / Bank",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Paraphony Voice Mode",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Multi Trig",
+      "number": 95
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "KB Octave",
+      "number": 105
+    }
+  ],
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/matriarch"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "MIDI-Dokumentation",
+        "en": "MIDI documentation"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/Matriarch/Matriarch_MIDI_Documentation.pdf"
+    }
+  ]
 }

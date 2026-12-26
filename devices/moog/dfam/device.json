@@ -1,0 +1,109 @@
+{
+  "authors": [],
+  "banks": [],
+  "description": "Source: Moog DFAM User's Manual (2017), https://cdn.inmusicbrands.com/Moog/DFAM/DFAM_Manual.pdf. The manual contains no MIDI functions.",
+  "device": {
+    "alias": "",
+    "audioMono": 0,
+    "bankOptions": 0,
+    "channelModesJson": "",
+    "color": "",
+    "deviceType": "Synthesizer",
+    "info": {
+      "ports": [
+        {
+          "count": 1,
+          "note": {
+            "de": "6,3-mm-Klinke (TS), auch für Kopfhörer",
+            "en": "1/4-inch jack (TS), also for headphones"
+          },
+          "type": "audio-out"
+        },
+        {
+          "count": 15,
+          "note": {
+            "de": "Eingänge im 3,5-mm-Patchfeld",
+            "en": "Inputs in the 3.5 mm patch bay"
+          },
+          "type": "cv-in"
+        },
+        {
+          "count": 9,
+          "note": {
+            "de": "Ausgänge im 3,5-mm-Patchfeld",
+            "en": "Outputs in the 3.5 mm patch bay"
+          },
+          "type": "cv-out"
+        }
+      ],
+      "schema": "tgm.deviceinfo/1",
+      "source": "tgm-prefill",
+      "text": {
+        "de": {
+          "description": "DFAM (Drummer From Another Mother) ist ein halbmodularer analoger Perkussions-Synthesizer von Moog. Das Gerät hat kein MIDI: Die Bedienungsanleitung nennt weder MIDI-Buchsen noch MIDI-Funktionen. Es lässt sich deshalb nicht per MIDI steuern, und dieses Profil hat keine Parameter und keine Klänge.",
+          "features": [
+            "Kein MIDI",
+            "2 VCOs und Rauschgenerator",
+            "Umschaltbares Tiefpass-/Hochpass-Kaskadenfilter",
+            "8-Schritt-Sequenzer mit Tonhöhe und Anschlag je Schritt",
+            "24 Patchbuchsen (15 Eingänge, 9 Ausgänge), 60 TE Eurorack"
+          ]
+        },
+        "en": {
+          "description": "DFAM (Drummer From Another Mother) is a semi-modular analog percussion synthesizer from Moog. The device has no MIDI: the user manual lists neither MIDI jacks nor MIDI functions. It therefore cannot be controlled by MIDI, and this profile has no parameters and no sounds.",
+          "features": [
+            "No MIDI",
+            "2 VCOs and noise generator",
+            "Selectable low pass / high pass ladder filter",
+            "8-step sequencer with pitch and velocity per step",
+            "24 patch jacks (15 inputs, 9 outputs), 60 HP Eurorack"
+          ]
+        }
+      }
+    },
+    "kind": 0,
+    "name": "DFAM",
+    "nameRuleJson": "",
+    "networkOptionsJson": "",
+    "networkProtocol": "",
+    "note": "",
+    "pluginId": "",
+    "sourceInfo": "Moog DFAM, Tsukura Labs",
+    "sysexDeviceId": 0,
+    "sysexExpected": 0,
+    "sysexHeader": "",
+    "sysexQuietMs": 300,
+    "sysexRequest": "",
+    "sysexTimeoutMs": 3000,
+    "uuid": "613de0710476467d91d0823b5daf3b3f"
+  },
+  "id": "moog/dfam",
+  "images": {},
+  "links": [
+    {
+      "kind": "product",
+      "title": {
+        "de": "Produktseite",
+        "en": "Product page"
+      },
+      "url": "https://www.moogmusic.com/synthesizers/dfam"
+    },
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.inmusicbrands.com/Moog/DFAM/DFAM_Manual.pdf"
+    }
+  ],
+  "manufacturer": {
+    "name": "Moog",
+    "website": ""
+  },
+  "params": [],
+  "presets": [],
+  "schema": "tgm.device/1",
+  "soundpacks": [],
+  "version": 1
+}
