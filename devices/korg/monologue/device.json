@@ -8,7 +8,7 @@
       "uuid": "bee6f09a6ce9460295eccb9af1f8df6e"
     }
   ],
-  "description": "",
+  "description": "Controller source: Korg monologue Owner's Manual, MIDI Implementation Chart (page 58).",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -2359,5 +2359,205 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Pitch",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Shape",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Shape",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Octave",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Wave",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Wave",
+      "number": 51
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sync/Ring",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 1 Level",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCO 2 Level",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Cutoff",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Drive",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Attack",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Decay",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Int",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Type",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Target",
+      "number": 62
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Depth",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Target",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Wave",
+      "number": 58
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Mode",
+      "number": 59
+    }
+  ]
 }

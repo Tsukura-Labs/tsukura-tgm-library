@@ -26,7 +26,7 @@
       "uuid": "428a07e0-08ad-86af-9fb3-f30d02a44778"
     }
   ],
-  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-ABF and PRO-800 manual (prefill by Tsukura Labs).",
+  "description": "Source: Behringer product page https://www.behringer.com/en/products/0718-ABF and PRO-800 manual (prefill by Tsukura Labs). Controller source: Behringer PRO-800 Quick Start Guide, MIDI Continuous Controllers (pages 77-79).",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -400,5 +400,871 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Main volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A Frequency",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A Volume",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A PW",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Frequency",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Volume",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B PW",
+      "number": 13
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Fine",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Frequency",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Resonance",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF ENV amount",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Release",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Sustain",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Decay",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Attack",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Release",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Sustain",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Decay",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Attack",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Poly Mod",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pmod Filter Env amount",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Poly Mod",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pmod OSC B amount",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Frequency",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Amount",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Velocity",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Velocity",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod delay",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Frequency",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Amount",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Unison Detune",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Noise",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Aftertouch",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Aftertouch",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A Saw",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A Saw (CC 49, printed twice in the manual)",
+      "number": 49
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A Square",
+      "number": 50
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Saw",
+      "number": 51
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Tri",
+      "number": 52
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Square",
+      "number": 53
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Sync",
+      "number": 54
+    },
+    {
+      "channel": -1,
+      "group": "Poly Mod",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pmod Frequency A",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "Poly Mod",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pmod VCF",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Shape",
+      "number": 57
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Speed",
+      "number": 58
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Targets",
+      "number": 59
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Keyboard",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF ENV Exp",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF ENV Speed",
+      "number": 62
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA ENV Exp",
+      "number": 63
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Unison",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Bender target",
+      "number": 66
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modwheel Amount",
+      "number": 67
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chromatic Pitch A",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chromatic Pitch B",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modwheel Target",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Target",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA ENV Speed",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Mode",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Dest Frequency",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Dest Filter",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Dest PWM",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A Frequency (fine)",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A Volume (fine)",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc A",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC A PW (fine)",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Frequency (fine)",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Volume (fine)",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B PW (fine)",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc B",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "OSC B Fine (fine)",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Frequency (fine)",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Resonance (fine)",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF ENV amount (fine)",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Release (fine)",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Sustain (fine)",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Decay (fine)",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Attack (fine)",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Release (fine)",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Sustain (fine)",
+      "number": 95
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Decay (fine)",
+      "number": 100
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Attack (fine)",
+      "number": 101
+    },
+    {
+      "channel": -1,
+      "group": "Poly Mod",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pmod Filter Env amount (fine)",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "Poly Mod",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pmod OSC B amount (fine)",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Frequency (fine)",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Amount (fine)",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide (fine)",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Velocity (fine)",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Velocity (fine)",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod delay (fine)",
+      "number": 109
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Frequency (fine)",
+      "number": 110
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Amount (fine)",
+      "number": 111
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Unison Detune (fine)",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Noise (fine)",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Amplifier",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Aftertouch (fine)",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "VCF Aftertouch (fine)",
+      "number": 115
+    },
+    {
+      "channel": -1,
+      "group": "LFO",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Aftertouch (fine)",
+      "number": 116
+    }
+  ]
 }
