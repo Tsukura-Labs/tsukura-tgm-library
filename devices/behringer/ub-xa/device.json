@@ -1,7 +1,7 @@
 {
   "authors": [],
   "banks": [],
-  "description": "",
+  "description": "Controller source: Behringer UB-Xa User Manual, MIDI Continuous Controllers and MIDI NRPNs (patch and program parameters; global calibration values are left out).",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -368,5 +368,826 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Control",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Portamento Amount",
+      "number": 0
+    },
+    {
+      "channel": -1,
+      "group": "Control",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Portamento Bend",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Control",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Detune",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "Control",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Voice Detune",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Control",
+      "kind": 4,
+      "max": 1,
+      "min": 0,
+      "name": "Unison",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Control",
+      "kind": 4,
+      "max": 8,
+      "min": 1,
+      "name": "Polyphonic Voice Count",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Control",
+      "kind": 4,
+      "max": 16,
+      "min": 1,
+      "name": "Unison Voice Count",
+      "number": 6
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Volume",
+      "number": 128
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 63,
+      "min": 0,
+      "name": "Settings",
+      "number": 129
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Pitch Bend Sensitivity",
+      "number": 130
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Transpose",
+      "number": 131
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 132
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 7,
+      "min": 0,
+      "name": "LFO Shapes",
+      "number": 133
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "LFO Channel Amount",
+      "number": 134
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 4,
+      "max": 15,
+      "min": 0,
+      "name": "LFO Mods",
+      "number": 135
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "LFO Trig Point",
+      "number": 256
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 257
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "LFO Phase",
+      "number": 258
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Channel 1 Amount",
+      "number": 259
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Channel 2 Amount",
+      "number": 260
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 15,
+      "min": 0,
+      "name": "LFO Mods",
+      "number": 261
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 7,
+      "min": 0,
+      "name": "LFO Shapes",
+      "number": 262
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 7,
+      "min": 0,
+      "name": "Channel 1 Sends",
+      "number": 263
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 3,
+      "min": 0,
+      "name": "Channel 1 Mods",
+      "number": 264
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 7,
+      "min": 0,
+      "name": "Channel 2 Sends",
+      "number": 265
+    },
+    {
+      "channel": -1,
+      "group": "LFO / Modulation",
+      "kind": 4,
+      "max": 3,
+      "min": 0,
+      "name": "Channel 2 Mods",
+      "number": 266
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Filter A",
+      "number": 384
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Filter D",
+      "number": 385
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Filter S",
+      "number": 386
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Filter R",
+      "number": 387
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Loudness A",
+      "number": 388
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Loudness D",
+      "number": 389
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Loudness S",
+      "number": 390
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Loudness R",
+      "number": 391
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Mod Channel 1 A",
+      "number": 392
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Mod Channel 1 Delay",
+      "number": 393
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Mod Channel 2 A",
+      "number": 394
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Mod Channel 2 Delay",
+      "number": 395
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Pedal R",
+      "number": 396
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "OSC1 PW Amount",
+      "number": 512
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "OSC1 Transpose",
+      "number": 513
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "OSC2 PW Amount",
+      "number": 514
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "OSC2 Transpose",
+      "number": 515
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 3,
+      "min": 0,
+      "name": "Mode",
+      "number": 516
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 7,
+      "min": 0,
+      "name": "OSC1 State",
+      "number": 517
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 2,
+      "min": 0,
+      "name": "OSC1 Shapes",
+      "number": 518
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 2,
+      "min": 0,
+      "name": "OSC2 State",
+      "number": 519
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 4,
+      "max": 2,
+      "min": 0,
+      "name": "OSC2 Shapes",
+      "number": 520
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Frequency",
+      "number": 640
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Resonance",
+      "number": 641
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Modulation",
+      "number": 642
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Noise",
+      "number": 643
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 4,
+      "max": 3,
+      "min": 0,
+      "name": "Modes",
+      "number": 644
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 1 Amount",
+      "number": 768
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 2 Amount",
+      "number": 769
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 3 Amount",
+      "number": 770
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 4 Amount",
+      "number": 771
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 5 Amount",
+      "number": 772
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 6 Amount",
+      "number": 773
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 7 Amount",
+      "number": 774
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 16383,
+      "min": 0,
+      "name": "Bus 8 Amount",
+      "number": 775
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 1 Source",
+      "number": 776
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 1 Destination",
+      "number": 777
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 2 Source",
+      "number": 778
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 2 Destination",
+      "number": 779
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 3 Source",
+      "number": 780
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 3 Destination",
+      "number": 781
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 4 Source",
+      "number": 782
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 4 Destination",
+      "number": 783
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 5 Source",
+      "number": 784
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 5 Destination",
+      "number": 785
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 6 Source",
+      "number": 786
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 6 Destination",
+      "number": 787
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 7 Source",
+      "number": 788
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 7 Destination",
+      "number": 789
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 41,
+      "min": 0,
+      "name": "Bus 8 Source",
+      "number": 790
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 4,
+      "max": 29,
+      "min": 0,
+      "name": "Bus 8 Destination",
+      "number": 791
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Breath Controller",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Balance",
+      "number": 8
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pan",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 1",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 2",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 3",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 4",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Damper Pedal",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sostenuto",
+      "number": 66
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Hold Pedal",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Performance Filter",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "MIDI Controllers",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Depth",
+      "number": 77
+    }
+  ]
 }

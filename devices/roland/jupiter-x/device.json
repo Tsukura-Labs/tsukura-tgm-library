@@ -260,7 +260,7 @@
       "uuid": "91fc01fb5c7d4a07bced75165bdee0fe"
     }
   ],
-  "description": "The JUPITER-X is a Roland synthesizer keyboard based on ZEN-Core that works with models of classic Roland synthesizers (JUPITER-8, JUNO-106, JX-8P, SH-101) and the XV-5080. Sounds are stored as scenes with several parts (512 scenes in 32 banks of 16), and it adds an arpeggiator (I-ARPEGGIO), a vocoder with a connected microphone, Bluetooth and built-in speakers. The sound list holds the 192 factory scenes, all tones of the models, ZEN-Core tones (PR-A to PR-D, XV-5080, COMMON) and the drum kits. Source: Roland JUPITER-X Sound List Ver. 3.0 (JUPITER-X_sound_list_eng02_W) and JUPITER-X/Xm MIDI Implementation (Bank Select MSB/LSB and program change; list number 1-128 = program value 0-127). The scene mapping (bank-no. n-m = scene (n-1)*16+m) follows from 512 scenes = MSB 85, LSB 0-3.",
+  "description": "The JUPITER-X is a Roland synthesizer keyboard based on ZEN-Core that works with models of classic Roland synthesizers (JUPITER-8, JUNO-106, JX-8P, SH-101) and the XV-5080. Sounds are stored as scenes with several parts (512 scenes in 32 banks of 16), and it adds an arpeggiator (I-ARPEGGIO), a vocoder with a connected microphone, Bluetooth and built-in speakers. The sound list holds the 192 factory scenes, all tones of the models, ZEN-Core tones (PR-A to PR-D, XV-5080, COMMON) and the drum kits. Source: Roland JUPITER-X Sound List Ver. 3.0 (JUPITER-X_sound_list_eng02_W) and JUPITER-X/Xm MIDI Implementation (Bank Select MSB/LSB and program change; list number 1-128 = program value 0-127). The scene mapping (bank-no. n-m = scene (n-1)*16+m) follows from 512 scenes = MSB 85, LSB 0-3. Controller source: Roland JUPITER-X/Xm MIDI Implementation, received control changes.",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -125400,5 +125400,196 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Time",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pan",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Hold 1",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sostenuto",
+      "number": 66
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Soft",
+      "number": 67
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Legato Foot Switch",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release Time",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack Time",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Cutoff",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay Time",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Rate",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Depth",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Delay",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Control",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Reverb Send Level",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chorus Send Level",
+      "number": 93
+    }
+  ]
 }

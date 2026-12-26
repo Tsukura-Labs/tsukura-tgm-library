@@ -230,7 +230,7 @@
       "uuid": "a0bdebc02d4447758bc9cf4aab5510e6"
     }
   ],
-  "description": "The FANTOM-6, FANTOM-7 and FANTOM-8 are Roland workstation keyboards built on the ZEN-Core sound engine. The unit combines controller, synthesizer, sequencer and sampler: up to 16 zones are combined in a scene, the MIDI sequencer has 16 tracks, and 16 pads play samples. The three models differ in their keyboard. The sound list holds the factory scenes, ZEN-Core tones (PR-A to PR-E and CMN), drum kits and SuperNATURAL Acoustic and V-Piano tones. Source: Roland FANTOM Sound List (FANTOM_SoundList_multi02_W), FANTOM-6/7/8 MIDI Implementation (Bank Select MSB/LSB and program change; list numbers 1-128 are program values 0-127) and Owner's Manual; expansion sounds (EXZ/EXSN) are not included.",
+  "description": "The FANTOM-6, FANTOM-7 and FANTOM-8 are Roland workstation keyboards built on the ZEN-Core sound engine. The unit combines controller, synthesizer, sequencer and sampler: up to 16 zones are combined in a scene, the MIDI sequencer has 16 tracks, and 16 pads play samples. The three models differ in their keyboard. The sound list holds the factory scenes, ZEN-Core tones (PR-A to PR-E and CMN), drum kits and SuperNATURAL Acoustic and V-Piano tones. Source: Roland FANTOM Sound List (FANTOM_SoundList_multi02_W), FANTOM-6/7/8 MIDI Implementation (Bank Select MSB/LSB and program change; list numbers 1-128 are program values 0-127) and Owner's Manual; expansion sounds (EXZ/EXSN) are not included. Controller source: Roland FANTOM-6/7/8 MIDI Implementation, received control changes.",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -115882,5 +115882,286 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Modulation",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Breath",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Foot Pedal",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Time",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pan",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Expression",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 1",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 2",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 3",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 4",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Hold 1",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sostenuto",
+      "number": 66
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Soft",
+      "number": 67
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Legato Foot Switch",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release Time",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack Time",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Cutoff",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Tone",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay Time",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Rate",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Depth",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "Vibrato",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vibrato Delay",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 5",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 6",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 7",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "General Purpose",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "General Purpose 8",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Portamento Control",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Reverb Send Level",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Chorus Send Level",
+      "number": 93
+    }
+  ]
 }
