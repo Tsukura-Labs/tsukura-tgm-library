@@ -156,6 +156,7 @@
     },
     "dumpProfile": {
       "schema": "tgm.dump/1",
+      "programChange": false,
       "identity": {
         "request": "F0 7E 7F 06 01 F7",
         "state": "unknown",
@@ -315,7 +316,7 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1,
+  "version": 2,
   "params": [
     {
       "name": "MIDI Channel",

@@ -158,10 +158,20 @@
                 "fmt": "b7",
                 "var": "prog"
               }
-            ]
+            ],
+            "prefix": {
+              "match": "F0 00 20 29 01 ?? ?? 02 ?? ??",
+              "replace": "F0 00 20 29 01 ?? ?? 02 ?? ??"
+            }
           },
           "writable": true,
-          "source": 0
+          "source": 0,
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 00 20 29 01 ?? ?? 02 ?? ??",
+              "replace": "F0 00 20 29 01 ?? ?? 00 09"
+            }
+          }
         }
       ],
       "functions": {
@@ -239,14 +249,21 @@
           }
         },
         "audition": {
-          "state": "unknown",
+          "state": "prepare",
+          "source": 0,
+          "areas": [
+            "programsAD"
+          ],
+          "prepare": [
+            "sysexRx"
+          ],
           "hint": {
-            "de": "Der Umbau eines gespeicherten Klangs in den Bearbeitungsspeicher lässt sich im Profil noch nicht ausdrücken (Modell-Byte muss erhalten bleiben).",
-            "en": "Turning a stored program into an edit buffer dump cannot be expressed in this profile yet (the model byte must be kept)."
+            "de": "Schickt den Klang in den Bearbeitungsspeicher, ohne zu speichern. Am Gerät noch nicht geprüft.",
+            "en": "Sends the sound to the edit buffer without storing. Not checked on a device yet."
           }
         },
         "writeSlot": {
-          "state": "unknown",
+          "state": "prepare",
           "source": 0,
           "areas": [
             "programsAD"
@@ -256,12 +273,12 @@
             "sysexRx"
           ],
           "hint": {
-            "de": "Noch gesperrt: Das Schreibformat stammt nur aus fremdem Beta-Code und ist nicht am Gerät geprüft.",
-            "en": "Blocked for now: the write format comes only from third-party beta code and is untested on hardware."
+            "de": "Speichert den Klang auf dem Platz und ersetzt den alten. TGM sichert ihn vorher und liest danach zurück. Am Gerät noch nicht geprüft.",
+            "en": "Stores the sound in the slot and replaces the old one. TGM backs it up first and reads the slot back afterwards. Not checked on a device yet."
           }
         },
         "writeBank": {
-          "state": "unknown",
+          "state": "prepare",
           "source": 0,
           "areas": [
             "programsAD"
@@ -271,12 +288,12 @@
             "sysexRx"
           ],
           "hint": {
-            "de": "Noch gesperrt: Das Schreibformat stammt nur aus fremdem Beta-Code und ist nicht am Gerät geprüft.",
-            "en": "Blocked for now: the write format comes only from third-party beta code and is untested on hardware."
+            "de": "Schreibt die Klänge der Bank einzeln nacheinander und ersetzt die alten. Am Gerät noch nicht geprüft.",
+            "en": "Writes the sounds of the bank one by one and replaces the old ones. Not checked on a device yet."
           }
         },
         "restoreAll": {
-          "state": "unknown",
+          "state": "prepare",
           "source": 0,
           "areas": [
             "programsAD"
@@ -286,8 +303,8 @@
             "sysexRx"
           ],
           "hint": {
-            "de": "Noch gesperrt: Das Schreibformat stammt nur aus fremdem Beta-Code und ist nicht am Gerät geprüft.",
-            "en": "Blocked for now: the write format comes only from third-party beta code and is untested on hardware."
+            "de": "Spielt die gesicherten Klänge einzeln zurück. Grundeinstellungen werden nicht geschrieben. Am Gerät noch nicht geprüft.",
+            "en": "Sends the saved sounds back one by one. Global settings are not written. Not checked on a device yet."
           }
         },
         "readParams": {
@@ -328,5 +345,5 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }

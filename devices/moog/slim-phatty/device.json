@@ -100,6 +100,276 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "state": "unknown",
+        "hint": {
+          "de": "Wie sich der Slim Phatty auf die Geräteabfrage meldet, ist nicht belegt. Gerät bei Bedarf selbst wählen (unter Windows oft \"USB Audio Device\").",
+          "en": "How the Slim Phatty answers the device inquiry is not confirmed. Choose the device yourself if needed (on Windows often \"USB Audio Device\")."
+        }
+      },
+      "portNames": [
+        "Slim Phatty",
+        "Phatty"
+      ],
+      "devId": {
+        "default": 0,
+        "min": 0,
+        "max": 127
+      },
+      "pacing": {
+        "gapMs": 100,
+        "msgDelayMs": 0,
+        "quietMs": 1000,
+        "timeoutMs": 15000
+      },
+      "ack": null,
+      "prepare": [],
+      "areas": [
+        {
+          "id": "presets",
+          "name": {
+            "de": "Presets (00-99)",
+            "en": "Presets (00-99)"
+          },
+          "kind": "sound",
+          "slots": 100,
+          "progsPerBank": 100,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 04 05 06 04 {slot} 00 00 00 00 00 00 00 00 00 00 F7",
+          "reply": {
+            "header": "F0 04 05 05 03",
+            "messages": 1,
+            "group": "single"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": true,
+          "source": 0,
+          "slotField": {
+            "offset": 5,
+            "fmt": "b7",
+            "var": "slot"
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 04 05 05 03 ??",
+              "replace": "F0 04 05 05 03 {slot}"
+            }
+          },
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 23,
+            "length": 13,
+            "enc": "moogPhatty"
+          }
+        },
+        {
+          "id": "bank",
+          "name": {
+            "de": "Alle 100 Presets als ein Block",
+            "en": "All 100 presets as one block"
+          },
+          "kind": "other",
+          "slots": 1,
+          "progsPerBank": 1,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 0,
+          "readVia": "request",
+          "request": "F0 04 05 06 00 00 00 00 00 00 00 00 00 00 00 00 F7",
+          "reply": {
+            "header": "F0 04 05 01 03",
+            "messages": 1,
+            "group": "single"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": true,
+          "source": 1,
+          "toSlot": {
+            "prefix": {
+              "match": "F0 04 05 01 03",
+              "replace": "F0 04 05 01 03"
+            }
+          }
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Antwort des Slim Phatty nicht belegt.",
+            "en": "The Slim Phatty's reply is not confirmed."
+          },
+          "source": 1
+        },
+        "readNames": {
+          "state": "auto",
+          "areas": [
+            "presets"
+          ],
+          "hint": {
+            "de": "Eine reine Namensliste gibt es nicht: TGM liest die 100 Presets einzeln und nimmt die Namen daraus.",
+            "en": "There is no names-only list: TGM reads the 100 presets one by one and takes the names from them."
+          },
+          "source": 0
+        },
+        "readCurrent": {
+          "state": "auto",
+          "request": "F0 04 05 06 03 00 00 00 00 00 00 00 00 00 00 00 F7",
+          "reply": {
+            "header": "F0 04 05 04 03",
+            "messages": 1,
+            "group": "single"
+          },
+          "hint": {
+            "de": "Liest den Stand der Bedienelemente (Panel), auch ungespeicherte Änderungen. Aus Fremd-Programmen belegt, nicht von Moog.",
+            "en": "Reads the panel state, including unsaved changes. Confirmed by third-party code, not by Moog."
+          },
+          "source": 0
+        },
+        "readSlot": {
+          "state": "auto",
+          "areas": [
+            "presets"
+          ],
+          "hint": {
+            "de": "Abfrage aus Fremd-Programmen, von Moog nicht beschrieben. Ohne Antwort: Preset wählen und im SysEx-Menü SEND CURRENT PRESET auslösen.",
+            "en": "Request from third-party code, not described by Moog. If no reply: select the preset and run SEND CURRENT PRESET in the SysEx menu."
+          },
+          "source": 0
+        },
+        "readBank": {
+          "state": "auto",
+          "areas": [
+            "presets"
+          ],
+          "hint": {
+            "de": "TGM liest die 100 Presets einzeln nacheinander.",
+            "en": "TGM reads the 100 presets one by one."
+          },
+          "source": 0
+        },
+        "readSystem": {
+          "state": "auto",
+          "request": "F0 04 05 06 02 00 00 00 00 00 00 00 00 00 00 00 F7",
+          "reply": {
+            "header": "F0 04 05 03 01",
+            "messages": 1,
+            "group": "single"
+          },
+          "hint": {
+            "de": "Holt den Gesamt-Dump (Presets, Global, Performance-Sets). Abfrage aus Fremd-Programm; sonst am Gerät: SysEx-Menü > BULK DUMP.",
+            "en": "Fetches the bulk dump (presets, global, performance sets). Request from third-party code; otherwise on the device: SysEx menu > BULK DUMP."
+          },
+          "source": 1
+        },
+        "backupAll": {
+          "state": "auto",
+          "areas": [
+            "bank"
+          ],
+          "hint": {
+            "de": "Holt alle 100 Presets als einen Block und den Gesamt-Dump.",
+            "en": "Fetches all 100 presets as one block and the bulk dump."
+          },
+          "source": 1
+        },
+        "audition": {
+          "state": "none",
+          "hint": {
+            "de": "Ein empfangenes Preset wird sofort gespeichert. Probehören ohne Überschreiben ist nicht belegt.",
+            "en": "A received preset is stored at once. Listening without overwriting is not documented."
+          },
+          "source": 2
+        },
+        "writeSlot": {
+          "state": "manual",
+          "areas": [
+            "presets"
+          ],
+          "hint": {
+            "de": "Am Gerät den Zielplatz wählen, dann senden. Laut Handbuch wird das Preset am gerade gewählten Platz gespeichert und überschreibt ihn.",
+            "en": "Select the target slot on the device, then send. Per the manual the preset is stored at the currently selected slot and overwrites it."
+          },
+          "source": 2
+        },
+        "writeBank": {
+          "state": "auto",
+          "areas": [
+            "bank"
+          ],
+          "hint": {
+            "de": "Sendet den gesicherten 100er-Block unverändert zurück; er ersetzt alle 100 Presets.",
+            "en": "Sends the saved block of 100 back unchanged; it replaces all 100 presets."
+          },
+          "source": 2
+        },
+        "restoreAll": {
+          "state": "auto",
+          "areas": [
+            "bank"
+          ],
+          "hint": {
+            "de": "Ersetzt alle 100 Presets durch den gesicherten Block. Global und Performance-Sets werden nicht zurückgespielt.",
+            "en": "Replaces all 100 presets with the saved block. Global settings and performance sets are not restored."
+          },
+          "source": 2
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Einzelne Werte kann TGM nicht abfragen.",
+            "en": "TGM cannot request single values."
+          },
+          "source": 0
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Fremd-Programme kennen Teile des Aufbaus; die Werte sind in diesem Profil noch nicht eingetragen.",
+            "en": "Third-party code knows parts of the layout; the values are not yet entered in this profile."
+          },
+          "source": 0
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://gitlab.com/jp-ma/phatty-editor/-/blob/master/libphatty/phatty.c",
+          "title": "jp-ma/phatty-editor (2015): panel request 06 03, preset request 06 04; tools/codegen-fmt.lisp: name and parameter bits"
+        },
+        {
+          "url": "https://github.com/dagargo/phatty/blob/master/phatty/connector.py",
+          "title": "dagargo/phatty (Little Phatty): requests 00/02/03/04, bank and bulk headers, identity reply, preset.py"
+        },
+        {
+          "url": "https://cdn.inmusicbrands.com/Moog/SlimPhatty/Slim_Phatty_Manual.pdf",
+          "title": "Moog Slim Phatty User's Manual: preset names, SysEx menus (p. 42-44), receiving SysEx"
+        },
+        {
+          "url": "https://forum.moogmusic.com/viewtopic.php?t=24020",
+          "title": "Moog forum: phatty-editor thread; its author works on a Slim Phatty"
+        }
+      ],
+      "notes": "Moog publishes no SysEx specification; all request bytes come from open-source code. phatty-editor's author owns a Slim Phatty (forum); dagargo/phatty targets the Little Phatty. The tested firmware is stated by neither (latest Slim Phatty OS: 3.21). Preset dump: 193 bytes F0 04 05 05 03 <nn> ...; panel dump F0 04 05 04 03 02 ...; bank F0 04 05 01 03 (17144 bytes, ONE message with all presets); bulk F0 04 05 03 01 (17277 bytes) - lengths from dagargo test files, other versions exist (+202). The Fabio-Synth manager states bank and bulk may arrive as one message per preset: conflicts with dagargo's files. NAME (enc moogPhatty): 13 chars from byte 23 of a 193-byte preset dump, own alphabet (manual, phatty.h); decodes phatty-editor's default-preset.syx to 'THANK YOU BOB'. dagargo preset.py uses mask 3 instead of 7 for odd i, too narrow for indices 64..72. Name positions inside the bank block are not determined. STORING: manual says a single preset is stored at the current location; dagargo sets byte 5 to the slot and sends 100 presets without program change - unresolved, so writeSlot is manual (select slot, byte 5 is set too). IDENTITY: dagargo (Little Phatty) expects F0 7E 7F 06 02 04 00 05 00 01 <4 version bytes> F7; not confirmed for the Slim Phatty. USB name per manual 'USB Audio Device' (too generic for portNames)."
     }
   },
   "id": "moog/slim-phatty",
@@ -2712,5 +2982,5 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3
 }

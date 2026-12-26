@@ -135,7 +135,243 @@
     "sysexQuietMs": 300,
     "sysexRequest": "",
     "sysexTimeoutMs": 3000,
-    "uuid": "1f1884e2e34244aea6f5391b1ac99992"
+    "uuid": "1f1884e2e34244aea6f5391b1ac99992",
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "state": "unknown",
+        "hint": {
+          "de": "Eine Antwort auf die allgemeine Geräteabfrage ist in den Quellen nicht gezeigt.",
+          "en": "The sources show no reply to the standard device inquiry."
+        }
+      },
+      "portNames": [
+        "TR-8S"
+      ],
+      "devId": {
+        "default": 16,
+        "min": 16,
+        "max": 31
+      },
+      "pacing": {
+        "gapMs": 600,
+        "msgDelayMs": 5,
+        "quietMs": 1200,
+        "timeoutMs": 8000
+      },
+      "ack": null,
+      "prepare": [],
+      "areas": [
+        {
+          "id": "kits",
+          "name": {
+            "de": "Kits",
+            "en": "Kits"
+          },
+          "kind": "drum",
+          "slots": 128,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "request": "F0 41 {dev} 00 00 00 45 12 < 50 00 00 51 00 00 00 {slot} 00 00 00 01 > {rchk} F7",
+          "reply": {
+            "header": "F0 41 {dev} 00 00 00 45 12 50 00 01",
+            "messages": 0,
+            "group": "single",
+            "ignore": "F0 41 {dev} 00 00 00 45 12 50 00 01 10"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": true,
+          "source": 0,
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 0,
+            "length": 16,
+            "enc": "packed7",
+            "packedDataOffset": 12
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 41 ?? 00 00 00 45 12 50 00 01",
+              "replace": "F0 41 {dev} 00 00 00 45 12 50 00 01"
+            }
+          },
+          "begin": "F0 41 {dev} 00 00 00 45 12 < 50 00 00 50 00 00 00 {slot} 00 00 00 01 > {rchk} F7",
+          "store": "F0 41 {dev} 00 00 00 45 12 < 50 00 00 02 00 {slot} > {rchk} F7"
+        },
+        {
+          "id": "patterns",
+          "name": {
+            "de": "Pattern",
+            "en": "Patterns"
+          },
+          "kind": "pattern",
+          "slots": 128,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "request": "F0 41 {dev} 00 00 00 45 12 < 50 00 00 41 00 00 00 {slot} 00 00 00 01 > {rchk} F7",
+          "reply": {
+            "header": "F0 41 {dev} 00 00 00 45 12 50 00 01",
+            "messages": 0,
+            "group": "single",
+            "ignore": "F0 41 {dev} 00 00 00 45 12 50 00 01 10"
+          },
+          "checksum": {
+            "type": "none"
+          },
+          "writable": true,
+          "source": 0,
+          "nameRule": {
+            "messageIndex": 0,
+            "offset": 0,
+            "length": 16,
+            "enc": "packed7",
+            "packedDataOffset": 12
+          },
+          "toSlot": {
+            "prefix": {
+              "match": "F0 41 ?? 00 00 00 45 12 50 00 01",
+              "replace": "F0 41 {dev} 00 00 00 45 12 50 00 01"
+            }
+          },
+          "begin": "F0 41 {dev} 00 00 00 45 12 < 50 00 00 40 00 00 00 {slot} 00 00 00 01 > {rchk} F7",
+          "store": "F0 41 {dev} 00 00 00 45 12 < 50 00 00 01 00 {slot} > {rchk} F7"
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Gerät über den MIDI-Portnamen wählen.",
+            "en": "Choose by MIDI port name."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "areas": [
+            "kits",
+            "patterns"
+          ],
+          "source": 0
+        },
+        "readCurrent": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das Gerät gibt nicht preis, was gerade gewählt ist.",
+            "en": "The device does not report what is currently selected."
+          }
+        },
+        "readSlot": {
+          "state": "auto",
+          "areas": [
+            "kits",
+            "patterns"
+          ],
+          "source": 0
+        },
+        "readBank": {
+          "state": "auto",
+          "areas": [
+            "kits",
+            "patterns"
+          ],
+          "source": 0
+        },
+        "readSystem": {
+          "state": "auto",
+          "request": "F0 41 {dev} 00 00 00 45 12 < 50 00 00 31 00 00 00 00 00 00 00 01 > {rchk} F7",
+          "reply": {
+            "header": "F0 41 {dev} 00 00 00 45 12 50 00 01",
+            "messages": 0,
+            "group": "single",
+            "ignore": "F0 41 {dev} 00 00 00 45 12 50 00 01 10"
+          },
+          "source": 0
+        },
+        "backupAll": {
+          "state": "auto",
+          "areas": [
+            "kits",
+            "patterns"
+          ],
+          "source": 0
+        },
+        "audition": {
+          "state": "none",
+          "hint": {
+            "de": "Es gibt keinen Bearbeitungsspeicher: Jede Übertragung beschreibt sofort den Speicherplatz.",
+            "en": "There is no edit buffer: every transfer overwrites the slot at once."
+          }
+        },
+        "writeSlot": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "kits",
+            "patterns"
+          ],
+          "hint": {
+            "de": "Ersetzt den Speicherplatz sofort; TGM sichert ihn vorher. Speichern eines Kits stellt das gerade laufende Pattern auf dieses Kit um. Am Gerät noch nicht geprüft.",
+            "en": "Replaces the slot at once; TGM backs it up first. Storing a kit makes the current pattern use that kit. Not checked on a device yet."
+          }
+        },
+        "writeBank": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "kits",
+            "patterns"
+          ],
+          "hint": {
+            "de": "Schreibt Kits oder Pattern einzeln nacheinander und ersetzt die alten. Erst Kits, dann Pattern schreiben. Am Gerät noch nicht geprüft.",
+            "en": "Writes kits or patterns one by one and replaces the old ones. Write kits first, then patterns. Not checked on a device yet."
+          }
+        },
+        "restoreAll": {
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "kits",
+            "patterns"
+          ],
+          "hint": {
+            "de": "Spielt die gesicherten Kits und Pattern einzeln zurück. Grundeinstellungen werden nicht geschrieben. Am Gerät noch nicht geprüft.",
+            "en": "Sends the saved kits and patterns back one by one. Global settings are not written. Not checked on a device yet."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Keine Einzelabfrage beschrieben.",
+            "en": "No single-value request documented."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Lage teilweise bekannt, noch nicht zugeordnet.",
+            "en": "Layout partly known, not yet mapped."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/techkayacodes/tr8s-studio/main/docs/PROTOCOL.md",
+          "title": "tr8s-studio: TR-8S SysEx protocol (verified on firmware 2.51/3.00)"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/techkayacodes/tr8s-studio/main/src/tr8s/transport.py",
+          "title": "tr8s-studio transport.py"
+        },
+        {
+          "url": "https://github.com/compuphonic/TR-8S-SysEx",
+          "title": "compuphonic/TR-8S-SysEx captures"
+        }
+      ],
+      "notes": "Unofficial. Reads are DT1 to utility 'get' addresses (index, count=1); the answer is several DT1 chunks (1024.. bytes, packed7) at 50 00 01 0n plus progress at 50 00 01 10, which must be filtered when reassembling. Names use header 50 00 01 0A semantics (first 1024-byte chunk). Never send RQ1 to unknown addresses (port may hang). Nothing tested by us."
+    }
   },
   "id": "roland/tr-8s",
   "images": {},
@@ -146,5 +382,5 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }

@@ -288,7 +288,208 @@
     "sysexQuietMs": 300,
     "sysexRequest": "",
     "sysexTimeoutMs": 3000,
-    "uuid": "c2fb95e98ec445f09ea918b9ee1d0e9b"
+    "uuid": "c2fb95e98ec445f09ea918b9ee1d0e9b",
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "protocol": "asm-leviasynth",
+      "transport": {
+        "type": "serial",
+        "usb": [
+          "0A67:5023",
+          "0A67:5123"
+        ],
+        "baud": 256000
+      },
+      "identity": {
+        "state": "unknown",
+        "hint": {
+          "de": "Das Gerät wird an seinem USB-Anschluss erkannt, nicht über MIDI.",
+          "en": "The device is recognised by its USB port, not through MIDI."
+        }
+      },
+      "portNames": [
+        "Leviasynth"
+      ],
+      "pacing": {
+        "gapMs": 5,
+        "msgDelayMs": 0,
+        "quietMs": 300,
+        "timeoutMs": 5000
+      },
+      "ack": null,
+      "prepare": [],
+      "areas": [
+        {
+          "id": "programs",
+          "name": {
+            "de": "Klänge (Bank A–H)",
+            "en": "Sounds (banks A–H)"
+          },
+          "kind": "sound",
+          "slots": 1024,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "writable": false,
+          "source": 0,
+          "bankMap": [
+            {
+              "msb": 0,
+              "lsb": 0
+            },
+            {
+              "msb": 0,
+              "lsb": 1
+            },
+            {
+              "msb": 0,
+              "lsb": 2
+            },
+            {
+              "msb": 0,
+              "lsb": 3
+            },
+            {
+              "msb": 0,
+              "lsb": 4
+            },
+            {
+              "msb": 0,
+              "lsb": 5
+            },
+            {
+              "msb": 0,
+              "lsb": 6
+            },
+            {
+              "msb": 0,
+              "lsb": 7
+            }
+          ],
+          "pcOffset": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das Gerät wird an seinem USB-Anschluss erkannt, nicht über MIDI.",
+            "en": "The device is recognised by its USB port, not through MIDI."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "hint": {
+            "de": "Eine reine Namensliste gibt es nicht: TGM liest die Klänge einzeln über USB und nimmt die Namen daraus.",
+            "en": "There is no names-only list: TGM reads the sounds one by one over USB and takes the names from them."
+          },
+          "source": 0,
+          "areas": [
+            "programs"
+          ]
+        },
+        "readSlot": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM liest den Platz über den USB-Anschluss des Geräts.",
+            "en": "TGM reads the slot through the USB port of the device."
+          },
+          "source": 0,
+          "areas": [
+            "programs"
+          ]
+        },
+        "readBank": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM liest die 128 Klänge der Bank einzeln nacheinander.",
+            "en": "TGM reads the 128 sounds of the bank one by one."
+          },
+          "source": 0,
+          "areas": [
+            "programs"
+          ]
+        },
+        "backupAll": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM liest alle 1024 Klänge über den USB-Anschluss des Geräts.",
+            "en": "TGM reads all 1024 sounds through the USB port of the device."
+          },
+          "source": 0,
+          "areas": [
+            "programs"
+          ]
+        },
+        "readCurrent": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        },
+        "readSystem": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        },
+        "audition": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        },
+        "writeSlot": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        },
+        "writeBank": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        },
+        "restoreAll": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das kann TGM beim Leviasynth nicht: Belegt und eingebaut ist nur das Lesen gespeicherter Klänge.",
+            "en": "TGM cannot do this with the Leviasynth: only reading stored sounds is documented and built in."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://www.mecldata.com/download/asm/Leviasynth_SysEx_Specification_1.2.0.pdf",
+          "title": "Leviasynth SysEx Specification 1.2.0"
+        },
+        {
+          "url": "https://github.com/chrislongo/asm-leviasynth-reference",
+          "title": "asm-leviasynth-reference"
+        }
+      ],
+      "notes": "Reading goes over the serial USB port of the device, not over MIDI. Writing (0006 / 0014) is documented, not built. Not verified on a device."
+    }
   },
   "id": "asm/leviasynth",
   "images": {},
@@ -76844,5 +77045,5 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3
 }

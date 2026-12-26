@@ -42,6 +42,39 @@
         "networkProtocol": { "type": ["string", "integer", "null"] },
         "networkOptionsJson": { "type": ["string", "null"] },
         "audioMono": { "type": ["boolean", "integer", "null"] },
+        "channels": {
+          "type": ["array", "null"],
+          "maxItems": 16,
+          "description": "The MIDI channels the device has (its build; the port is never part of a package). Missing = one normal channel.",
+          "items": {
+            "type": "object",
+            "required": ["ch"],
+            "properties": {
+              "ch": { "type": "integer", "minimum": 1, "maximum": 16 },
+              "role": { "type": "string", "enum": ["normal", "drum", "control"] },
+              "name": { "type": ["string", "null"], "maxLength": 60 }
+            }
+          }
+        },
+        "volume": {
+          "type": ["object", "null"],
+          "description": "The command the device takes for its volume (the fader of a MIDI channel strip). Missing = CC 7.",
+          "required": ["kind"],
+          "properties": {
+            "kind": { "type": "string", "enum": ["cc", "nrpn", "sysex"] },
+            "controller": { "type": "integer", "minimum": 0, "maximum": 127, "description": "cc: controller number" },
+            "msb": { "type": "integer", "minimum": 0, "maximum": 127, "description": "nrpn: parameter number MSB (CC 99)" },
+            "lsb": { "type": "integer", "minimum": 0, "maximum": 127, "description": "nrpn: parameter number LSB (CC 98)" },
+            "bits": { "type": "integer", "enum": [7, 14], "description": "nrpn: 7-bit (CC 6) or 14-bit value (CC 6 + CC 38)" },
+            "template": {
+              "type": "string",
+              "maxLength": 190,
+              "pattern": "^[Ff]0( ([0-7][0-9A-Fa-f]|vv|vm|vl|nn))+ [Ff]7$",
+              "description": "sysex: hex bytes with placeholders vv (value 7-bit), vm / vl (MSB / LSB of a 14-bit value), nn (MIDI channel 0-15)"
+            },
+            "max": { "type": "integer", "minimum": 1, "maximum": 16383, "description": "top of the value range (fader full up)" }
+          }
+        },
         "dumpProfile": {
           "type": ["object", "null"],
           "required": ["schema"],

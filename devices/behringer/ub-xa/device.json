@@ -129,6 +129,234 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "state": "unknown",
+        "hint": {
+          "de": "Ob der UB-Xa auf die allgemeine Geräteabfrage antwortet, ist nicht belegt.",
+          "en": "It is not documented that the UB-Xa answers the standard device inquiry."
+        }
+      },
+      "portNames": [
+        "UB-Xa"
+      ],
+      "pacing": {
+        "gapMs": 30,
+        "msgDelayMs": 0,
+        "quietMs": 1000,
+        "timeoutMs": 3000
+      },
+      "ack": null,
+      "prepare": [],
+      "areas": [
+        {
+          "id": "programs",
+          "name": {
+            "de": "Klänge (Bank A–D)",
+            "en": "Sounds (banks A–D)"
+          },
+          "kind": "sound",
+          "slots": 512,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "writable": true,
+          "source": 5,
+          "bankMap": [
+            {
+              "msb": 0,
+              "lsb": 0
+            },
+            {
+              "msb": 0,
+              "lsb": 1
+            },
+            {
+              "msb": 0,
+              "lsb": 2
+            },
+            {
+              "msb": 0,
+              "lsb": 3
+            }
+          ],
+          "pcOffset": 0
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Eine Antwort auf die allgemeine Geräteabfrage ist nicht belegt. Das Gerät wird über den MIDI-Portnamen oder von Hand gewählt.",
+            "en": "A reply to the standard device inquiry is not documented. Choose the device by MIDI port name or by hand."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "hint": {
+            "de": "Eine reine Namensliste gibt es nicht: TGM liest die Klänge einzeln und nimmt die Namen daraus.",
+            "en": "There is no names-only list: TGM reads the sounds one by one and takes the names from them."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "readCurrent": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM liest das aktuelle Programm; der Name ist der des oberen Klangs (Upper).",
+            "en": "TGM reads the current program; the name is that of the upper sound."
+          },
+          "source": 5
+        },
+        "readSlot": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM fordert den Platz als Datei an und bestätigt jedes Datenpaket.",
+            "en": "TGM requests the slot as a file and acknowledges every data packet."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "readBank": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM liest die 128 Klänge der Bank einzeln nacheinander.",
+            "en": "TGM reads the 128 sounds of the bank one by one."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "readSystem": {
+          "state": "manual",
+          "reply": {
+            "header": "F0 00 20 32 00 01",
+            "messages": 0,
+            "group": "single"
+          },
+          "hint": {
+            "de": "Am UB-Xa SHIFT + Taste 58 (Globals), „Sysex Data Dump“, dann „Globals“ senden.",
+            "en": "On the UB-Xa press SHIFT + button 58 (Globals), 'Sysex Data Dump', then send 'Globals'."
+          },
+          "source": 0
+        },
+        "backupAll": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM liest alle 512 Klänge. „Split Double“ und „Globals“ am Gerät über SHIFT + Taste 58, „Sysex Data Dump“, senden.",
+            "en": "TGM reads all 512 sounds. Send 'Split Double' and 'Globals' on the device with SHIFT + button 58, 'Sysex Data Dump'."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "audition": {
+          "state": "auto",
+          "hint": {
+            "de": "TGM legt den Klang in den Bearbeitungsspeicher (Upper), ohne zu speichern. Das Schreiben ist am Gerät noch nicht geprüft.",
+            "en": "TGM puts the sound into the edit buffer (upper), without storing. Writing has not been checked on a device yet."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "writeSlot": {
+          "state": "auto",
+          "hint": {
+            "de": "Überschreibt den Klang auf dem Platz. TGM sichert vorher den alten und liest danach zur Kontrolle zurück. Das Schreiben ist am Gerät noch nicht geprüft.",
+            "en": "Overwrites the sound on the slot. TGM backs up the old one first and reads it back afterwards to check. Writing has not been checked on a device yet."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "writeBank": {
+          "state": "auto",
+          "hint": {
+            "de": "Schreibt die Klänge der Bank nacheinander und überschreibt dabei vorhandene Klänge. Das Schreiben ist am Gerät noch nicht geprüft.",
+            "en": "Writes the sounds of the bank one after the other and overwrites existing sounds. Writing has not been checked on a device yet."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "restoreAll": {
+          "state": "auto",
+          "hint": {
+            "de": "Spielt die gesicherten Klänge zurück und überschreibt die im Gerät. „Split Double“ und „Globals“ sendet TGM nicht. Das Schreiben ist am Gerät noch nicht geprüft.",
+            "en": "Sends the saved sounds back and overwrites those in the device. TGM does not send 'Split Double' and 'Globals'. Writing has not been checked on a device yet."
+          },
+          "source": 5,
+          "areas": [
+            "programs"
+          ]
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Eine Abfrage einzelner Werte per SysEx ist nicht bekannt.",
+            "en": "No SysEx request for single values is known."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Anleitung nennt Lagen der Werte, sie sind in diesem Profil aber noch nicht geprüft und zugeordnet.",
+            "en": "The manual lists value positions, but they are not yet verified and mapped in this profile."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://gzhls.at/blob/ldb/1/2/3/9/1e483470e25d416429eda8e6fa634c7a5cb8.pdf",
+          "title": "Behringer UB-Xa User Manual V 1.0"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/christofmuc/KnobKraft-orm/master/adaptations/Behringer_UB-Xa.py",
+          "title": "KnobKraft Orm adaptation Behringer_UB-Xa.py"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Kayman18/UB-Xa-D-HTML-Sysex-loader/HEAD/source/src/ubxa.js",
+          "title": "Kayman18 UB-Xa D editor: source/src/ubxa.js"
+        },
+        {
+          "url": "https://github.com/utajum/SynthHUB/pull/8",
+          "title": "SynthHUB pull request 8: UB-Xa librarian (not tested on hardware)"
+        },
+        {
+          "url": "https://forum.electra.one/t/need-help-with-behringer-ub-xa-sysex/3080",
+          "title": "Electra One forum: Behringer UB-Xa sysex"
+        },
+        {
+          "url": "https://cdn-media.empowertribe.com/f026082403af42b3a288fc4f8854fd99/Sysex%20Guide_BE_0722-AAF_UB-Xa_UB-Xa%20D_2024_09-06_Rev.1.1.pdf",
+          "title": "Behringer Sysex Guide UB-Xa / UB-Xa D V1.1"
+        },
+        {
+          "url": "https://github.com/user-attachments/files/31908210/midi-log-knobkraft.txt",
+          "title": "MIDI recording of a UB-Xa (KnobKraft Orm issue 574)"
+        }
+      ],
+      "notes": "Read and written through the codec behringer-ubxa (file dump with an acknowledgement per packet), see protocols/behringer-ubxa.md. Open on hardware: first file number A000 or A001 (protocolOptions.firstNumber; sources disagree), model byte 3A of the UB-Xa D (third-party code only), request of a single slot (no published recording), whether the UB-Xa answers the standard device inquiry. Bank select CC0=0, CC32=0-3 from KnobKraft Orm. Writing follows the official guide and the MIDI file dump standard; no recording exists, unchecked on hardware.",
+      "protocol": "behringer-ubxa",
+      "protocolOptions": {
+        "models": [
+          33,
+          58
+        ],
+        "firstNumber": 0
+      }
     }
   },
   "id": "behringer/ub-xa",
@@ -140,5 +368,5 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }

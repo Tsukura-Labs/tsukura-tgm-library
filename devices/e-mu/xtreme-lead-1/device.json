@@ -96,7 +96,7 @@
       },
       "pacing": {
         "gapMs": 40,
-        "msgDelayMs": 100,
+        "msgDelayMs": 150,
         "quietMs": 800,
         "timeoutMs": 4000
       },
@@ -147,8 +147,22 @@
           "checksum": {
             "type": "none"
           },
-          "writable": false,
-          "source": 0
+          "writable": true,
+          "source": 0,
+          "toSlot": {
+            "prefix": {
+              "match": "F0 18 0F ?? 55 10 03 ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??",
+              "skipOthers": true,
+              "replace": "F0 18 0F {dev} 55 10 03 {slot:14r} ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 00 00"
+            }
+          },
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 18 0F ?? 55 10 03 ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??",
+              "skipOthers": true,
+              "replace": "F0 18 0F {dev} 55 10 03 7F 7F ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 00 00"
+            }
+          }
         },
         {
           "id": "xleadRom",
@@ -195,7 +209,14 @@
             "type": "none"
           },
           "writable": false,
-          "source": 0
+          "source": 0,
+          "toEditBuffer": {
+            "prefix": {
+              "match": "F0 18 0F ?? 55 10 03 ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ??",
+              "skipOthers": true,
+              "replace": "F0 18 0F {dev} 55 10 03 7F 7F ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? ?? 00 00"
+            }
+          }
         }
       ],
       "functions": {
@@ -420,31 +441,48 @@
           }
         },
         "audition": {
-          "state": "unknown",
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "userPresets",
+            "xleadRom"
+          ],
           "hint": {
-            "de": "Das Gerät nimmt Dumps an, aber das Profil kann die Platznummer nicht nur im Kopfpaket ändern. Deshalb wird nichts gesendet.",
-            "en": "The device accepts dumps, but the profile cannot change the preset number in the header packet only. So nothing is sent."
+            "de": "Schickt den Klang in den Bearbeitungsspeicher, ohne zu speichern. Am Gerät noch nicht geprüft.",
+            "en": "Sends the sound to the edit buffer without storing. Not checked on a device yet."
           }
         },
         "writeSlot": {
-          "state": "unknown",
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "userPresets"
+          ],
           "hint": {
-            "de": "Zurückschreiben ist dokumentiert, im Profil aber noch nicht ausdrückbar (Kopf- und Datenpakete brauchen verschiedene Regeln).",
-            "en": "Writing back is documented but cannot be expressed in the profile yet (header and data packets need different rules)."
+            "de": "Speichert den Klang auf dem Platz und ersetzt den alten. TGM sichert ihn vorher und liest danach zurück. Am Gerät noch nicht geprüft.",
+            "en": "Stores the sound in the slot and replaces the old one. TGM backs it up first and reads the slot back afterwards. Not checked on a device yet."
           }
         },
         "writeBank": {
-          "state": "unknown",
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "userPresets"
+          ],
           "hint": {
-            "de": "Wie beim einzelnen Platz: im Profil noch nicht ausdrückbar.",
-            "en": "Same as for a single slot: not expressible in the profile yet."
+            "de": "Schreibt die Klänge der Bank einzeln nacheinander und ersetzt die alten. Am Gerät noch nicht geprüft.",
+            "en": "Writes the sounds of the bank one by one and replaces the old ones. Not checked on a device yet."
           }
         },
         "restoreAll": {
-          "state": "unknown",
+          "state": "auto",
+          "source": 0,
+          "areas": [
+            "userPresets"
+          ],
           "hint": {
-            "de": "Wie beim einzelnen Platz: im Profil noch nicht ausdrückbar.",
-            "en": "Same as for a single slot: not expressible in the profile yet."
+            "de": "Spielt die gesicherten Klänge einzeln zurück. Grundeinstellungen werden nicht geschrieben. Am Gerät noch nicht geprüft.",
+            "en": "Sends the saved sounds back one by one. Global settings are not written. Not checked on a device yet."
           }
         },
         "readParams": {
@@ -473,7 +511,7 @@
           "title": "Edisyn: Proteus 2000 family editor (lists Xtreme Lead-1; ROM IDs, bank select, edit buffer request, name position)"
         }
       ],
-      "notes": "The E-MU spec 2.2 does not list Xtreme Lead-1 by name; Edisyn treats it as the same family. ROM ID 0 = user, 7 = Extreme Lead (XL1) per Edisyn; bank select CC0 = ROM ID, CC32 = bank. Installed ROMs, their preset counts and the user preset count can be read with F0 18 0F dev 55 0A F7 (not modelled): check it on the unit, more SIMMs may be fitted and the user count (512) may differ. Preset dump: header 10 03 + data packets 10 04 (up to 244 bytes, checksum = one's complement), name = first 16 data bytes. Name request 0C may depend on the OS version of the unit (identity reply bytes 10-13). Missing profile capability: REWRITE applies to every message; writing and audition need a rule for the header message only (preset number at 7, ROM ID at 33, both LSB first). Not tested on hardware."
+      "notes": "The E-MU spec 2.2 does not list Xtreme Lead-1 by name; Edisyn treats it as the same family. ROM ID 0 = user, 7 = Extreme Lead (XL1) per Edisyn; bank select CC0 = ROM ID, CC32 = bank. Installed ROMs, their preset counts and the user preset count can be read with F0 18 0F dev 55 0A F7 (not modelled): check it on the unit, more SIMMs may be fitted and the user count (512) may differ. Preset dump: header 10 03 + data packets 10 04 (up to 244 bytes, checksum = one's complement), name = first 16 data bytes. Name request 0C may depend on the OS version of the unit (identity reply bytes 10-13). Missing profile capability: REWRITE applies to every message; writing and audition need a rule for the header message only (preset number at 7, ROM ID at 33, both LSB first). Not tested on hardware. Check on the device after writing: Edisyn sends F0 18 0F {dev} 55 01 02 0A 01 00 00 F7 afterwards, because a Proteus 2000 otherwise stops reacting to live controllers; not sent by this profile."
     }
   },
   "id": "e-mu/xtreme-lead-1",
@@ -485,5 +523,5 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 1
+  "version": 2
 }
