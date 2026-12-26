@@ -8,7 +8,7 @@
       "uuid": "427711559e6243d096d6f14cf02dca73"
     }
   ],
-  "description": "",
+  "description": "Controller source: Moog Slim Phatty User's Manual, Slim Phatty MIDI CC messages (pages 55-57).",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -2982,5 +2982,466 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 3
+  "version": 4,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Wheel (LSB CC 33)",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide On/Off",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Rate",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Bend Up Amount",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Pitch Bend Down Amount",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Performance",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Keyboard Note Priority",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Rate",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Amount",
+      "number": 6
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Source",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Destination",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Sync Source",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO Sync Clock Divider",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Source 5",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Source 6",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Modulation",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Destination 2",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 1 Octave",
+      "number": 74
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 1 Wave",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 1 Level",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 1-2 Sync",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Octave",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Frequency",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Wave",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 Level",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Cutoff (LSB CC 51)",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Keyboard Amount",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EG Amount",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Overload",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Poles",
+      "number": 109
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Velocity Sensitivity",
+      "number": 110
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Attack",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Decay",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Sustain",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Filter Release",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume Attack",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume Decay",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume Sustain",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Volume Release",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EGR Release On/Off",
+      "number": 111
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "EGR Legato",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arpeggiator Enable",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Run/Stop",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Clock Rate (fine: CC 36)",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Clock Source",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Clock Divider",
+      "number": 115
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Octave Range",
+      "number": 116
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Pattern",
+      "number": 117
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Mode",
+      "number": 118
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Latch Enable",
+      "number": 119
+    },
+    {
+      "channel": -1,
+      "group": "Arpeggiator",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Arp Latch/Unlatch",
+      "number": 91
+    }
+  ]
 }

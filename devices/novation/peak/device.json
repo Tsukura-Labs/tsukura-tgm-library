@@ -26,7 +26,7 @@
       "uuid": "aafb4ecebdd644e79da543af9092418b"
     }
   ],
-  "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values; the bank values listed here are not confirmed by Novation. The patch names are read from the device itself via SysEx. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual.",
+  "description": "The Peak is an eight-voice polyphonic synthesizer from Novation; each voice has three oscillators (sine, triangle, sawtooth, square and 60 wavetables), plus an analogue filter with overdrive, four LFOs, a modulation matrix, an arpeggiator and the effects distortion, reverb, chorus and delay. It stores 512 patches in four banks A to D of 128 each; banks A and B hold 256 factory patches, banks C and D are user memory pre-loaded with the init patch. Novation publishes neither a name list of the factory patches nor the bank select values; the bank values listed here are not confirmed by Novation. The patch names are read from the device itself via SysEx. Source: Novation Peak User Guide (Getting started, Peak in detail, Hardware overview) and Peak 1.2 Manual. Controller source: Novation Peak user guide, version 1.2, MIDI parameters list (pages 40-43). Controller pairs carry 8 bits; the upper controller is listed.",
   "device": {
     "alias": "",
     "audioMono": 0,
@@ -449,5 +449,2068 @@
   "presets": [],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "params": [
+    {
+      "channel": -1,
+      "group": "Patch",
+      "kind": 3,
+      "max": 14,
+      "min": 0,
+      "name": "Category",
+      "number": 0
+    },
+    {
+      "channel": -1,
+      "group": "Patch",
+      "kind": 3,
+      "max": 9,
+      "min": 0,
+      "name": "Genre",
+      "number": 1
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 3,
+      "max": 4,
+      "min": 0,
+      "name": "Voice Mode",
+      "number": 2
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 3,
+      "max": 4,
+      "min": 0,
+      "name": "Unison",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Unison Detune",
+      "number": 4
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Unison Spread",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 3,
+      "max": 67,
+      "min": 61,
+      "name": "Keyboard Octave",
+      "number": 6
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Glide Time",
+      "number": 5
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 3,
+      "max": 76,
+      "min": 52,
+      "name": "Pre-Glide",
+      "number": 7
+    },
+    {
+      "channel": -1,
+      "group": "Voice",
+      "kind": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Glide On",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Common",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Divergence",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Common",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Drift",
+      "number": 10
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Common",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Noise LPF",
+      "number": 11
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Common",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Noise HPF",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 66,
+      "min": 63,
+      "name": "Range",
+      "number": 3
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Coarse (LSB CC 46)",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Fine (LSB CC 47)",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "ModEnv 2 > Pitch",
+      "number": 9
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 > Pitch (LSB CC 48)",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 3,
+      "max": 4,
+      "min": 0,
+      "name": "Wave",
+      "number": 14
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 3,
+      "max": 63,
+      "min": 4,
+      "name": "Wave More",
+      "number": 15
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Shape Source",
+      "number": 16
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Manual Shape",
+      "number": 12
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModEnv 1 > Shape",
+      "number": 119
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 > Shape",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vsync",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Saw Density",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Saw Density Detune",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 3,
+      "max": 88,
+      "min": 0,
+      "name": "Fixed Note",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 1",
+      "kind": 3,
+      "max": 88,
+      "min": 40,
+      "name": "Bend Range",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 66,
+      "min": 63,
+      "name": "Range",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Coarse (LSB CC 49)",
+      "number": 17
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Fine (LSB CC 50)",
+      "number": 18
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "ModEnv 2 > Pitch",
+      "number": 38
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 > Pitch (LSB CC 51)",
+      "number": 19
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 3,
+      "max": 4,
+      "min": 0,
+      "name": "Wave",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 3,
+      "max": 63,
+      "min": 4,
+      "name": "Wave More",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Shape Source",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Manual Shape",
+      "number": 39
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModEnv 1 > Shape",
+      "number": 40
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 > Shape",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vsync",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Saw Density",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Saw Density Detune",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 3,
+      "max": 88,
+      "min": 0,
+      "name": "Fixed Note",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 2",
+      "kind": 3,
+      "max": 88,
+      "min": 40,
+      "name": "Bend Range",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 66,
+      "min": 63,
+      "name": "Range",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Coarse (LSB CC 52)",
+      "number": 20
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Fine (LSB CC 53)",
+      "number": 21
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "ModEnv 2 > Pitch",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 2 > Pitch (LSB CC 54)",
+      "number": 22
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 3,
+      "max": 4,
+      "min": 0,
+      "name": "Wave",
+      "number": 32
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 3,
+      "max": 63,
+      "min": 4,
+      "name": "Wave More",
+      "number": 33
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Shape Source",
+      "number": 34
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Manual Shape",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "ModEnv 1 > Shape",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 > Shape",
+      "number": 73
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Vsync",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Saw Density",
+      "number": 35
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Saw Density Detune",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 3,
+      "max": 88,
+      "min": 0,
+      "name": "Fixed Note",
+      "number": 37
+    },
+    {
+      "channel": -1,
+      "group": "Oscillators / Osc 3",
+      "kind": 3,
+      "max": 88,
+      "min": 40,
+      "name": "Bend Range",
+      "number": 38
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 1 (LSB CC 55)",
+      "number": 23
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 2 (LSB CC 56)",
+      "number": 24
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 3 (LSB CC 57)",
+      "number": 25
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Ring 1*2 (LSB CC 58)",
+      "number": 26
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Noise (LSB CC 59)",
+      "number": 27
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Patch Level",
+      "number": 41
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "VCA Gain",
+      "number": 42
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Dry Level",
+      "number": 43
+    },
+    {
+      "channel": -1,
+      "group": "Mixer",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Wet Level",
+      "number": 44
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Overdrive",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Post Drive",
+      "number": 36
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Slope",
+      "number": 45
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Shape",
+      "number": 46
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Key Tracking",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Resonance",
+      "number": 79
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Frequency (LSB CC 61)",
+      "number": 29
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "LFO 1 > Filter (LSB CC 60)",
+      "number": 28
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Osc 3 > Filter",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Envelope Select",
+      "number": 47
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "AmpEnv > Filter",
+      "number": 77
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 1,
+      "max": 127,
+      "min": 1,
+      "name": "ModEnv 1 > Filter",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "Filter",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Divergence",
+      "number": 48
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Amp Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 86
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Amp Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 87
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Amp Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Amp Envelope",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Amp Envelope",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity",
+      "number": 55
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Amp Envelope",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Trigger",
+      "number": 56
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 90
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 91
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 1",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity",
+      "number": 60
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 1",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Trigger",
+      "number": 61
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Attack",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Decay",
+      "number": 95
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Sustain",
+      "number": 117
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Release",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 2",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Velocity",
+      "number": 64
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes / Mod Envelope 2",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Trigger",
+      "number": 65
+    },
+    {
+      "channel": -1,
+      "group": "Envelopes",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Mod Envelope Select",
+      "number": 59
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Range",
+      "number": 68
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate (LSB CC 62)",
+      "number": 30
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 1,
+      "max": 34,
+      "min": 0,
+      "name": "Sync Rate",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Wave",
+      "number": 69
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 3,
+      "max": 120,
+      "min": 0,
+      "name": "Phase",
+      "number": 70
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Slew",
+      "number": 71
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Fade Time",
+      "number": 82
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Fade In/Out",
+      "number": 72
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "One Shot",
+      "number": 75
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 1",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Common",
+      "number": 76
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 1,
+      "max": 2,
+      "min": 0,
+      "name": "Range",
+      "number": 83
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate (LSB CC 63)",
+      "number": 31
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 1,
+      "max": 34,
+      "min": 0,
+      "name": "Sync Rate",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Wave",
+      "number": 78
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 3,
+      "max": 120,
+      "min": 0,
+      "name": "Phase",
+      "number": 79
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Slew",
+      "number": 80
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Fade Time",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 3,
+      "max": 3,
+      "min": 0,
+      "name": "Fade In/Out",
+      "number": 81
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "One Shot",
+      "number": 84
+    },
+    {
+      "channel": -1,
+      "group": "LFO / LFO 2",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Common",
+      "number": 85
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Distortion Level",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Master Bypass",
+      "number": 88
+    },
+    {
+      "channel": -1,
+      "group": "Effects",
+      "kind": 3,
+      "max": 6,
+      "min": 0,
+      "name": "Routing",
+      "number": 89
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Time",
+      "number": 109
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Width",
+      "number": 92
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Sync",
+      "number": 93
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 3,
+      "max": 18,
+      "min": 0,
+      "name": "Sync Time",
+      "number": 94
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 110
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "LP Damp",
+      "number": 95
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "HP Damp",
+      "number": 96
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Delay",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Slew Rate",
+      "number": 97
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Type",
+      "number": 101
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Time",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Damping LP",
+      "number": 102
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Damping HP",
+      "number": 103
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Size",
+      "number": 104
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Mod",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Rate",
+      "number": 106
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Low Pass",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "High Pass",
+      "number": 108
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Reverb",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Pre Delay",
+      "number": 109
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Chorus",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Level",
+      "number": 105
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Chorus",
+      "kind": 3,
+      "max": 2,
+      "min": 0,
+      "name": "Type",
+      "number": 111
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Chorus",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Rate",
+      "number": 118
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Chorus",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Mod Depth",
+      "number": 112
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Chorus",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Feedback",
+      "number": 107
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Chorus",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "LP",
+      "number": 113
+    },
+    {
+      "channel": -1,
+      "group": "Effects / Chorus",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "HP",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 18,
+      "min": 0,
+      "name": "Sync Rate",
+      "number": 116
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 6,
+      "min": 0,
+      "name": "Type",
+      "number": 117
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 32,
+      "min": 0,
+      "name": "Rhythm",
+      "number": 118
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 5,
+      "min": 0,
+      "name": "Octave",
+      "number": 119
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 1,
+      "max": 127,
+      "min": 0,
+      "name": "Gate",
+      "number": 116
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 80,
+      "min": 20,
+      "name": "Swing",
+      "number": 120
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "On",
+      "number": 121
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Key Latch",
+      "number": 122
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 3,
+      "max": 1,
+      "min": 0,
+      "name": "Key Sync",
+      "number": 123
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Animate 1 Hold",
+      "number": 114
+    },
+    {
+      "channel": -1,
+      "group": "Arp / Clock",
+      "kind": 1,
+      "max": 1,
+      "min": 0,
+      "name": "Animate 2 Hold",
+      "number": 115
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix",
+      "kind": 3,
+      "max": 15,
+      "min": 0,
+      "name": "Slot Select",
+      "number": 125
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 1",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 128
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 1",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 129
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 1",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 130
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 1",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 131
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 2",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 256
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 2",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 257
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 2",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 258
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 2",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 259
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 3",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 384
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 3",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 385
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 3",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 386
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 3",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 387
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 4",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 512
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 4",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 513
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 4",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 514
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 4",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 515
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 5",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 640
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 5",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 641
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 5",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 642
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 5",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 643
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 6",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 768
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 6",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 769
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 6",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 770
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 6",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 771
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 7",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 896
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 7",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 897
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 7",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 898
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 7",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 899
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 8",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1024
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 8",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1025
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 8",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1026
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 8",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1027
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 9",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1152
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 9",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1153
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 9",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1154
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 9",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1155
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 10",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1280
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 10",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1281
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 10",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1282
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 10",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1283
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 11",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1408
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 11",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1409
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 11",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1410
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 11",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1411
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 12",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1536
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 12",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1537
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 12",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1538
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 12",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1539
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 13",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1664
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 13",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1665
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 13",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1666
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 13",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1667
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 14",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1792
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 14",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1793
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 14",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1794
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 14",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1795
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 15",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 1920
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 15",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 1921
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 15",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 1922
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 15",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 1923
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 16",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 1",
+      "number": 2048
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 16",
+      "kind": 3,
+      "max": 16,
+      "min": 0,
+      "name": "Source 2",
+      "number": 2049
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 16",
+      "kind": 3,
+      "max": 127,
+      "min": 0,
+      "name": "Depth",
+      "number": 2050
+    },
+    {
+      "channel": -1,
+      "group": "Mod Matrix / Slot 16",
+      "kind": 3,
+      "max": 36,
+      "min": 0,
+      "name": "Destination",
+      "number": 2051
+    }
+  ]
 }
