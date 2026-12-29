@@ -26758,5 +26758,241 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "params": [
+    {
+      "name": "EXP 1 Pedal",
+      "group": "Effekte / Pedals",
+      "kind": 1,
+      "number": 1,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "EXP 2 Pedal",
+      "group": "Effekte / Pedals",
+      "kind": 1,
+      "number": 2,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "EXP 3 Pedal",
+      "group": "Effekte / Pedals",
+      "kind": 1,
+      "number": 3,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "EXP Toe Switch",
+      "group": "Effekte / Pedals",
+      "kind": 1,
+      "number": 59,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS1",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 49,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS2",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 50,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS3",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 51,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS4",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 52,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS5",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 53,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS7",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 54,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS8",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 55,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS9",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 56,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS10",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 57,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stomp FS11",
+      "group": "Effekte / Footswitches",
+      "kind": 1,
+      "number": 58,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Record/Overdub",
+      "group": "Effekte / Looper",
+      "kind": 1,
+      "number": 60,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Stop/Play",
+      "group": "Effekte / Looper",
+      "kind": 1,
+      "number": 61,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Play Once",
+      "group": "Effekte / Looper",
+      "kind": 1,
+      "number": 62,
+      "channel": -1,
+      "min": 64,
+      "max": 127
+    },
+    {
+      "name": "Undo",
+      "group": "Effekte / Looper",
+      "kind": 1,
+      "number": 63,
+      "channel": -1,
+      "min": 64,
+      "max": 127
+    },
+    {
+      "name": "Forward/Reverse",
+      "group": "Effekte / Looper",
+      "kind": 1,
+      "number": 65,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Full/Half Speed",
+      "group": "Effekte / Looper",
+      "kind": 1,
+      "number": 66,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Looper Block On",
+      "group": "Effekte / Looper",
+      "kind": 1,
+      "number": 67,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Bank MSB",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 0,
+      "channel": -1,
+      "min": 0,
+      "max": 7
+    },
+    {
+      "name": "Setlist",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 32,
+      "channel": -1,
+      "min": 0,
+      "max": 7
+    },
+    {
+      "name": "Tap Tempo",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 64,
+      "channel": -1,
+      "min": 64,
+      "max": 127
+    },
+    {
+      "name": "Tuner Screen",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 68,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "Snapshot",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 69,
+      "channel": -1,
+      "min": 0,
+      "max": 7
+    }
+  ]
 }
