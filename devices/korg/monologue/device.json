@@ -2359,205 +2359,259 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 3,
+  "version": 4,
   "params": [
     {
-      "channel": -1,
-      "group": "Oscillators",
+      "name": "VCO 1 Octave",
+      "group": "Oszillatoren / VCO 1",
       "kind": 1,
-      "max": 127,
+      "number": 48,
+      "channel": -1,
       "min": 0,
-      "name": "VCO 2 Pitch",
-      "number": 35
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Oscillators",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
-      "name": "VCO 1 Shape",
-      "number": 36
-    },
-    {
-      "channel": -1,
-      "group": "Oscillators",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
-      "name": "VCO 2 Shape",
-      "number": 37
-    },
-    {
-      "channel": -1,
-      "group": "Oscillators",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
-      "name": "VCO 2 Octave",
-      "number": 49
-    },
-    {
-      "channel": -1,
-      "group": "Oscillators",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
       "name": "VCO 1 Wave",
-      "number": 50
+      "group": "Oszillatoren / VCO 1",
+      "kind": 1,
+      "number": 50,
+      "channel": -1,
+      "min": 0,
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Oscillators",
+      "name": "VCO 1 Pitch",
+      "group": "Oszillatoren / VCO 1",
       "kind": 1,
-      "max": 127,
+      "number": 34,
+      "channel": -1,
       "min": 0,
-      "name": "VCO 2 Wave",
-      "number": 51
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Oscillators",
+      "name": "VCO 1 Shape",
+      "group": "Oszillatoren / VCO 1",
       "kind": 1,
-      "max": 127,
+      "number": 36,
+      "channel": -1,
       "min": 0,
-      "name": "Sync/Ring",
-      "number": 60
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Mixer",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
       "name": "VCO 1 Level",
-      "number": 39
+      "group": "Oszillatoren / VCO 1",
+      "kind": 1,
+      "number": 39,
+      "channel": -1,
+      "min": 0,
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Mixer",
+      "name": "VCO 2 Octave",
+      "group": "Oszillatoren / VCO 2",
       "kind": 1,
-      "max": 127,
+      "number": 49,
+      "channel": -1,
       "min": 0,
+      "max": 127
+    },
+    {
+      "name": "VCO 2 Wave",
+      "group": "Oszillatoren / VCO 2",
+      "kind": 1,
+      "number": 51,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "VCO 2 Pitch",
+      "group": "Oszillatoren / VCO 2",
+      "kind": 1,
+      "number": 35,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "VCO 2 Shape",
+      "group": "Oszillatoren / VCO 2",
+      "kind": 1,
+      "number": 37,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
       "name": "VCO 2 Level",
-      "number": 40
+      "group": "Oszillatoren / VCO 2",
+      "kind": 1,
+      "number": 40,
+      "channel": -1,
+      "min": 0,
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Filter",
+      "name": "Sync/Ring",
+      "group": "Oszillatoren / VCO 2",
       "kind": 1,
-      "max": 127,
+      "number": 60,
+      "channel": -1,
       "min": 0,
+      "max": 127
+    },
+    {
       "name": "Cutoff",
-      "number": 43
-    },
-    {
-      "channel": -1,
       "group": "Filter",
       "kind": 1,
-      "max": 127,
+      "number": 43,
+      "channel": -1,
       "min": 0,
+      "max": 127
+    },
+    {
       "name": "Resonance",
-      "number": 44
-    },
-    {
-      "channel": -1,
       "group": "Filter",
       "kind": 1,
-      "max": 127,
+      "number": 44,
+      "channel": -1,
       "min": 0,
+      "max": 127
+    },
+    {
       "name": "Drive",
-      "number": 28
+      "group": "Filter",
+      "kind": 1,
+      "number": 28,
+      "channel": -1,
+      "min": 0,
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Envelope",
+      "name": "Amp EG Attack",
+      "group": "Hüllkurven",
       "kind": 1,
-      "max": 127,
+      "number": 16,
+      "channel": -1,
       "min": 0,
-      "name": "EG Attack",
-      "number": 16
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Envelope",
+      "name": "Amp EG Decay",
+      "group": "Hüllkurven",
       "kind": 1,
-      "max": 127,
+      "number": 17,
+      "channel": -1,
       "min": 0,
-      "name": "EG Decay",
-      "number": 17
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Envelope",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
-      "name": "EG Int",
-      "number": 25
-    },
-    {
-      "channel": -1,
-      "group": "Envelope",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
       "name": "EG Type",
-      "number": 61
+      "group": "Hüllkurven",
+      "kind": 1,
+      "number": 61,
+      "channel": -1,
+      "min": 0,
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "Envelope",
+      "name": "EG Int",
+      "group": "Hüllkurven",
       "kind": 1,
-      "max": 127,
+      "number": 25,
+      "channel": -1,
       "min": 0,
+      "max": 127
+    },
+    {
       "name": "EG Target",
-      "number": 62
+      "group": "Hüllkurven",
+      "kind": 1,
+      "number": 62,
+      "channel": -1,
+      "min": 0,
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "LFO",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
-      "name": "LFO Rate",
-      "number": 24
-    },
-    {
-      "channel": -1,
-      "group": "LFO",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
-      "name": "LFO Depth",
-      "number": 26
-    },
-    {
-      "channel": -1,
-      "group": "LFO",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
-      "name": "LFO Target",
-      "number": 56
-    },
-    {
-      "channel": -1,
-      "group": "LFO",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
       "name": "LFO Wave",
-      "number": 58
+      "group": "LFOs",
+      "kind": 1,
+      "number": 58,
+      "channel": -1,
+      "min": 0,
+      "max": 127
     },
     {
-      "channel": -1,
-      "group": "LFO",
-      "kind": 1,
-      "max": 127,
-      "min": 0,
       "name": "LFO Mode",
-      "number": 59
+      "group": "LFOs",
+      "kind": 1,
+      "number": 59,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "LFO Rate",
+      "group": "LFOs",
+      "kind": 1,
+      "number": 24,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "LFO Int",
+      "group": "LFOs",
+      "kind": 1,
+      "number": 26,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "LFO Target",
+      "group": "LFOs",
+      "kind": 1,
+      "number": 56,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "All Sound Off",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 120,
+      "channel": -1,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "Local Sw",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 122,
+      "channel": -1,
+      "min": 0,
+      "max": 127
+    },
+    {
+      "name": "All Note Off",
+      "group": "Sonstiges",
+      "kind": 1,
+      "number": 123,
+      "channel": -1,
+      "min": 0,
+      "max": 0
+    },
+    {
+      "name": "Program Change",
+      "group": "Sonstiges",
+      "kind": 8,
+      "number": 0,
+      "channel": -1,
+      "min": 0,
+      "max": 99
     }
   ]
 }
