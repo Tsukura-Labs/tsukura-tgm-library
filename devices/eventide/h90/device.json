@@ -116,6 +116,213 @@
         }
       ],
       "source": "tgm-prefill"
+    },
+    "dumpProfile": {
+      "schema": "tgm.dump/1",
+      "identity": {
+        "request": "F0 7E 7F 06 01 F7",
+        "state": "unknown",
+        "hint": {
+          "de": "Der Editor des H90 nutzt die allgemeine Geräteabfrage nicht. Der TDM fragt das Gerät mit dessen eigener Meldung.",
+          "en": "The editor of the H90 does not use the standard device inquiry. The TDM asks the device with its own message."
+        }
+      },
+      "portNames": [
+        "H90 Pedal"
+      ],
+      "pacing": {
+        "gapMs": 20,
+        "msgDelayMs": 0,
+        "quietMs": 1000,
+        "timeoutMs": 3000
+      },
+      "ack": null,
+      "prepare": [
+        {
+          "id": "usb",
+          "source": 0,
+          "text": {
+            "de": "H90 per USB verbinden und Eventide Control schließen: Der Editor belegt den Anschluss.",
+            "en": "Connect the H90 by USB and close Eventide Control: the editor occupies the port."
+          }
+        }
+      ],
+      "areas": [
+        {
+          "id": "playlist",
+          "name": {
+            "de": "Aktuelle Liste (Playlist)",
+            "en": "Current list (playlist)"
+          },
+          "kind": "sound",
+          "slots": 99,
+          "progsPerBank": 128,
+          "readVia": "request",
+          "writable": false,
+          "source": 0,
+          "bankMap": [
+            {
+              "msb": -1,
+              "lsb": -1
+            }
+          ],
+          "pcOffset": 1
+        },
+        {
+          "id": "programs",
+          "name": {
+            "de": "Programm-Bibliothek (nur lesen)",
+            "en": "Program library (read only)"
+          },
+          "kind": "other",
+          "slots": 5000,
+          "progsPerBank": 5000,
+          "readVia": "request",
+          "writable": false,
+          "source": 0,
+          "pcOffset": 1000
+        },
+        {
+          "id": "presets",
+          "name": {
+            "de": "Preset-Bibliothek (nur lesen)",
+            "en": "Preset library (read only)"
+          },
+          "kind": "other",
+          "slots": 5000,
+          "progsPerBank": 5000,
+          "readVia": "request",
+          "writable": false,
+          "source": 0,
+          "pcOffset": 1000
+        }
+      ],
+      "functions": {
+        "identify": {
+          "state": "unknown",
+          "hint": {
+            "de": "Das Gerät wird über den Namen des Anschlusses und seine eigene Meldung erkannt.",
+            "en": "The device is recognised by the name of its port and its own message."
+          }
+        },
+        "readNames": {
+          "state": "auto",
+          "hint": {
+            "de": "Der TDM holt die aktuelle Liste mit den Namen aller Programme in einer Abfrage.",
+            "en": "The TDM fetches the current list with the names of all programs in one request."
+          },
+          "source": 0,
+          "areas": [
+            "playlist",
+            "programs",
+            "presets"
+          ]
+        },
+        "readCurrent": {
+          "state": "unknown",
+          "hint": {
+            "de": "Wie der H90 das gerade gespielte Programm meldet, ist nicht belegt.",
+            "en": "How the H90 reports the program being played is not proven."
+          }
+        },
+        "readSlot": {
+          "state": "auto",
+          "hint": {
+            "de": "Der TDM liest das ganze Programm als Sicherung.",
+            "en": "The TDM reads the whole program as a backup."
+          },
+          "source": 0,
+          "areas": [
+            "playlist",
+            "programs",
+            "presets"
+          ]
+        },
+        "readBank": {
+          "state": "auto",
+          "hint": {
+            "de": "Der TDM liest alle Programme der aktuellen Liste.",
+            "en": "The TDM reads all programs of the current list."
+          },
+          "source": 0,
+          "areas": [
+            "playlist",
+            "programs",
+            "presets"
+          ]
+        },
+        "readSystem": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Systemeinstellungen zeigt der TDM auf der Seite des Geräts, er sichert sie nicht.",
+            "en": "The TDM shows the system settings on the page of the device, it does not back them up."
+          }
+        },
+        "backupAll": {
+          "state": "auto",
+          "hint": {
+            "de": "Der TDM sichert die aktuelle Liste und die ganze Programm- und Preset-Bibliothek.",
+            "en": "The TDM backs up the current list and the whole library of programs and presets."
+          },
+          "source": 0,
+          "areas": [
+            "playlist",
+            "programs",
+            "presets"
+          ]
+        },
+        "audition": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der TDM liest den H90 bisher nur. Schreiben kommt erst, wenn das Lesen am Gerät geprüft ist.",
+            "en": "So far the TDM only reads the H90. Writing follows once reading has been checked on the device."
+          }
+        },
+        "writeSlot": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der TDM liest den H90 bisher nur. Schreiben kommt erst, wenn das Lesen am Gerät geprüft ist.",
+            "en": "So far the TDM only reads the H90. Writing follows once reading has been checked on the device."
+          }
+        },
+        "writeBank": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der TDM liest den H90 bisher nur. Schreiben kommt erst, wenn das Lesen am Gerät geprüft ist.",
+            "en": "So far the TDM only reads the H90. Writing follows once reading has been checked on the device."
+          }
+        },
+        "restoreAll": {
+          "state": "unknown",
+          "hint": {
+            "de": "Der TDM liest den H90 bisher nur. Schreiben kommt erst, wenn das Lesen am Gerät geprüft ist.",
+            "en": "So far the TDM only reads the H90. Writing follows once reading has been checked on the device."
+          }
+        },
+        "readParams": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Regler stehen auf der Seite des Geräts: Der H90 beschreibt sie selbst.",
+            "en": "The controls are on the page of the device: the H90 describes them itself."
+          }
+        },
+        "paramsFromDump": {
+          "state": "unknown",
+          "hint": {
+            "de": "Die Regler stehen auf der Seite des Geräts: Der H90 beschreibt sie selbst.",
+            "en": "The controls are on the page of the device: the H90 describes them itself."
+          }
+        }
+      },
+      "params": [],
+      "sources": [
+        {
+          "url": "https://www.eventideaudio.com/downloads/",
+          "title": "Eventide Control 2.2.3 (Windows), read statically: protocols/eventide-h90.md"
+        }
+      ],
+      "notes": "Read through the codec eventide-h90. Everything comes from reading the editor's program code, nothing has been checked on an H90. Program change: PC 1 loads program 1 (factory setting without PC Offset).",
+      "protocol": "eventide-h90"
     }
   },
   "id": "eventide/h90",
@@ -2702,5 +2909,15 @@
   ],
   "schema": "tgm.device/1",
   "soundpacks": [],
-  "version": 2
+  "version": 3,
+  "links": [
+    {
+      "kind": "manual",
+      "title": {
+        "de": "Bedienungsanleitung",
+        "en": "User manual"
+      },
+      "url": "https://cdn.eventideaudio.com/manuals/h90/1.9.7/_static/141385_EventideH90Manual_v1.9.7.pdf"
+    }
+  ]
 }
